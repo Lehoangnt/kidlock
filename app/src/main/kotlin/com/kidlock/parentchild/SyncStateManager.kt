@@ -84,12 +84,16 @@ class SyncStateManager(context: Context) {
         set(value) = prefs.edit().putInt("starting_grade", value.coerceIn(7, 10)).apply()
 
     var requiredQuestions: Int
-        get() = prefs.getInt("required_questions", 3)
-        set(value) = prefs.edit().putInt("required_questions", value.coerceIn(1, 10)).apply()
+        get() = prefs.getInt("required_questions", 10)
+        set(value) = prefs.edit().putInt("required_questions", value.coerceIn(1, 20)).apply()
 
     var wrongStreak: Int
         get() = prefs.getInt("wrong_streak", 0)
         set(value) = prefs.edit().putInt("wrong_streak", value.coerceAtLeast(0)).apply()
+
+    var lastNotifiedEventId: String
+        get() = prefs.getString("last_notified_event_id", "") ?: ""
+        set(value) = prefs.edit().putString("last_notified_event_id", value).apply()
 
     var lastUpdatedEpochMs: Long
         get() = prefs.getLong("last_updated_ms", System.currentTimeMillis())
@@ -100,16 +104,20 @@ class SyncStateManager(context: Context) {
 
     fun addEvent(message: String, type: String = "INFO", pushCloud: Boolean = true) {
         val now = SimpleDateFormat("HH:mm:ss", Locale.getDefault()).format(Date())
+        val eventId = "${System.currentTimeMillis()}_${System.nanoTime()}"
         val current = getEvents().toMutableList()
         current.add(
             0,
             EventLogItem(
-                id = System.nanoTime().toString(),
+                id = eventId,
                 timestamp = now,
                 message = "[$roomCode] $message",
                 type = type
             )
         )
+        // Đánh dấu sự kiện do chính máy này tạo là đã biết để tránh tự báo trùng
+        lastNotifiedEventId = eventId
+
         val arr = JSONArray()
         current.take(60).forEach { item ->
             arr.put(JSONObject().apply {
@@ -146,6 +154,14 @@ class SyncStateManager(context: Context) {
         } catch (_: Exception) {
             emptyList()
         }
+    }
+
+    fun consumeUnnotifiedRemoteEventForParent(): EventLogItem? {
+        if (role != "PARENT") return null
+        val latest = getEvents().firstOrNull() ?: return null
+        if (latest.id.isBlank() || latest.id == lastNotifiedEventId) return null
+        lastNotifiedEventId = latest.id
+        return latest
     }
 
     fun toCloudPayload(): JSONObject {
