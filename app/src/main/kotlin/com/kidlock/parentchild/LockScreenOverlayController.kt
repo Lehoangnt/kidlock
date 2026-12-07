@@ -28,6 +28,7 @@ class LockScreenOverlayController(
     private var currentProblem: MathProblem? = null
     private var questionsLeft: Int = 3
     private var bonusMinutes: Int = 15
+    private var sessionStep: Int = 0
 
     fun canShowOverlay(): Boolean = Settings.canDrawOverlays(context)
 
@@ -39,11 +40,7 @@ class LockScreenOverlayController(
             questionsLeft = forceQuestions ?: if (isCycle) 1 else syncManager.requiredQuestions.coerceAtLeast(1)
             bonusMinutes = forceRewardMinutes ?: if (isCycle) syncManager.extensionStepMinutes else 15
             if (currentProblem == null) {
-                currentProblem = MathGrade7PlusEngine.generate(
-                    grade = syncManager.startingGrade,
-                    streakWrong = syncManager.wrongStreak,
-                    cycleIndex = syncManager.extensionCycleCount
-                )
+                currentProblem = createNextProblem()
             }
 
             if (overlayView == null) {
@@ -87,6 +84,16 @@ class LockScreenOverlayController(
         }
     }
 
+    private fun createNextProblem(): MathProblem {
+        val problem = MathGrade7PlusEngine.nextProblem(
+            stepIndex = sessionStep,
+            streakWrong = syncManager.wrongStreak,
+            cycleIndex = syncManager.extensionCycleCount
+        )
+        sessionStep += 1
+        return problem
+    }
+
     private fun buildOverlayView(): View {
         val scroll = ScrollView(context).apply {
             setBackgroundColor(Color.parseColor("#080D18"))
@@ -123,13 +130,11 @@ class LockScreenOverlayController(
 
         val etAns = EditText(context).apply {
             tag = "et_overlay_answer"
-            hint = "Nhập đáp án số"
+            hint = "Nhập đáp án (số hoặc chữ tiếng Anh)"
             setHintTextColor(Color.parseColor("#64748B"))
             setTextColor(Color.WHITE)
             setBackgroundColor(Color.parseColor("#0F172A"))
-            inputType = InputType.TYPE_CLASS_NUMBER or
-                InputType.TYPE_NUMBER_FLAG_SIGNED or
-                InputType.TYPE_NUMBER_FLAG_DECIMAL
+            inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_NORMAL
             setPadding(32, 28, 32, 28)
         }
 
@@ -182,9 +187,9 @@ class LockScreenOverlayController(
         }
 
         btnSubmit.setOnClickListener {
-            val problem = currentProblem ?: return@setOnClickListener
+            val submittedProblem = currentProblem ?: return@setOnClickListener
             val raw = etAns.text?.toString().orEmpty()
-            if (MathGrade7PlusEngine.checkAnswer(problem, raw)) {
+            if (MathGrade7PlusEngine.checkAnswer(submittedProblem, raw)) {
                 syncManager.wrongStreak = 0
                 questionsLeft -= 1
                 etAns.text?.clear()
@@ -203,7 +208,7 @@ class LockScreenOverlayController(
                         )
                     } else {
                         syncManager.addEvent(
-                            "Giải xong bài toán lớp ${problem.grade} -> mở khóa màn hình +$bonusMinutes phút",
+                            "Giải xong bài ${submittedProblem.subject} -> mở khóa màn hình +$bonusMinutes phút",
                             "UNLOCK",
                             pushCloud = true
                         )
@@ -211,11 +216,7 @@ class LockScreenOverlayController(
                     hide()
                     onStateChanged()
                 } else {
-                    currentProblem = MathGrade7PlusEngine.generate(
-                        grade = syncManager.startingGrade,
-                        streakWrong = syncManager.wrongStreak,
-                        cycleIndex = syncManager.extensionCycleCount
-                    )
+                    currentProblem = createNextProblem()
                     tvFeedback.text = "Đúng 1 câu! Còn $questionsLeft câu nữa để mở."
                     bindOverlayContent()
                 }
@@ -224,13 +225,9 @@ class LockScreenOverlayController(
                 questionsLeft += 1
                 bonusMinutes += 5
                 etAns.text?.clear()
-                currentProblem = MathGrade7PlusEngine.generate(
-                    grade = syncManager.startingGrade,
-                    streakWrong = syncManager.wrongStreak,
-                    cycleIndex = syncManager.extensionCycleCount
-                )
+                currentProblem = createNextProblem()
                 tvFeedback.text =
-                    "Sai rồi (Đáp án: ${problem.displayAnswer}). Cộng +1 câu & +5 phút thưởng."
+                    "Sai rồi (Đáp án: ${submittedProblem.displayAnswer}). Cộng +1 câu & +5 phút thưởng."
                 syncManager.addEvent(
                     "Làm sai trên màn hình khóa -> +1 câu, tổng thưởng +$bonusMinutes phút",
                     "PENALTY",
@@ -248,11 +245,7 @@ class LockScreenOverlayController(
             syncManager.addEvent("Chọn không làm bài tiếp -> Giữ khóa màn hình", "LOCK", pushCloud = true)
             questionsLeft = syncManager.requiredQuestions
             bonusMinutes = 15
-            currentProblem = MathGrade7PlusEngine.generate(
-                grade = syncManager.startingGrade,
-                streakWrong = syncManager.wrongStreak,
-                cycleIndex = syncManager.extensionCycleCount
-            )
+            currentProblem = createNextProblem()
             tvFeedback.text = "Đã khóa lại. Giải đủ $questionsLeft câu để mở."
             bindOverlayContent()
             onStateChanged()
@@ -305,11 +298,14 @@ class LockScreenOverlayController(
         val tvTitle = view.findViewWithTag<TextView>("tv_overlay_title")
         val tvSub = view.findViewWithTag<TextView>("tv_overlay_sub")
         val tvQ = view.findViewWithTag<TextView>("tv_overlay_question")
+        val etAns = view.findViewWithTag<EditText>("et_overlay_answer")
         val btnLockFull = view.findViewWithTag<Button>("btn_overlay_lock_full")
+
+        etAns?.inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_NORMAL
 
         val isCycle = syncManager.awaitingCycleChallenge
         tvTitle?.text = if (isCycle) {
-            "HẾT CHU KỲ ${syncManager.cycleIntervalMinutes} PHÚT — GIẢI TOÁN ĐỂ CHƠI TIẾP"
+            "HẾT CHU KỲ ${syncManager.cycleIntervalMinutes} PHÚT — GIẢI BÀI ĐỂ CHƠI TIẾP"
         } else {
             "MÀN HÌNH ĐANG KHÓA — TRẢ LỜI CÂU HỎI ĐỂ MỞ"
         }
