@@ -115,7 +115,7 @@ object MathGrade7PlusEngine {
         val b = Random.nextInt(1, 9)
         val x0 = Random.nextInt(2, 7)
         val deriv = (2 * a * x0 + b).toDouble()
-        MathProblem(
+        return MathProblem(
             10,
             "Lớp 10+: Cho f(x) = ${a}x² + ${b}x. Tính đạo hàm f'($x0)",
             deriv,
