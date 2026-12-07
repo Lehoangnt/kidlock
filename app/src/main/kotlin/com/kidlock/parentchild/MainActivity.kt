@@ -24,7 +24,8 @@ class MainActivity : AppCompatActivity() {
     private lateinit var syncManager: SyncStateManager
     private lateinit var currentProblem: MathProblem
 
-    private var questionsRemaining: Int = 3
+    private var questionsRemaining: Int = 10
+    private var totalQuestionsInBatch: Int = 10
     private var rewardMinutes: Int = 15
     private val uiHandler = Handler(Looper.getMainLooper())
     private var pollTick = 0
@@ -59,8 +60,10 @@ class MainActivity : AppCompatActivity() {
         setContentView(binding.root)
 
         syncManager = SyncStateManager(this)
-        questionsRemaining = syncManager.requiredQuestions
+        totalQuestionsInBatch = syncManager.requiredQuestions.coerceAtLeast(10)
+        questionsRemaining = totalQuestionsInBatch
         rewardMinutes = if (syncManager.awaitingCycleChallenge) syncManager.extensionStepMinutes else 15
+
         binding.etRoomCode.setText(syncManager.roomCode)
         binding.etFirebaseUrl.setText(syncManager.firebaseDbUrl)
         binding.etNewPin.setText(syncManager.parentPin)
@@ -68,6 +71,8 @@ class MainActivity : AppCompatActivity() {
         binding.etStepMinutes.setText(syncManager.extensionStepMinutes.toString())
         binding.swLockOnWake.isChecked = syncManager.lockOnScreenWake
         binding.swLockOnExit.isChecked = syncManager.lockOnExit
+
+        MathGrade7PlusEngine.resetSession()
         loadNextProblem()
         setupListeners()
         refreshUi()
@@ -128,17 +133,18 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun loadNextProblem() {
-        currentProblem = MathGrade7PlusEngine.generate(
-            grade = syncManager.startingGrade,
+        val stepIndex = (totalQuestionsInBatch - questionsRemaining).coerceAtLeast(0)
+        currentProblem = MathGrade7PlusEngine.nextProblem(
+            stepIndex = stepIndex,
             streakWrong = syncManager.wrongStreak,
             cycleIndex = syncManager.extensionCycleCount
         )
         binding.tvQuestion.text = currentProblem.question
         binding.etAnswer.text?.clear()
         val modeLabel = if (syncManager.awaitingCycleChallenge) {
-            "Đủ ${syncManager.cycleIntervalMinutes}p chu kỳ — Giải để chơi tiếp +$rewardMinutes phút"
+            "Đủ ${syncManager.cycleIntervalMinutes}p chu kỳ — Còn $questionsRemaining câu (+$rewardMinutes phút)"
         } else {
-            "Mở khóa màn hình — Còn $questionsRemaining câu (+$rewardMinutes phút)"
+            "Mở khóa — Còn $questionsRemaining câu (Toán 7 NC & Anh 7, không trùng)"
         }
         binding.tvProgressInfo.text = "$modeLabel • Sai: +1 câu & +5 phút"
     }
@@ -167,11 +173,15 @@ class MainActivity : AppCompatActivity() {
             syncManager.role = "CHILD"
             syncManager.lockOnScreenWake = true
             syncManager.overlayChallengeActive = true
+            totalQuestionsInBatch = syncManager.requiredQuestions.coerceAtLeast(10)
+            questionsRemaining = totalQuestionsInBatch
+            MathGrade7PlusEngine.resetSession()
             syncManager.addEvent(
-                "Đã bật chế độ khóa màn hình — Khi mở sáng màn hình phải trả lời câu hỏi",
+                "Đã bật chế độ khóa màn hình — Cần giải $questionsRemaining câu Toán 7 NC & Anh 7",
                 "ARM_SCREEN_LOCK",
                 pushCloud = true
             )
+            loadNextProblem()
             syncOverlayWithService()
             refreshUi()
             Toast.makeText(this, "Đã bật khóa màn hình. Tắt màn hình rồi bật lại để kiểm tra.", Toast.LENGTH_LONG).show()
@@ -180,10 +190,12 @@ class MainActivity : AppCompatActivity() {
         binding.btnTriggerCycleNow.setOnClickListener {
             syncManager.awaitingCycleChallenge = true
             syncManager.overlayChallengeActive = true
-            questionsRemaining = 1
+            totalQuestionsInBatch = 10
+            questionsRemaining = 10
             rewardMinutes = syncManager.extensionStepMinutes
+            MathGrade7PlusEngine.resetSession()
             syncManager.addEvent(
-                "Kích hoạt mốc chu kỳ ${syncManager.cycleIntervalMinutes}p — Cần làm bài toán để chơi tiếp +${syncManager.extensionStepMinutes}p",
+                "Kích hoạt mốc chu kỳ ${syncManager.cycleIntervalMinutes}p — Cần làm 10 câu để chơi tiếp +${syncManager.extensionStepMinutes}p",
                 "CYCLE_CHALLENGE",
                 pushCloud = true
             )
@@ -202,8 +214,10 @@ class MainActivity : AppCompatActivity() {
                 "LOCK",
                 pushCloud = true
             )
-            questionsRemaining = syncManager.requiredQuestions
+            totalQuestionsInBatch = syncManager.requiredQuestions.coerceAtLeast(10)
+            questionsRemaining = totalQuestionsInBatch
             rewardMinutes = 15
+            MathGrade7PlusEngine.resetSession()
             loadNextProblem()
             syncOverlayWithService()
             refreshUi()
@@ -225,7 +239,7 @@ class MainActivity : AppCompatActivity() {
                 if (isCorrect) {
                     syncManager.wrongStreak = 0
                     questionsRemaining -= 1
-                    binding.tvAgentStatus.text = "Agent: Đáp án chính xác!"
+                    binding.tvAgentStatus.text = "Agent: Đáp án chính xác (${currentProblem.subject})!"
                     if (questionsRemaining <= 0) {
                         val wasCycle = syncManager.awaitingCycleChallenge
                         val addedSec = rewardMinutes * 60
@@ -236,19 +250,21 @@ class MainActivity : AppCompatActivity() {
                             syncManager.cycleUsedSeconds = 0
                             syncManager.extensionCycleCount = syncManager.extensionCycleCount + 1
                             syncManager.addEvent(
-                                "Con giải xong bài chu kỳ & được chơi tiếp +$rewardMinutes phút (Lần ${syncManager.extensionCycleCount})",
+                                "Con giải xong 10 câu chu kỳ & được chơi tiếp +$rewardMinutes phút (Lần ${syncManager.extensionCycleCount})",
                                 "CYCLE_EXTEND",
                                 pushCloud = true
                             )
                         } else {
                             syncManager.addEvent(
-                                "Con hoàn thành bài toán lớp ${currentProblem.grade} & mở khóa +$rewardMinutes phút",
+                                "Con hoàn thành đủ câu Toán 7 NC & Anh 7 & mở khóa +$rewardMinutes phút",
                                 "UNLOCK",
                                 pushCloud = true
                             )
                         }
-                        questionsRemaining = syncManager.requiredQuestions
+                        totalQuestionsInBatch = syncManager.requiredQuestions.coerceAtLeast(10)
+                        questionsRemaining = totalQuestionsInBatch
                         rewardMinutes = if (syncManager.awaitingCycleChallenge) syncManager.extensionStepMinutes else 15
+                        MathGrade7PlusEngine.resetSession()
                         loadNextProblem()
                         syncOverlayWithService()
                     } else {
@@ -259,9 +275,9 @@ class MainActivity : AppCompatActivity() {
                     questionsRemaining += 1
                     rewardMinutes += 5
                     binding.tvAgentStatus.text =
-                        "Agent: Sai! Đáp án đúng là ${currentProblem.displayAnswer}. Cộng thêm 1 bài & +5 phút."
+                        "Agent: Sai! Đáp án đúng là ${currentProblem.displayAnswer}. Cộng thêm 1 câu & +5 phút."
                     syncManager.addEvent(
-                        "Con làm sai bài lớp ${currentProblem.grade} -> +1 bài, tổng thưởng +$rewardMinutes phút",
+                        "Con làm sai (${currentProblem.topic}) -> +1 câu, tổng thưởng +$rewardMinutes phút",
                         "PENALTY",
                         pushCloud = true
                     )
@@ -497,16 +513,16 @@ class MainActivity : AppCompatActivity() {
 
         if (!isParentView && !unlocked) {
             binding.tvLockBanner.text = if (awaitingCycle) {
-                "ĐÃ ĐỦ ${cycleLimitMin}p CHU KỲ — HOÀN THÀNH BÀI TOÁN ĐỂ CHƠI TIẾP +${syncManager.extensionStepMinutes}p (HOẶC KHÓA MÁY)"
+                "ĐÃ ĐỦ ${cycleLimitMin}p CHU KỲ — HOÀN THÀNH BÀI ĐỂ CHƠI TIẾP +${syncManager.extensionStepMinutes}p (HOẶC KHÓA MÁY)"
             } else {
-                "MÀN HÌNH ĐANG KHÓA — GIẢI TOÁN LỚP 7+ ĐỂ MỞ KHÓA"
+                "MÀN HÌNH ĐANG KHÓA — GIẢI TOÁN 7 NC & ANH 7 ĐỂ MỞ KHÓA"
             }
             binding.btnDeclineAndLock.visibility = if (awaitingCycle) View.VISIBLE else View.GONE
         }
 
-      val eventsText = syncManager.getEvents().joinToString("\n") {
-    "• [${it.timestamp}] ${it.message}"
-}.ifEmpty { "Chưa có thông báo nào từ máy Con." }
+        val eventsText = syncManager.getEvents().joinToString("\n") {
+            "• [${it.timestamp}] ${it.message}"
+        }.ifEmpty { "Chưa có thông báo nào từ máy Con." }
         binding.tvEventsLog.text = eventsText
     }
 
