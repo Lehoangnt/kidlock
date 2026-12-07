@@ -504,10 +504,9 @@ class MainActivity : AppCompatActivity() {
             binding.btnDeclineAndLock.visibility = if (awaitingCycle) View.VISIBLE else View.GONE
         }
 
-        val eventsText = syncManager.getEvents().joinToString("
-") {
-            "• [${it.timestamp}] ${it.message}"
-        }.ifEmpty { "Chưa có thông báo nào từ máy Con." }
+      val eventsText = syncManager.getEvents().joinToString("\n") {
+    "• [${it.timestamp}] ${it.message}"
+}.ifEmpty { "Chưa có thông báo nào từ máy Con." }
         binding.tvEventsLog.text = eventsText
     }
 
