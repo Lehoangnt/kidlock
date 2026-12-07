@@ -1,0 +1,415 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B1220"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="KidLock v5 — Khóa Màn Hình &amp; Liên Kết 2 Máy"
+            android:textColor="#F8FAFC"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvRoomBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Phòng: 482910 • ĐÃ KHÓA • Cục bộ/JSON"
+            android:textColor="#38BDF8"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/tvTimerLive"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="#131E33"
+            android:padding="12dp"
+            android:text="Còn lại: 00:00 | Chu kỳ: 0/30p | Đã dùng: 2/195 phút"
+            android:textColor="#E2E8F0"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnRoleChild"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Chế độ Con" />
+
+            <Button
+                android:id="@+id/btnRoleParent"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="Bố Mẹ (PIN)" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnArmScreenLock"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#DC2626"
+            android:text="Bật Khóa Màn Hình (Thoát app / Tắt mở màn hình hỏi câu hỏi)"
+            android:textColor="#FFFFFF" />
+
+        <LinearLayout
+            android:id="@+id/panelChildUnlocked"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#112238"
+            android:orientation="vertical"
+            android:padding="14dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Đang sử dụng — Tới chu kỳ phải làm bài mới chơi tiếp"
+                android:textColor="#34D399"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnTriggerCycleNow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Test ngay mốc chu kỳ (Yêu cầu bài toán chơi tiếp)" />
+
+            <Button
+                android:id="@+id/btnFastForwardLock"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Tua nhanh hết giờ &amp; Tự khóa màn hình" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/panelChildLocked"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#1A1629"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:id="@+id/tvLockBanner"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MÀN HÌNH ĐANG KHÓA — GIẢI TOÁN LỚP 7+ ĐỂ MỞ KHÓA"
+                android:textColor="#F87171"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvProgressInfo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Còn 3 câu để mở khóa (+15 phút) • Sai: +1 câu &amp; +5 phút"
+                android:textColor="#CBD5E1"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/tvQuestion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Lớp 7: Tính giá trị biểu thức..."
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etAnswer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="#0F172A"
+                android:hint="Nhập đáp án số"
+                android:inputType="numberSigned|numberDecimal"
+                android:padding="10dp"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#64748B" />
+
+            <Button
+                android:id="@+id/btnSubmitAnswer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Nộp bài cho Agent chấm" />
+
+            <Button
+                android:id="@+id/btnDeclineAndLock"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Không làm bài tiếp -> Khóa máy ngay"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tvAgentStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Agent sẵn sàng kiểm tra bài làm."
+                android:textColor="#FBBF24"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/panelParent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#131E33"
+            android:orientation="vertical"
+            android:padding="14dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bảng Điều Khiển Phụ Huynh, PIN &amp; Khóa Màn Hình"
+                android:textColor="#38BDF8"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnGrant15m"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="+15 phút" />
+
+                <Button
+                    android:id="@+id/btnLockNow"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:text="Khóa ngay" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnResetUsed"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Reset thời gian đã dùng về 0p" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/etNewPin"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="#0F172A"
+                    android:hint="Mã PIN mới (vd: 1234)"
+                    android:inputType="numberPassword"
+                    android:padding="10dp"
+                    android:textColor="#FFFFFF" />
+
+                <Button
+                    android:id="@+id/btnSavePin"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="Lưu PIN" />
+            </LinearLayout>
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/swLockOnWake"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Bật màn hình điện thoại thì hiện câu hỏi khóa"
+                android:textColor="#E2E8F0" />
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/swLockOnExit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Thoát khỏi app khi đang khóa thì bật lại lớp khóa"
+                android:textColor="#E2E8F0" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/etCycleMinutes"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="#0F172A"
+                    android:hint="Chu kỳ (phút, vd 30)"
+                    android:inputType="number"
+                    android:padding="10dp"
+                    android:textColor="#FFFFFF" />
+
+                <EditText
+                    android:id="@+id/etStepMinutes"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:background="#0F172A"
+                    android:hint="Cộng thêm (phút, vd 5)"
+                    android:inputType="number"
+                    android:padding="10dp"
+                    android:textColor="#FFFFFF" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnSaveCycleConfig"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Lưu chu kỳ chơi &amp; số phút gia hạn" />
+
+            <Button
+                android:id="@+id/btnPermissionOverlay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Cấp quyền Đè màn hình (Overlay)" />
+
+            <Button
+                android:id="@+id/btnPermissionUsage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Cấp quyền Theo dõi thời gian dùng (UsageStats)" />
+
+            <EditText
+                android:id="@+id/etFirebaseUrl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="#0F172A"
+                android:hint="Firebase Realtime DB URL (tùy chọn, vd: https://xxx.firebaseio.com)"
+                android:inputType="textUri"
+                android:padding="10dp"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#64748B"
+                android:textSize="12sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/etRoomCode"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="#0F172A"
+                    android:hint="Mã phòng 6 số"
+                    android:inputType="number"
+                    android:padding="10dp"
+                    android:textColor="#FFFFFF" />
+
+                <Button
+                    android:id="@+id/btnSaveRoom"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="Lưu &amp; Đẩy" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnPullCloudNow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Kéo trạng thái mới nhất từ Firebase" />
+
+            <EditText
+                android:id="@+id/etSyncJson"
+                android:layout_width="match_parent"
+                android:layout_height="90dp"
+                android:layout_marginTop="8dp"
+                android:background="#0F172A"
+                android:gravity="top"
+                android:hint="JSON đồng bộ trạng thái giữa 2 máy"
+                android:padding="8dp"
+                android:textColor="#E2E8F0"
+                android:textSize="12sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnExportSync"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Xuất JSON" />
+
+                <Button
+                    android:id="@+id/btnImportSync"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:text="Nạp JSON" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Nhật ký thông báo từ máy Con:"
+                android:textColor="#F8FAFC"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvEventsLog"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:background="#0F172A"
+                android:padding="10dp"
+                android:text="Chưa có thông báo nào."
+                android:textColor="#CBD5E1"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
