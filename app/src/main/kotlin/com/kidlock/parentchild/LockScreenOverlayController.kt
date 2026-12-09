@@ -221,6 +221,7 @@ class LockScreenOverlayController(
                             pushCloud = true
                         )
                     }
+                    MathGrade7PlusEngine.onSessionCompleted(context)
                     hide()
                     onStateChanged()
                 } else {
@@ -272,6 +273,7 @@ class LockScreenOverlayController(
                 syncManager.overlayChallengeActive = false
                 syncManager.addEvent("Phụ huynh nhập PIN mở khóa màn hình (+15 phút)", "PARENT_APPROVE", pushCloud = true)
                 etPin.text?.clear()
+                MathGrade7PlusEngine.onSessionCompleted(context)
                 hide()
                 onStateChanged()
             } else {
