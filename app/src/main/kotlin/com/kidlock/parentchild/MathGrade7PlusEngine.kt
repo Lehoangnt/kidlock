@@ -21,7 +21,7 @@ object MathGrade7PlusEngine {
     const val ENGLISH_QUESTIONS_PER_SESSION = 10
     const val VIETNAMESE_QUESTIONS_PER_SESSION = 10
 
-    // Đổi URL này thành link raw JSON của bạn (VD: https://raw.githubusercontent.com/<user>/<repo>/main/kidlock_questions.json)
+    // Dán link Raw của kidlock_questions.json vào đây
     const val DEFAULT_REMOTE_URL = ""
 
     private const val PREFS_NAME = "kidlock_question_bank_prefs"
@@ -29,6 +29,7 @@ object MathGrade7PlusEngine {
     private const val KEY_CACHED_JSON = "cached_remote_questions_json"
 
     private val usedSignaturesHistory = LinkedHashSet<String>()
+    private var lastSessionSignatures: Set<String> = emptySet()
     private var remoteEnglishPool: List<MathProblem> = emptyList()
     private var remoteVietnamesePool: List<MathProblem> = emptyList()
     private var sessionDeck: List<MathProblem> = emptyList()
@@ -49,6 +50,17 @@ object MathGrade7PlusEngine {
             initialized = true
         }
 
+        if (remoteUrl.isNotBlank()) {
+            Thread {
+                refreshFromOnline(context, remoteUrl)
+            }.start()
+        }
+    }
+
+    fun onSessionCompleted(context: Context, remoteUrl: String = DEFAULT_REMOTE_URL) {
+        lastSessionSignatures = sessionDeck.map { it.signature }.toSet()
+        sessionDeck = emptyList()
+        deckCursor = 0
         if (remoteUrl.isNotBlank()) {
             Thread {
                 refreshFromOnline(context, remoteUrl)
@@ -186,7 +198,6 @@ object MathGrade7PlusEngine {
         val shuffled = sourcePool.shuffled()
         val picked = ArrayList<MathProblem>(count)
 
-        // Ưu tiên tuyệt đối các câu chưa từng xuất hiện ở các phiên trước & chưa dùng trong phiên này
         for (item in shuffled) {
             if (picked.size == count) break
             if (item.signature !in usedSignaturesHistory && item.signature !in sessionUsed) {
@@ -195,9 +206,15 @@ object MathGrade7PlusEngine {
             }
         }
 
-        // Nếu ngân hàng câu hỏi đã dùng hết toàn bộ lịch sử, tự xoay vòng lại nhưng vẫn tránh trùng trong cùng 1 phiên 20 câu
         if (picked.size < count) {
             usedSignaturesHistory.clear()
+            for (item in shuffled) {
+                if (picked.size == count) break
+                if (item.signature !in sessionUsed && item.signature !in lastSessionSignatures) {
+                    picked.add(item)
+                    sessionUsed.add(item.signature)
+                }
+            }
             for (item in shuffled) {
                 if (picked.size == count) break
                 if (item.signature !in sessionUsed) {
@@ -254,7 +271,7 @@ object MathGrade7PlusEngine {
     )
 
     private fun defaultVietnamesePool(): List<MathProblem> = listOf(
-        MathProblem(7, "Tiếng Việt", "Từ láy", "[Tiếng Việt] Điền từ láy tả dáng đi chậm rãi, thong thả: bước đi ___.", null, "thong thả", "thong thả", "VI_DEF_1"),
+        MathProblem(7, "Tiếng Việt", "Từ láy", "[Tiếng Việt] Điền từ láy tả dáng đi chậm rãi: bước đi ___.", null, "thong thả", "thong thả", "VI_DEF_1"),
         MathProblem(7, "Tiếng Việt", "Từ đồng nghĩa", "[Tiếng Việt] Từ đồng nghĩa với 'siêng năng' là gì? (2 từ)", null, "chăm chỉ", "chăm chỉ", "VI_DEF_2"),
         MathProblem(7, "Tiếng Việt", "Từ trái nghĩa", "[Tiếng Việt] Từ trái nghĩa với 'đoàn kết' là gì? (2 từ)", null, "chia rẽ", "chia rẽ", "VI_DEF_3"),
         MathProblem(7, "Tiếng Việt", "Chính tả", "[Tiếng Việt] Điền 's' hay 'x' vào chỗ trống: chim ___ẻo.", null, "s", "s", "VI_DEF_4"),
