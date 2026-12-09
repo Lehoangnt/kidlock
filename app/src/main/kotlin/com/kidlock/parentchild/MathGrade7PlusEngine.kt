@@ -23,7 +23,7 @@ object MathGrade7PlusEngine {
 
     // Dán link Raw của kidlock_questions.json trên nhánh main vào đây
     // Ví dụ: https://raw.githubusercontent.com/<user>/<repo>/main/kidlock_questions.json
-    const val DEFAULT_REMOTE_URL = ""
+    const val DEFAULT_REMOTE_URL = "https://raw.githubusercontent.com/Lehoangnt/kidlock/refs/heads/main/kidlock_questions.json"
 
     private const val PREFS_NAME = "kidlock_question_bank_prefs"
     private const val KEY_USED_SIGNATURES = "used_signatures_all_time"
