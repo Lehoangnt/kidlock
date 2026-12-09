@@ -21,7 +21,8 @@ object MathGrade7PlusEngine {
     const val ENGLISH_QUESTIONS_PER_SESSION = 10
     const val VIETNAMESE_QUESTIONS_PER_SESSION = 10
 
-    // Dán link Raw của kidlock_questions.json vào đây
+    // Dán link Raw của kidlock_questions.json trên nhánh main vào đây
+    // Ví dụ: https://raw.githubusercontent.com/<user>/<repo>/main/kidlock_questions.json
     const val DEFAULT_REMOTE_URL = ""
 
     private const val PREFS_NAME = "kidlock_question_bank_prefs"
@@ -103,8 +104,8 @@ object MathGrade7PlusEngine {
         return try {
             val root = JSONObject(jsonText)
             val enArr = root.optJSONArray("english")
-            val viArr = root.optJSONArray("vietnamese")
-            if (enArr == null || viArr == null) return false
+            val mathArr = root.optJSONArray("math") ?: root.optJSONArray("vietnamese")
+            if (enArr == null || mathArr == null) return false
 
             val parsedEn = ArrayList<MathProblem>()
             for (i in 0 until enArr.length()) {
@@ -120,7 +121,7 @@ object MathGrade7PlusEngine {
                         subject = "Tiếng Anh",
                         topic = topic,
                         question = q,
-                        answer = null,
+                        answer = ans.replace(",", ".").toDoubleOrNull(),
                         textAnswer = ans,
                         displayAnswer = ans,
                         signature = "EN_${id}_${q.hashCode()}"
@@ -128,31 +129,31 @@ object MathGrade7PlusEngine {
                 )
             }
 
-            val parsedVi = ArrayList<MathProblem>()
-            for (i in 0 until viArr.length()) {
-                val item = viArr.optJSONObject(i) ?: continue
+            val parsedMath = ArrayList<MathProblem>()
+            for (i in 0 until mathArr.length()) {
+                val item = mathArr.optJSONObject(i) ?: continue
                 val q = item.optString("question").trim()
                 val ans = item.optString("answer").trim()
                 if (q.isEmpty() || ans.isEmpty()) continue
-                val id = item.optString("id").trim().ifEmpty { "vi_remote_$i" }
-                val topic = item.optString("topic").trim().ifEmpty { "Tiếng Việt" }
-                parsedVi.add(
+                val id = item.optString("id").trim().ifEmpty { "math_remote_$i" }
+                val topic = item.optString("topic").trim().ifEmpty { "Toán" }
+                parsedMath.add(
                     MathProblem(
                         grade = 7,
-                        subject = "Tiếng Việt",
+                        subject = "Toán",
                         topic = topic,
                         question = q,
-                        answer = null,
+                        answer = ans.replace(",", ".").toDoubleOrNull(),
                         textAnswer = ans,
                         displayAnswer = ans,
-                        signature = "VI_${id}_${q.hashCode()}"
+                        signature = "MATH_${id}_${q.hashCode()}"
                     )
                 )
             }
 
-            if (parsedEn.size >= ENGLISH_QUESTIONS_PER_SESSION && parsedVi.size >= VIETNAMESE_QUESTIONS_PER_SESSION) {
+            if (parsedEn.size >= ENGLISH_QUESTIONS_PER_SESSION && parsedMath.size >= VIETNAMESE_QUESTIONS_PER_SESSION) {
                 remoteEnglishPool = parsedEn
-                remoteVietnamesePool = parsedVi
+                remoteVietnamesePool = parsedMath
                 true
             } else {
                 false
@@ -233,7 +234,7 @@ object MathGrade7PlusEngine {
         } else {
             defaultEnglishPool()
         }
-        val viPool = if (remoteVietnamesePool.size >= VIETNAMESE_QUESTIONS_PER_SESSION) {
+        val mathPool = if (remoteVietnamesePool.size >= VIETNAMESE_QUESTIONS_PER_SESSION) {
             remoteVietnamesePool
         } else {
             defaultVietnamesePool()
@@ -241,7 +242,7 @@ object MathGrade7PlusEngine {
 
         val sessionUsed = LinkedHashSet<String>()
         val selectedEn = pickUniqueQuestions(enPool, ENGLISH_QUESTIONS_PER_SESSION, sessionUsed)
-        val selectedVi = pickUniqueQuestions(viPool, VIETNAMESE_QUESTIONS_PER_SESSION, sessionUsed)
+        val selectedMath = pickUniqueQuestions(mathPool, VIETNAMESE_QUESTIONS_PER_SESSION, sessionUsed)
 
         usedSignaturesHistory.addAll(sessionUsed)
         context?.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
@@ -252,7 +253,7 @@ object MathGrade7PlusEngine {
         val merged = ArrayList<MathProblem>(TOTAL_SESSION_QUESTIONS)
         for (i in 0 until 10) {
             merged.add(selectedEn[i])
-            merged.add(selectedVi[i])
+            merged.add(selectedMath[i])
         }
         return merged
     }
@@ -271,32 +272,34 @@ object MathGrade7PlusEngine {
     )
 
     private fun defaultVietnamesePool(): List<MathProblem> = listOf(
-        MathProblem(7, "Tiếng Việt", "Từ láy", "[Tiếng Việt] Điền từ láy tả dáng đi chậm rãi: bước đi ___.", null, "thong thả", "thong thả", "VI_DEF_1"),
-        MathProblem(7, "Tiếng Việt", "Từ đồng nghĩa", "[Tiếng Việt] Từ đồng nghĩa với 'siêng năng' là gì? (2 từ)", null, "chăm chỉ", "chăm chỉ", "VI_DEF_2"),
-        MathProblem(7, "Tiếng Việt", "Từ trái nghĩa", "[Tiếng Việt] Từ trái nghĩa với 'đoàn kết' là gì? (2 từ)", null, "chia rẽ", "chia rẽ", "VI_DEF_3"),
-        MathProblem(7, "Tiếng Việt", "Chính tả", "[Tiếng Việt] Điền 's' hay 'x' vào chỗ trống: chim ___ẻo.", null, "s", "s", "VI_DEF_4"),
-        MathProblem(7, "Tiếng Việt", "Chính tả", "[Tiếng Việt] Điền 'tr' hay 'ch' vào chỗ trống: ___ung thực.", null, "tr", "tr", "VI_DEF_5"),
-        MathProblem(7, "Tiếng Việt", "Thành ngữ", "[Tiếng Việt] Hoàn thành thành ngữ: 'Ăn quả nhớ kẻ ___ cây'.", null, "trồng", "trồng", "VI_DEF_6"),
-        MathProblem(7, "Tiếng Việt", "Thành ngữ", "[Tiếng Việt] Hoàn thành thành ngữ: 'Gần mực thì đen, gần đèn thì ___'.", null, "sáng", "sáng", "VI_DEF_7"),
-        MathProblem(7, "Tiếng Việt", "Ngữ pháp", "[Tiếng Việt] Trong câu 'Mẹ đang nấu cơm', vị ngữ là gì? (3 từ)", null, "đang nấu cơm", "đang nấu cơm", "VI_DEF_8"),
-        MathProblem(7, "Tiếng Việt", "Từ loại", "[Tiếng Việt] Từ 'nhanh nhẹn' thuộc từ loại nào? (2 từ)", null, "tính từ", "tính từ", "VI_DEF_9"),
-        MathProblem(7, "Tiếng Việt", "Ca dao", "[Tiếng Việt] Điền từ còn thiếu: 'Công cha như núi Thái Sơn / Nghĩa mẹ như nước trong nguồn chảy ___'.", null, "ra", "ra", "VI_DEF_10")
+        MathProblem(7, "Toán", "Tính toán", "[Toán] Tính giá trị: 25 + 12 x 3 = ?", 61.0, "61", "61", "MATH_DEF_1"),
+        MathProblem(7, "Toán", "Tìm x", "[Toán] Tìm x biết: 2x + 10 = 24", 7.0, "7", "7", "MATH_DEF_2"),
+        MathProblem(7, "Toán", "Phần trăm", "[Toán] Tính 20% của 150", 30.0, "30", "30", "MATH_DEF_3"),
+        MathProblem(7, "Toán", "Lũy thừa", "[Toán] Tính: 2^3 x 2^2 = ?", 32.0, "32", "32", "MATH_DEF_4"),
+        MathProblem(7, "Toán", "Tính toán", "[Toán] Tính giá trị: 80 - 6 x 5 = ?", 50.0, "50", "50", "MATH_DEF_5"),
+        MathProblem(7, "Toán", "Tìm x", "[Toán] Tìm x biết: 3x + 6 = 21", 5.0, "5", "5", "MATH_DEF_6"),
+        MathProblem(7, "Toán", "Phần trăm", "[Toán] Tính 50% của 200", 100.0, "100", "100", "MATH_DEF_7"),
+        MathProblem(7, "Toán", "Lũy thừa", "[Toán] Tính: 3^2 x 3^1 = ?", 27.0, "27", "27", "MATH_DEF_8"),
+        MathProblem(7, "Toán", "Tính toán", "[Toán] Tính giá trị: 45 + 8 x 4 = ?", 77.0, "77", "77", "MATH_DEF_9"),
+        MathProblem(7, "Toán", "Tìm x", "[Toán] Tìm x biết: 4x + 12 = 32", 5.0, "5", "5", "MATH_DEF_10")
     )
 
     fun checkAnswer(problem: MathProblem, rawInput: String): Boolean {
         val trimmed = rawInput.trim()
         if (trimmed.isEmpty()) return false
 
-        val expectedText = problem.textAnswer
-        if (expectedText != null) {
-            val normInput = trimmed.lowercase().replace(Regex("""\s+"""), " ")
-            val normExpected = expectedText.lowercase().replace(Regex("""\s+"""), " ")
-            return normInput == normExpected
+        val expectedNum = problem.answer
+        if (expectedNum != null) {
+            val cleaned = trimmed.replace(",", ".")
+            val parsed = cleaned.toDoubleOrNull()
+            if (parsed != null && kotlin.math.abs(parsed - expectedNum) < 1e-3) {
+                return true
+            }
         }
 
-        val expectedNum = problem.answer ?: return false
-        val cleaned = trimmed.replace(",", ".")
-        val parsed = cleaned.toDoubleOrNull() ?: return false
-        return kotlin.math.abs(parsed - expectedNum) < 1e-3
+        val expectedText = problem.textAnswer ?: return false
+        val normInput = trimmed.lowercase().replace(Regex("""\s+"""), " ")
+        val normExpected = expectedText.lowercase().replace(Regex("""\s+"""), " ")
+        return normInput == normExpected
     }
 }
