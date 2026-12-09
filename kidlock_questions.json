@@ -1,9 +1,129 @@
 {
-  "version": 1,
-  "updated_at": "2026-12-09T18:33:14.865694+07:00",
-  "total_english": 20,
-  "total_math": 20,
+  "version": 2,
+  "updated_at": "2026-12-10T06:55:43.742901+07:00",
+  "total_english": 40,
+  "total_math": 40,
   "english": [
+    {
+      "id": "en_0021_2886",
+      "topic": "Animals",
+      "question": "[Anh] What color is a Steller's Jay?",
+      "answer": "blue and black"
+    },
+    {
+      "id": "en_0022_5153",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In \"Pokémon Sun and Moon\", Team Skull took over which town?",
+      "answer": "Po Town"
+    },
+    {
+      "id": "en_0023_9622",
+      "topic": "General Knowledge",
+      "question": "[Anh] What airline was the owner of the plane that crashed off the coast of Nova Scotia in 1998?",
+      "answer": "Swiss Air"
+    },
+    {
+      "id": "en_0024_3138",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In the game \"Cave Story,\" what is the character Balrog's catchphrase?",
+      "answer": "Huzzah!"
+    },
+    {
+      "id": "en_0025_5589",
+      "topic": "Entertainment: Japanese Anime & Manga",
+      "question": "[Anh] In \"To Love-Ru: Darkness\", which of the girls attempt making a harem for Rito Yuuki?",
+      "answer": "Momo Deviluke"
+    },
+    {
+      "id": "en_0026_8258",
+      "topic": "General Knowledge",
+      "question": "[Anh] When one is \"envious\", they are said to be what color?",
+      "answer": "Green"
+    },
+    {
+      "id": "en_0027_8384",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Who created the \"Metal Gear\" Series?",
+      "answer": "Hideo Kojima"
+    },
+    {
+      "id": "en_0028_1257",
+      "topic": "History",
+      "question": "[Anh] When was the Grand Patriotic War in the USSR concluded?",
+      "answer": "May 9th, 1945"
+    },
+    {
+      "id": "en_0029_9954",
+      "topic": "History",
+      "question": "[Anh] How did the Vikings call their short-lived colony in today's Canada?",
+      "answer": "Vínland"
+    },
+    {
+      "id": "en_0030_5707",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] What is the name of Rivers Cuomo's wife?",
+      "answer": "Kyoko Ito"
+    },
+    {
+      "id": "en_0031_2237",
+      "topic": "Politics",
+      "question": "[Anh] What candidate won the 2012 US Presidential Election?",
+      "answer": "Barack Obama"
+    },
+    {
+      "id": "en_0032_5484",
+      "topic": "Geography",
+      "question": "[Anh] The Hunua Ranges is located in...",
+      "answer": "New Zealand"
+    },
+    {
+      "id": "en_0033_7757",
+      "topic": "Mythology",
+      "question": "[Anh] What mythology did the god \"Apollo\" come from?",
+      "answer": "Greek and Roman"
+    },
+    {
+      "id": "en_0034_6699",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] Which year was the album \"Year of the Snitch\" by Death Grips released?",
+      "answer": "2018"
+    },
+    {
+      "id": "en_0035_2841",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Which of these is NOT a playable character in the 2016 video game Overwatch?",
+      "answer": "Invoker"
+    },
+    {
+      "id": "en_0036_9525",
+      "topic": "Geography",
+      "question": "[Anh] In which city is the Big Nickel located in Canada?",
+      "answer": "Sudbury, Ontario"
+    },
+    {
+      "id": "en_0037_1372",
+      "topic": "Entertainment: Japanese Anime & Manga",
+      "question": "[Anh] Who is the creator of the manga series \"One Piece\"?",
+      "answer": "Eiichiro Oda"
+    },
+    {
+      "id": "en_0038_4999",
+      "topic": "Science & Nature",
+      "question": "[Anh] Who made the discovery of X-rays?",
+      "answer": "Wilhelm Conrad Röntgen"
+    },
+    {
+      "id": "en_0039_8003",
+      "topic": "Vehicles",
+      "question": "[Anh] Which of the following countries has officially banned the civilian use of dash cams in cars?",
+      "answer": "Austria"
+    },
+    {
+      "id": "en_0040_1681",
+      "topic": "Science & Nature",
+      "question": "[Anh] 71% of the Earth's surface is made up of",
+      "answer": "Water"
+    },
     {
       "id": "en_0001_2966",
       "topic": "General Knowledge",
@@ -127,6 +247,126 @@
   ],
   "math": [
     {
+      "id": "math_0021_6692",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 36 = 48",
+      "answer": "3"
+    },
+    {
+      "id": "math_0022_8223",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 21 - 4 x 9 = ?",
+      "answer": "-15"
+    },
+    {
+      "id": "math_0023_8904",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 13 = 93",
+      "answer": "20"
+    },
+    {
+      "id": "math_0024_2830",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 17 = 248",
+      "answer": "21"
+    },
+    {
+      "id": "math_0025_2378",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 13 = 37",
+      "answer": "6"
+    },
+    {
+      "id": "math_0026_7301",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 25% của 150",
+      "answer": "37"
+    },
+    {
+      "id": "math_0027_1874",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 40% của 80",
+      "answer": "32"
+    },
+    {
+      "id": "math_0028_5915",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 33 = 125",
+      "answer": "23"
+    },
+    {
+      "id": "math_0029_8103",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 15 + 9 x 6 = ?",
+      "answer": "69"
+    },
+    {
+      "id": "math_0030_7516",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 36 = 204",
+      "answer": "24"
+    },
+    {
+      "id": "math_0031_5467",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 5^4 x 5^3 = ?",
+      "answer": "78125"
+    },
+    {
+      "id": "math_0032_8442",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 27 = 155",
+      "answer": "16"
+    },
+    {
+      "id": "math_0033_9631",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 60 - 17 x 10 = ?",
+      "answer": "-110"
+    },
+    {
+      "id": "math_0034_9662",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 5 = 215",
+      "answer": "21"
+    },
+    {
+      "id": "math_0035_4295",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 29 = 139",
+      "answer": "10"
+    },
+    {
+      "id": "math_0036_6058",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 62 + 14 x 7 = ?",
+      "answer": "160"
+    },
+    {
+      "id": "math_0037_8656",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 2^3 x 2^2 = ?",
+      "answer": "32"
+    },
+    {
+      "id": "math_0038_6794",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 6^4 x 6^1 = ?",
+      "answer": "7776"
+    },
+    {
+      "id": "math_0039_9779",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 2^4 x 2^2 = ?",
+      "answer": "64"
+    },
+    {
+      "id": "math_0040_8122",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 57 - 10 x 10 = ?",
+      "answer": "-43"
+    },
+    {
       "id": "math_0001_4790",
       "topic": "Lũy thừa",
       "question": "[Toán] Tính: 2^4 x 2^3 = ?",
@@ -248,6 +488,126 @@
     }
   ],
   "vietnamese": [
+    {
+      "id": "math_0021_6692",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 36 = 48",
+      "answer": "3"
+    },
+    {
+      "id": "math_0022_8223",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 21 - 4 x 9 = ?",
+      "answer": "-15"
+    },
+    {
+      "id": "math_0023_8904",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 13 = 93",
+      "answer": "20"
+    },
+    {
+      "id": "math_0024_2830",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 17 = 248",
+      "answer": "21"
+    },
+    {
+      "id": "math_0025_2378",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 13 = 37",
+      "answer": "6"
+    },
+    {
+      "id": "math_0026_7301",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 25% của 150",
+      "answer": "37"
+    },
+    {
+      "id": "math_0027_1874",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 40% của 80",
+      "answer": "32"
+    },
+    {
+      "id": "math_0028_5915",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 33 = 125",
+      "answer": "23"
+    },
+    {
+      "id": "math_0029_8103",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 15 + 9 x 6 = ?",
+      "answer": "69"
+    },
+    {
+      "id": "math_0030_7516",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 36 = 204",
+      "answer": "24"
+    },
+    {
+      "id": "math_0031_5467",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 5^4 x 5^3 = ?",
+      "answer": "78125"
+    },
+    {
+      "id": "math_0032_8442",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 27 = 155",
+      "answer": "16"
+    },
+    {
+      "id": "math_0033_9631",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 60 - 17 x 10 = ?",
+      "answer": "-110"
+    },
+    {
+      "id": "math_0034_9662",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 5 = 215",
+      "answer": "21"
+    },
+    {
+      "id": "math_0035_4295",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 29 = 139",
+      "answer": "10"
+    },
+    {
+      "id": "math_0036_6058",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 62 + 14 x 7 = ?",
+      "answer": "160"
+    },
+    {
+      "id": "math_0037_8656",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 2^3 x 2^2 = ?",
+      "answer": "32"
+    },
+    {
+      "id": "math_0038_6794",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 6^4 x 6^1 = ?",
+      "answer": "7776"
+    },
+    {
+      "id": "math_0039_9779",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 2^4 x 2^2 = ?",
+      "answer": "64"
+    },
+    {
+      "id": "math_0040_8122",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 57 - 10 x 10 = ?",
+      "answer": "-43"
+    },
     {
       "id": "math_0001_4790",
       "topic": "Lũy thừa",
