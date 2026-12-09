@@ -17,6 +17,12 @@ data class MathProblem(
     val signature: String
 )
 
+private data class EnTemplate(
+    val topic: String,
+    val question: String,
+    val answer: String
+)
+
 object MathGrade7PlusEngine {
     const val TOTAL_SESSION_QUESTIONS = 20
     const val ENGLISH_QUESTIONS_PER_SESSION = 10
@@ -236,103 +242,99 @@ object MathGrade7PlusEngine {
 
     private fun generateDiverseEnglish(): MathProblem {
         fallbackSeq++
-        return when (Random.nextInt(8)) {
+        val tpl: EnTemplate = when (Random.nextInt(8)) {
             0 -> {
-                val items = listOf(
-                    Triple("My brother", "play football after school", "plays"),
-                    Triple("She", "drink milk every morning", "drinks"),
-                    Triple("Tom", "read books before bedtime", "reads"),
-                    Triple("Lan", "ride her bike to school", "rides"),
-                    Triple("He", "wash his hands before meals", "washes")
+                val list = listOf(
+                    EnTemplate("Present Simple", "[Anh] My brother usually ___ (play) football after school. (1 từ)", "plays"),
+                    EnTemplate("Present Simple", "[Anh] She always ___ (drink) milk in the morning. (1 từ)", "drinks"),
+                    EnTemplate("Present Simple", "[Anh] Tom often ___ (read) books before bedtime. (1 từ)", "reads"),
+                    EnTemplate("Present Simple", "[Anh] Lan usually ___ (ride) her bike to school. (1 từ)", "rides"),
+                    EnTemplate("Present Simple", "[Anh] He always ___ (wash) his hands before meals. (1 từ)", "washes")
                 )
-                val x = items[Random.nextInt(items.size)]
-                val q = "[Anh] ${x.first} usually ___ (${x.second.substringBefore(" ")}) every day. (1 từ)"
-                MathProblem(7, "Tiếng Anh", "Present Simple", q, null, x.third, x.third, "EN_DIV_${fallbackSeq}_${q.hashCode()}")
+                list[Random.nextInt(list.size)]
             }
             1 -> {
-                val items = listOf(
-                    Triple("They", "not go", "don't go"),
-                    Triple("He", "not like", "doesn't like"),
-                    Triple("She", "not eat", "doesn't eat"),
-                    Triple("We", "not watch", "don't watch")
+                val list = listOf(
+                    EnTemplate("Present Simple (-)", "[Anh] They ___ (not go) to fast food stalls on weekdays. (2 từ)", "don't go"),
+                    EnTemplate("Present Simple (-)", "[Anh] He ___ (not like) bitter coffee. (2 từ)", "doesn't like"),
+                    EnTemplate("Present Simple (-)", "[Anh] She ___ (not eat) candy at night. (2 từ)", "doesn't eat"),
+                    EnTemplate("Present Simple (-)", "[Anh] We ___ (not watch) TV during study time. (2 từ)", "don't watch")
                 )
-                val x = items[Random.nextInt(items.size)]
-                val q = "[Anh] ${x.first} ___ (${x.second}) fast food on weekdays. (2 từ)"
-                MathProblem(7, "Tiếng Anh", "Present Simple (-)", q, null, x.third, x.third, "EN_DIV_${fallbackSeq}_${q.hashCode()}")
+                list[Random.nextInt(list.size)]
             }
             2 -> {
-                val items = listOf(
-                    Triple("yesterday", "go", "went"),
-                    Triple("last Sunday", "visit", "visited"),
-                    Triple("two days ago", "buy", "bought"),
-                    Triple("last night", "see", "saw"),
-                    Triple("yesterday morning", "write", "wrote")
+                val list = listOf(
+                    EnTemplate("Past Simple", "[Anh] We ___ (go) to the library yesterday. (1 từ)", "went"),
+                    EnTemplate("Past Simple", "[Anh] They ___ (visit) their grandparents last Sunday. (1 từ)", "visited"),
+                    EnTemplate("Past Simple", "[Anh] She ___ (buy) a new notebook two days ago. (1 từ)", "bought"),
+                    EnTemplate("Past Simple", "[Anh] He ___ (see) a big dog last night. (1 từ)", "saw"),
+                    EnTemplate("Past Simple", "[Anh] I ___ (write) a letter yesterday morning. (1 từ)", "wrote")
                 )
-                val x = items[Random.nextInt(items.size)]
-                val q = "[Anh] We ___ (${x.second}) to the library ${x.first}. (1 từ)"
-                MathProblem(7, "Tiếng Anh", "Past Simple", q, null, x.third, x.third, "EN_DIV_${fallbackSeq}_${q.hashCode()}")
+                list[Random.nextInt(list.size)]
             }
             3 -> {
-                val items = listOf(
-                    Triple("easy", "easier"),
-                    Triple("fast", "faster"),
-                    Triple("tall", "taller"),
-                    Triple("big", "bigger"),
-                    Triple("expensive", "more expensive"),
-                    Triple("interesting", "more interesting")
+                val list = listOf(
+                    EnTemplate("Comparative", "[Anh] This task is ___ (easy) than the last one. (1 từ)", "easier"),
+                    EnTemplate("Comparative", "[Anh] A train is ___ (fast) than a bicycle. (1 từ)", "faster"),
+                    EnTemplate("Comparative", "[Anh] Minh is ___ (tall) than Nam. (1 từ)", "taller"),
+                    EnTemplate("Comparative", "[Anh] This box is ___ (big) than that box. (1 từ)", "bigger"),
+                    EnTemplate("Comparative", "[Anh] This bag is ___ (expensive) than that one. (2 từ)", "more expensive"),
+                    EnTemplate("Comparative", "[Anh] Math is ___ (interesting) than this game. (2 từ)", "more interesting")
                 )
-                val x = items[Random.nextInt(items.size)]
-                val q = "[Anh] This task is ___ (${x.first}) than the last one."
-                MathProblem(7, "Tiếng Anh", "Comparative", q, null, x.second, x.second, "EN_DIV_${fallbackSeq}_${q.hashCode()}")
+                list[Random.nextInt(list.size)]
             }
             4 -> {
-                val items = listOf(
-                    Pair("7:30 a.m.", "at"),
-                    Pair("Monday morning", "on"),
-                    Pair("July", "in"),
-                    Pair("noon", "at"),
-                    Pair("Friday", "on"),
-                    Pair("winter", "in")
+                val list = listOf(
+                    EnTemplate("Preposition", "[Anh] Our class starts ___ 7:30 a.m. (in / on / at)", "at"),
+                    EnTemplate("Preposition", "[Anh] Our exam is ___ Monday morning. (in / on / at)", "on"),
+                    EnTemplate("Preposition", "[Anh] We go on vacation ___ July. (in / on / at)", "in"),
+                    EnTemplate("Preposition", "[Anh] Lunch break begins ___ noon. (in / on / at)", "at"),
+                    EnTemplate("Preposition", "[Anh] There is no school ___ Sunday. (in / on / at)", "on"),
+                    EnTemplate("Preposition", "[Anh] It is cold ___ winter. (in / on / at)", "in")
                 )
-                val x = items[Random.nextInt(items.size)]
-                val q = "[Anh] Our class starts ___ ${x.first}. (in / on / at)"
-                MathProblem(7, "Tiếng Anh", "Preposition", q, null, x.second, x.second, "EN_DIV_${fallbackSeq}_${q.hashCode()}")
+                list[Random.nextInt(list.size)]
             }
             5 -> {
-                val items = listOf(
-                    Triple("Look! The birds", "fly", "are flying"),
-                    Triple("Listen! The baby", "cry", "is crying"),
-                    Triple("Be quiet! They", "study", "are studying"),
-                    Triple("Look! The dog", "run", "is running")
+                val list = listOf(
+                    EnTemplate("Present Continuous", "[Anh] Look! The birds ___ (fly) in the sky right now. (2 từ)", "are flying"),
+                    EnTemplate("Present Continuous", "[Anh] Listen! The baby ___ (cry) in the room. (2 từ)", "is crying"),
+                    EnTemplate("Present Continuous", "[Anh] Be quiet! They ___ (study) for the test. (2 từ)", "are studying"),
+                    EnTemplate("Present Continuous", "[Anh] Look! The dog ___ (run) in the yard. (2 từ)", "is running")
                 )
-                val x = items[Random.nextInt(items.size)]
-                val q = "[Anh] ${x.first} ___ (${x.second}) right now. (2 từ)"
-                MathProblem(7, "Tiếng Anh", "Present Continuous", q, null, x.third, x.third, "EN_DIV_${fallbackSeq}_${q.hashCode()}")
+                list[Random.nextInt(list.size)]
             }
             6 -> {
-                val items = listOf(
-                    Triple("I think it", "rain", "will rain"),
-                    Triple("She promises she", "help", "will help"),
-                    Triple("We hope we", "win", "will win"),
-                    Triple("He says he", "come", "will come")
+                val list = listOf(
+                    EnTemplate("Future Simple", "[Anh] I think it ___ (rain) tomorrow afternoon. (2 từ)", "will rain"),
+                    EnTemplate("Future Simple", "[Anh] She promises she ___ (help) us tomorrow. (2 từ)", "will help"),
+                    EnTemplate("Future Simple", "[Anh] We hope we ___ (win) the match tomorrow. (2 từ)", "will win"),
+                    EnTemplate("Future Simple", "[Anh] He says he ___ (come) early tomorrow. (2 từ)", "will come")
                 )
-                val x = items[Random.nextInt(items.size)]
-                val q = "[Anh] ${x.first} ___ (${x.second}) tomorrow. (2 từ)"
-                MathProblem(7, "Tiếng Anh", "Future Simple", q, null, x.third, x.third, "EN_DIV_${fallbackSeq}_${q.hashCode()}")
+                list[Random.nextInt(list.size)]
             }
             else -> {
-                val items = listOf(
-                    Pair("Opposite of 'hot'", "cold"),
-                    Pair("Opposite of 'big'", "small"),
-                    Pair("Opposite of 'fast'", "slow"),
-                    Pair("Opposite of 'happy'", "sad"),
-                    Pair("Opposite of 'early'", "late")
+                val list = listOf(
+                    EnTemplate("Vocabulary", "[Anh] Opposite of 'hot': ___", "cold"),
+                    EnTemplate("Vocabulary", "[Anh] Opposite of 'big': ___", "small"),
+                    EnTemplate("Vocabulary", "[Anh] Opposite of 'fast': ___", "slow"),
+                    EnTemplate("Vocabulary", "[Anh] Opposite of 'happy': ___", "sad"),
+                    EnTemplate("Vocabulary", "[Anh] Opposite of 'early': ___", "late")
                 )
-                val x = items[Random.nextInt(items.size)]
-                val q = "[Anh] ${x.first}: ___"
-                MathProblem(7, "Tiếng Anh", "Vocabulary", q, null, x.second, x.second, "EN_DIV_${fallbackSeq}_${q.hashCode()}")
+                list[Random.nextInt(list.size)]
             }
         }
+
+        val sig = "EN_DIV_${fallbackSeq}_${tpl.question.hashCode()}"
+        return MathProblem(
+            grade = 7,
+            subject = "Tiếng Anh",
+            topic = tpl.topic,
+            question = tpl.question,
+            answer = null,
+            textAnswer = tpl.answer,
+            displayAnswer = tpl.answer,
+            signature = sig
+        )
     }
 
     private fun generateDiverseMath(): MathProblem {
