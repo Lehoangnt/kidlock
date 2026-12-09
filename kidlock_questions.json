@@ -1,0 +1,372 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-09T18:33:14.865694+07:00",
+  "total_english": 20,
+  "total_math": 20,
+  "english": [
+    {
+      "id": "en_0001_2966",
+      "topic": "General Knowledge",
+      "question": "[Anh] Which is the second largest native language spoken in Spain by numbers of speakers?",
+      "answer": "Catalan"
+    },
+    {
+      "id": "en_0002_3362",
+      "topic": "History",
+      "question": "[Anh] Which U.S. President was famously 'attacked' by a swimming rabbit?",
+      "answer": "Jimmy Carter"
+    },
+    {
+      "id": "en_0003_1659",
+      "topic": "General Knowledge",
+      "question": "[Anh] Which of the three astronauts of the Apollo 11 spaceflight did NOT walk on the moon?",
+      "answer": "Michael Collins"
+    },
+    {
+      "id": "en_0004_2937",
+      "topic": "Entertainment: Japanese Anime & Manga",
+      "question": "[Anh] Who is the horror manga artist who made Uzumaki?",
+      "answer": "Junji Ito"
+    },
+    {
+      "id": "en_0005_1258",
+      "topic": "Entertainment: Television",
+      "question": "[Anh] In the cartoon 'SpongeBob SquarePants', what did the acronym E.V.I.L stand for?",
+      "answer": "Every Villain Is Lemons"
+    },
+    {
+      "id": "en_0006_9191",
+      "topic": "Science: Computers",
+      "question": "[Anh] What five letter word is the motto of the IBM Computer company?",
+      "answer": "Think"
+    },
+    {
+      "id": "en_0007_5653",
+      "topic": "Entertainment: Board Games",
+      "question": "[Anh] The board game, Nightmare was released in what year?",
+      "answer": "1991"
+    },
+    {
+      "id": "en_0008_9768",
+      "topic": "Science & Nature",
+      "question": "[Anh] What is the chemical formula for ammonia?",
+      "answer": "NH3"
+    },
+    {
+      "id": "en_0009_9243",
+      "topic": "Entertainment: Comics",
+      "question": "[Anh] In 1978, Superman teamed up with what celebrity, to defeat an alien invasion?",
+      "answer": "Muhammad Ali"
+    },
+    {
+      "id": "en_0010_6155",
+      "topic": "Entertainment: Film",
+      "question": "[Anh] What is the oldest Disney film?",
+      "answer": "Snow White and the Seven Dwarfs"
+    },
+    {
+      "id": "en_0011_8469",
+      "topic": "Geography",
+      "question": "[Anh] All of the following are classified as Finno-Ugric languages EXCEPT:",
+      "answer": "Samoyedic"
+    },
+    {
+      "id": "en_0012_7185",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] A Caixa Malacacheta is what kind of musical instrument which is commonly used in Latin American music?",
+      "answer": "Snare Drum"
+    },
+    {
+      "id": "en_0013_7807",
+      "topic": "Science: Computers",
+      "question": "[Anh] Which coding language was the #1 programming language in terms of usage on GitHub in 2015?",
+      "answer": "JavaScript"
+    },
+    {
+      "id": "en_0014_7832",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] What was the original name of  \"Minecraft\"?",
+      "answer": "Cave Game"
+    },
+    {
+      "id": "en_0015_6192",
+      "topic": "Entertainment: Film",
+      "question": "[Anh] What is the name of James Dean's character in the 1955 movie \"Rebel Without a Cause\"?",
+      "answer": "Jim Stark"
+    },
+    {
+      "id": "en_0016_2081",
+      "topic": "Art",
+      "question": "[Anh] Who painted \"Swans Reflecting Elephants\", \"Sleep\", and \"The Persistence of Memory\"?",
+      "answer": "Salvador Dali"
+    },
+    {
+      "id": "en_0017_6165",
+      "topic": "General Knowledge",
+      "question": "[Anh] According to the 2014-2015 Australian Bureau of Statistics, what percentage of Australians were born overseas?",
+      "answer": "28%"
+    },
+    {
+      "id": "en_0018_4990",
+      "topic": "Entertainment: Film",
+      "question": "[Anh] Which sci-fi cult films plot concerns aliens attempting to prevent humans from creating a doomsday weapon?",
+      "answer": "Plan 9 from Outer Space"
+    },
+    {
+      "id": "en_0019_4272",
+      "topic": "Entertainment: Books",
+      "question": "[Anh] What was the name of Captain Nemo's submarine in \"20,000 Leagues Under the Sea\"?",
+      "answer": "The Nautilus"
+    },
+    {
+      "id": "en_0020_3601",
+      "topic": "Science: Computers",
+      "question": "[Anh] Which of these was the name of a bug found in April 2014 in the publicly available OpenSSL cryptography library?",
+      "answer": "Heartbleed"
+    }
+  ],
+  "math": [
+    {
+      "id": "math_0001_4790",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 2^4 x 2^3 = ?",
+      "answer": "128"
+    },
+    {
+      "id": "math_0002_1977",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 5^2 x 5^3 = ?",
+      "answer": "3125"
+    },
+    {
+      "id": "math_0003_7687",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 5^2 x 5^1 = ?",
+      "answer": "125"
+    },
+    {
+      "id": "math_0004_3069",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 39 - 10 x 9 = ?",
+      "answer": "-51"
+    },
+    {
+      "id": "math_0005_3013",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 25% của 400",
+      "answer": "100"
+    },
+    {
+      "id": "math_0006_5280",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 24 = 79",
+      "answer": "5"
+    },
+    {
+      "id": "math_0007_9801",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 36 = 108",
+      "answer": "24"
+    },
+    {
+      "id": "math_0008_8330",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 43 = 63",
+      "answer": "4"
+    },
+    {
+      "id": "math_0009_3700",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 17 = 59",
+      "answer": "14"
+    },
+    {
+      "id": "math_0010_7345",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 14 + 24 x 11 = ?",
+      "answer": "278"
+    },
+    {
+      "id": "math_0011_9866",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 3^3 x 3^2 = ?",
+      "answer": "243"
+    },
+    {
+      "id": "math_0012_8148",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 5 = 110",
+      "answer": "21"
+    },
+    {
+      "id": "math_0013_3740",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 4^4 x 4^1 = ?",
+      "answer": "1024"
+    },
+    {
+      "id": "math_0014_8131",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 9x + 12 = 111",
+      "answer": "11"
+    },
+    {
+      "id": "math_0015_2856",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 6^2 x 6^2 = ?",
+      "answer": "1296"
+    },
+    {
+      "id": "math_0016_6383",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 40% của 50",
+      "answer": "20"
+    },
+    {
+      "id": "math_0017_2785",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 5^3 x 5^2 = ?",
+      "answer": "3125"
+    },
+    {
+      "id": "math_0018_4164",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 33 - 22 x 12 = ?",
+      "answer": "-231"
+    },
+    {
+      "id": "math_0019_1362",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 3^3 x 3^1 = ?",
+      "answer": "81"
+    },
+    {
+      "id": "math_0020_4689",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 61 + 8 x 12 = ?",
+      "answer": "157"
+    }
+  ],
+  "vietnamese": [
+    {
+      "id": "math_0001_4790",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 2^4 x 2^3 = ?",
+      "answer": "128"
+    },
+    {
+      "id": "math_0002_1977",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 5^2 x 5^3 = ?",
+      "answer": "3125"
+    },
+    {
+      "id": "math_0003_7687",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 5^2 x 5^1 = ?",
+      "answer": "125"
+    },
+    {
+      "id": "math_0004_3069",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 39 - 10 x 9 = ?",
+      "answer": "-51"
+    },
+    {
+      "id": "math_0005_3013",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 25% của 400",
+      "answer": "100"
+    },
+    {
+      "id": "math_0006_5280",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 24 = 79",
+      "answer": "5"
+    },
+    {
+      "id": "math_0007_9801",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 36 = 108",
+      "answer": "24"
+    },
+    {
+      "id": "math_0008_8330",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 43 = 63",
+      "answer": "4"
+    },
+    {
+      "id": "math_0009_3700",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 17 = 59",
+      "answer": "14"
+    },
+    {
+      "id": "math_0010_7345",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 14 + 24 x 11 = ?",
+      "answer": "278"
+    },
+    {
+      "id": "math_0011_9866",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 3^3 x 3^2 = ?",
+      "answer": "243"
+    },
+    {
+      "id": "math_0012_8148",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 5 = 110",
+      "answer": "21"
+    },
+    {
+      "id": "math_0013_3740",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 4^4 x 4^1 = ?",
+      "answer": "1024"
+    },
+    {
+      "id": "math_0014_8131",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 9x + 12 = 111",
+      "answer": "11"
+    },
+    {
+      "id": "math_0015_2856",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 6^2 x 6^2 = ?",
+      "answer": "1296"
+    },
+    {
+      "id": "math_0016_6383",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 40% của 50",
+      "answer": "20"
+    },
+    {
+      "id": "math_0017_2785",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 5^3 x 5^2 = ?",
+      "answer": "3125"
+    },
+    {
+      "id": "math_0018_4164",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 33 - 22 x 12 = ?",
+      "answer": "-231"
+    },
+    {
+      "id": "math_0019_1362",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 3^3 x 3^1 = ?",
+      "answer": "81"
+    },
+    {
+      "id": "math_0020_4689",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 61 + 8 x 12 = ?",
+      "answer": "157"
+    }
+  ]
+}
