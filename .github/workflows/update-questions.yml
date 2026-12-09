@@ -1,0 +1,36 @@
+name: Auto Update KidLock Questions
+
+on:
+  schedule:
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-json:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate new unique questions
+        run: python scripts/generate_questions.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add kidlock_questions.json
+          if git diff --staged --quiet; then
+            echo "No new questions generated"
+          else
+            git commit -m "chore: append new non-repeating English and Math questions"
+            git push
+          fi
