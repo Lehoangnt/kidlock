@@ -1,9 +1,129 @@
 {
-  "version": 3,
-  "updated_at": "2026-12-11T07:02:43.719414+07:00",
-  "total_english": 60,
-  "total_math": 60,
+  "version": 4,
+  "updated_at": "2026-12-12T06:58:09.581222+07:00",
+  "total_english": 80,
+  "total_math": 80,
   "english": [
+    {
+      "id": "en_0061_5569",
+      "topic": "Sports",
+      "question": "[Anh] Which portuguese island is soccer player Cristiano Ronaldo from?",
+      "answer": "Madeira"
+    },
+    {
+      "id": "en_0062_4533",
+      "topic": "Geography",
+      "question": "[Anh] What is the name of rocky region that spans most of eastern Canada?",
+      "answer": "Canadian Shield"
+    },
+    {
+      "id": "en_0063_2885",
+      "topic": "Science & Nature",
+      "question": "[Anh] What is the standard SI unit for luminous intensity?",
+      "answer": "Candela"
+    },
+    {
+      "id": "en_0064_7596",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In the beginning of the game \"Sonic Adventure\", what color Chaos Emerald does Tails own?",
+      "answer": "Purple"
+    },
+    {
+      "id": "en_0065_4012",
+      "topic": "General Knowledge",
+      "question": "[Anh] Which of these is NOT considered to be a colour that makes up the rainbow?",
+      "answer": "Pink"
+    },
+    {
+      "id": "en_0066_4333",
+      "topic": "Art",
+      "question": "[Anh] The painting \"The Starry Night\" by Vincent van Gogh was part of which art movement?",
+      "answer": "Post-Impressionism"
+    },
+    {
+      "id": "en_0067_7554",
+      "topic": "Celebrities",
+      "question": "[Anh] Which school in Surrey, England did Steve Backshall attend?",
+      "answer": "Collingwood College"
+    },
+    {
+      "id": "en_0068_5037",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] What is the fastest speed possible in Trackmania²: Stadium?",
+      "answer": "1000  km/h"
+    },
+    {
+      "id": "en_0069_7509",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In Cook, Serve, Delicious!, which food is NOT included in the game?",
+      "answer": "Pie"
+    },
+    {
+      "id": "en_0070_1664",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] Whose signature guitar technique is called the \"windmill\"?",
+      "answer": "Pete Townshend"
+    },
+    {
+      "id": "en_0071_4502",
+      "topic": "Entertainment: Film",
+      "question": "[Anh] Who played Deputy Marshal Samuel Gerard in the 1993 film \"The Fugitive\"?",
+      "answer": "Tommy Lee Jones"
+    },
+    {
+      "id": "en_0072_6754",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] Which one of these songs did the group \"Men At Work\" NOT make?",
+      "answer": "Safety Dance"
+    },
+    {
+      "id": "en_0073_5219",
+      "topic": "General Knowledge",
+      "question": "[Anh] In a standard set of playing cards, which is the only king without a moustache?",
+      "answer": "Hearts"
+    },
+    {
+      "id": "en_0074_5004",
+      "topic": "Vehicles",
+      "question": "[Anh] What was the name of the first front-wheel-drive car produced by Datsun (now Nissan)?",
+      "answer": "Cherry"
+    },
+    {
+      "id": "en_0075_1516",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] What is the real name of prominent electronic musician Aphex Twin?",
+      "answer": "Richard D. James"
+    },
+    {
+      "id": "en_0076_2753",
+      "topic": "Entertainment: Board Games",
+      "question": "[Anh] In \"Magic: The Gathering\", during the design for Planar Chaos, what color did the developers think of adding in as the sixth color?",
+      "answer": "Purple"
+    },
+    {
+      "id": "en_0077_8501",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] How many different notes is the tune, \"Song of Healing\", comprised of in \"The Legend of Zelda: Majora's Mask\"?",
+      "answer": "3"
+    },
+    {
+      "id": "en_0078_8089",
+      "topic": "Geography",
+      "question": "[Anh] Which continent is considered the largest and most populous continent in the world?",
+      "answer": "Asia"
+    },
+    {
+      "id": "en_0079_6142",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In which \"Call of Duty\" game are the \"Apothicons\" introduced in the Zombies mode?",
+      "answer": "Call Of Duty: Black Ops III"
+    },
+    {
+      "id": "en_0080_9239",
+      "topic": "Vehicles",
+      "question": "[Anh] When was Tesla founded?",
+      "answer": "2003"
+    },
     {
       "id": "en_0041_6140",
       "topic": "Science & Nature",
@@ -367,6 +487,126 @@
   ],
   "math": [
     {
+      "id": "math_0061_6801",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 44 = 148",
+      "answer": "13"
+    },
+    {
+      "id": "math_0062_4276",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 20 = 72",
+      "answer": "26"
+    },
+    {
+      "id": "math_0063_9995",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 31 = 88",
+      "answer": "19"
+    },
+    {
+      "id": "math_0064_6780",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 20% của 120",
+      "answer": "24"
+    },
+    {
+      "id": "math_0065_4645",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 15% của 50",
+      "answer": "7"
+    },
+    {
+      "id": "math_0066_3214",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 15% của 150",
+      "answer": "22"
+    },
+    {
+      "id": "math_0067_6771",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 60 + 22 x 8 = ?",
+      "answer": "236"
+    },
+    {
+      "id": "math_0068_1197",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 10 = 118",
+      "answer": "18"
+    },
+    {
+      "id": "math_0069_3471",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 5 = 305",
+      "answer": "25"
+    },
+    {
+      "id": "math_0070_8382",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 10% của 120",
+      "answer": "12"
+    },
+    {
+      "id": "math_0071_6295",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 4^4 x 4^2 = ?",
+      "answer": "4096"
+    },
+    {
+      "id": "math_0072_5252",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 71 - 4 x 12 = ?",
+      "answer": "23"
+    },
+    {
+      "id": "math_0073_2111",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 69 - 5 x 3 = ?",
+      "answer": "54"
+    },
+    {
+      "id": "math_0074_5401",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 9 = 74",
+      "answer": "13"
+    },
+    {
+      "id": "math_0075_8966",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 4^2 x 4^3 = ?",
+      "answer": "1024"
+    },
+    {
+      "id": "math_0076_6017",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 50% của 400",
+      "answer": "200"
+    },
+    {
+      "id": "math_0077_2107",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 6^4 x 6^3 = ?",
+      "answer": "279936"
+    },
+    {
+      "id": "math_0078_9333",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 15% của 400",
+      "answer": "60"
+    },
+    {
+      "id": "math_0079_6889",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 4^4 x 4^3 = ?",
+      "answer": "16384"
+    },
+    {
+      "id": "math_0080_9389",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 20% của 400",
+      "answer": "80"
+    },
+    {
       "id": "math_0041_3942",
       "topic": "Lũy thừa",
       "question": "[Toán] Tính: 4^3 x 4^3 = ?",
@@ -728,6 +968,126 @@
     }
   ],
   "vietnamese": [
+    {
+      "id": "math_0061_6801",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 44 = 148",
+      "answer": "13"
+    },
+    {
+      "id": "math_0062_4276",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 20 = 72",
+      "answer": "26"
+    },
+    {
+      "id": "math_0063_9995",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 31 = 88",
+      "answer": "19"
+    },
+    {
+      "id": "math_0064_6780",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 20% của 120",
+      "answer": "24"
+    },
+    {
+      "id": "math_0065_4645",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 15% của 50",
+      "answer": "7"
+    },
+    {
+      "id": "math_0066_3214",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 15% của 150",
+      "answer": "22"
+    },
+    {
+      "id": "math_0067_6771",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 60 + 22 x 8 = ?",
+      "answer": "236"
+    },
+    {
+      "id": "math_0068_1197",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 10 = 118",
+      "answer": "18"
+    },
+    {
+      "id": "math_0069_3471",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 5 = 305",
+      "answer": "25"
+    },
+    {
+      "id": "math_0070_8382",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 10% của 120",
+      "answer": "12"
+    },
+    {
+      "id": "math_0071_6295",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 4^4 x 4^2 = ?",
+      "answer": "4096"
+    },
+    {
+      "id": "math_0072_5252",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 71 - 4 x 12 = ?",
+      "answer": "23"
+    },
+    {
+      "id": "math_0073_2111",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 69 - 5 x 3 = ?",
+      "answer": "54"
+    },
+    {
+      "id": "math_0074_5401",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 9 = 74",
+      "answer": "13"
+    },
+    {
+      "id": "math_0075_8966",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 4^2 x 4^3 = ?",
+      "answer": "1024"
+    },
+    {
+      "id": "math_0076_6017",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 50% của 400",
+      "answer": "200"
+    },
+    {
+      "id": "math_0077_2107",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 6^4 x 6^3 = ?",
+      "answer": "279936"
+    },
+    {
+      "id": "math_0078_9333",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 15% của 400",
+      "answer": "60"
+    },
+    {
+      "id": "math_0079_6889",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 4^4 x 4^3 = ?",
+      "answer": "16384"
+    },
+    {
+      "id": "math_0080_9389",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 20% của 400",
+      "answer": "80"
+    },
     {
       "id": "math_0041_3942",
       "topic": "Lũy thừa",
