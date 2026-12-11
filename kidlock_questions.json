@@ -1,9 +1,129 @@
 {
-  "version": 2,
-  "updated_at": "2026-12-10T06:55:43.742901+07:00",
-  "total_english": 40,
-  "total_math": 40,
+  "version": 3,
+  "updated_at": "2026-12-11T07:02:43.719414+07:00",
+  "total_english": 60,
+  "total_math": 60,
   "english": [
+    {
+      "id": "en_0041_6140",
+      "topic": "Science & Nature",
+      "question": "[Anh] How many moons does Pluto have?",
+      "answer": "Five"
+    },
+    {
+      "id": "en_0042_7522",
+      "topic": "Mythology",
+      "question": "[Anh] In most traditions, who was the wife of Zeus?",
+      "answer": "Hera"
+    },
+    {
+      "id": "en_0043_5494",
+      "topic": "Geography",
+      "question": "[Anh] What country is the second largest in the world by area?",
+      "answer": "Canada"
+    },
+    {
+      "id": "en_0044_5152",
+      "topic": "Geography",
+      "question": "[Anh] Which of the following geographic features is a ring-shaped coral reef, island, or series of islets?",
+      "answer": "Atoll"
+    },
+    {
+      "id": "en_0045_7791",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Which company developed the free battle royale game Fortnite?",
+      "answer": "Epic Games"
+    },
+    {
+      "id": "en_0046_9241",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In the \"PAYDAY\" series, what is the real name of the character known as \"Dallas\"?",
+      "answer": "Nathan Steele"
+    },
+    {
+      "id": "en_0047_9600",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] 'I'm never gonna dance again, guilty feet have got no rhythm' were lyrics from which Wham! hit single?",
+      "answer": "Careless Whisper"
+    },
+    {
+      "id": "en_0048_1681",
+      "topic": "History",
+      "question": "[Anh] Which building was set aflame on August 24th, 1812?",
+      "answer": "The White House"
+    },
+    {
+      "id": "en_0049_6369",
+      "topic": "Geography",
+      "question": "[Anh] Which of the following is NOT a capital city?",
+      "answer": "Sydney"
+    },
+    {
+      "id": "en_0050_5750",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Rincewind from the 1995 Discworld game was voiced by which member of Monty Python?",
+      "answer": "Eric Idle"
+    },
+    {
+      "id": "en_0051_8243",
+      "topic": "Entertainment: Books",
+      "question": "[Anh] Which author and poet famously wrote the line, \"The female of the species is more deadly than the male\"?",
+      "answer": "Rudyard Kipling"
+    },
+    {
+      "id": "en_0052_7301",
+      "topic": "Geography",
+      "question": "[Anh] What is the capital of Finland?",
+      "answer": "Helsinki"
+    },
+    {
+      "id": "en_0053_8445",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] What block in Minecraft has the highest blast resistance?",
+      "answer": "Barrier"
+    },
+    {
+      "id": "en_0054_1411",
+      "topic": "Entertainment: Film",
+      "question": "[Anh] What is the species of the \"Predator\" in the 1987 movie \"Predator\"?",
+      "answer": "Yautja"
+    },
+    {
+      "id": "en_0055_4344",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] Who was the most streamed artist on Spotify in 2019?",
+      "answer": "Post Malone"
+    },
+    {
+      "id": "en_0056_6275",
+      "topic": "History",
+      "question": "[Anh] During the Roman Triumvirate of 42 BCE, what region of the Roman Republic was given to Lepidus?",
+      "answer": "Hispania"
+    },
+    {
+      "id": "en_0057_3196",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Which one of these was not a member of the Fiendish Five in the game Sly Cooper and the Thievius Raccoonus?",
+      "answer": "Dimitri Lousteau"
+    },
+    {
+      "id": "en_0058_3428",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] What was Daft Punk's first studio album?",
+      "answer": "Homework"
+    },
+    {
+      "id": "en_0059_4322",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] How many playable characters are there in Super Smash Bros. for Nintendo 3DS and Wii U?",
+      "answer": "58"
+    },
+    {
+      "id": "en_0060_6669",
+      "topic": "History",
+      "question": "[Anh] In what year was the last natural case of smallpox documented?",
+      "answer": "1977"
+    },
     {
       "id": "en_0021_2886",
       "topic": "Animals",
@@ -247,6 +367,126 @@
   ],
   "math": [
     {
+      "id": "math_0041_3942",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 4^3 x 4^3 = ?",
+      "answer": "4096"
+    },
+    {
+      "id": "math_0042_5561",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 25% của 80",
+      "answer": "20"
+    },
+    {
+      "id": "math_0043_5003",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 35 + 5 x 11 = ?",
+      "answer": "90"
+    },
+    {
+      "id": "math_0044_1967",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 37 = 65",
+      "answer": "4"
+    },
+    {
+      "id": "math_0045_9642",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 24 - 9 x 12 = ?",
+      "answer": "-84"
+    },
+    {
+      "id": "math_0046_9755",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 50% của 150",
+      "answer": "75"
+    },
+    {
+      "id": "math_0047_5592",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 25 - 16 x 11 = ?",
+      "answer": "-151"
+    },
+    {
+      "id": "math_0048_1403",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 50% của 80",
+      "answer": "40"
+    },
+    {
+      "id": "math_0049_7045",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 40% của 250",
+      "answer": "100"
+    },
+    {
+      "id": "math_0050_8922",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 2^2 x 2^3 = ?",
+      "answer": "32"
+    },
+    {
+      "id": "math_0051_1061",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 11 = 75",
+      "answer": "8"
+    },
+    {
+      "id": "math_0052_8594",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 50% của 200",
+      "answer": "100"
+    },
+    {
+      "id": "math_0053_1869",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 51 + 6 x 12 = ?",
+      "answer": "123"
+    },
+    {
+      "id": "math_0054_1790",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 3^4 x 3^2 = ?",
+      "answer": "729"
+    },
+    {
+      "id": "math_0055_5057",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 60 - 24 x 9 = ?",
+      "answer": "-156"
+    },
+    {
+      "id": "math_0056_9461",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 20% của 100",
+      "answer": "20"
+    },
+    {
+      "id": "math_0057_6847",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 40% của 400",
+      "answer": "160"
+    },
+    {
+      "id": "math_0058_7034",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 40% của 200",
+      "answer": "80"
+    },
+    {
+      "id": "math_0059_8673",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 22 = 79",
+      "answer": "19"
+    },
+    {
+      "id": "math_0060_4825",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 61 - 18 x 12 = ?",
+      "answer": "-155"
+    },
+    {
       "id": "math_0021_6692",
       "topic": "Tìm x",
       "question": "[Toán] Tìm x biết: 4x + 36 = 48",
@@ -488,6 +728,126 @@
     }
   ],
   "vietnamese": [
+    {
+      "id": "math_0041_3942",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 4^3 x 4^3 = ?",
+      "answer": "4096"
+    },
+    {
+      "id": "math_0042_5561",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 25% của 80",
+      "answer": "20"
+    },
+    {
+      "id": "math_0043_5003",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 35 + 5 x 11 = ?",
+      "answer": "90"
+    },
+    {
+      "id": "math_0044_1967",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 37 = 65",
+      "answer": "4"
+    },
+    {
+      "id": "math_0045_9642",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 24 - 9 x 12 = ?",
+      "answer": "-84"
+    },
+    {
+      "id": "math_0046_9755",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 50% của 150",
+      "answer": "75"
+    },
+    {
+      "id": "math_0047_5592",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 25 - 16 x 11 = ?",
+      "answer": "-151"
+    },
+    {
+      "id": "math_0048_1403",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 50% của 80",
+      "answer": "40"
+    },
+    {
+      "id": "math_0049_7045",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 40% của 250",
+      "answer": "100"
+    },
+    {
+      "id": "math_0050_8922",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 2^2 x 2^3 = ?",
+      "answer": "32"
+    },
+    {
+      "id": "math_0051_1061",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 11 = 75",
+      "answer": "8"
+    },
+    {
+      "id": "math_0052_8594",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 50% của 200",
+      "answer": "100"
+    },
+    {
+      "id": "math_0053_1869",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 51 + 6 x 12 = ?",
+      "answer": "123"
+    },
+    {
+      "id": "math_0054_1790",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 3^4 x 3^2 = ?",
+      "answer": "729"
+    },
+    {
+      "id": "math_0055_5057",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 60 - 24 x 9 = ?",
+      "answer": "-156"
+    },
+    {
+      "id": "math_0056_9461",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 20% của 100",
+      "answer": "20"
+    },
+    {
+      "id": "math_0057_6847",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 40% của 400",
+      "answer": "160"
+    },
+    {
+      "id": "math_0058_7034",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 40% của 200",
+      "answer": "80"
+    },
+    {
+      "id": "math_0059_8673",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 22 = 79",
+      "answer": "19"
+    },
+    {
+      "id": "math_0060_4825",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 61 - 18 x 12 = ?",
+      "answer": "-155"
+    },
     {
       "id": "math_0021_6692",
       "topic": "Tìm x",
