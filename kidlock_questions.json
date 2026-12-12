@@ -1,9 +1,129 @@
 {
-  "version": 4,
-  "updated_at": "2026-12-12T06:58:09.581222+07:00",
-  "total_english": 80,
-  "total_math": 80,
+  "version": 5,
+  "updated_at": "2026-12-13T06:56:20.700501+07:00",
+  "total_english": 100,
+  "total_math": 100,
   "english": [
+    {
+      "id": "en_0081_4402",
+      "topic": "Art",
+      "question": "[Anh] Which of these paintings did Johannes Vermeer not paint?",
+      "answer": "Bacchus"
+    },
+    {
+      "id": "en_0082_2758",
+      "topic": "General Knowledge",
+      "question": "[Anh] What is the name of the currency used in Ethiopia?",
+      "answer": "Birr"
+    },
+    {
+      "id": "en_0083_8744",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Which city hosted the CS:GO Dreamhack Open 2015?",
+      "answer": "Cluj-Napoca"
+    },
+    {
+      "id": "en_0084_8693",
+      "topic": "Entertainment: Japanese Anime & Manga",
+      "question": "[Anh] In \"One Piece\", who confirms the existence of the legendary treasure, One Piece?",
+      "answer": "Edward \"Whitebeard\" Newgate"
+    },
+    {
+      "id": "en_0085_2456",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Gordon Freeman is said to have burnt and destroyed what food in the break room microwave?",
+      "answer": "Casserole"
+    },
+    {
+      "id": "en_0086_3554",
+      "topic": "Art",
+      "question": "[Anh] Which artist’s studio was known as 'The Factory'?",
+      "answer": "Andy Warhol"
+    },
+    {
+      "id": "en_0087_4476",
+      "topic": "History",
+      "question": "[Anh] In 1720, England was in massive debt and became involved in the South Sea Bubble. Who was the main mastermind behind it?",
+      "answer": "John Blunt"
+    },
+    {
+      "id": "en_0088_3725",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Which of the following characters from the game \"Overwatch\" was revealed to be homosexual in December of 2016?",
+      "answer": "Tracer"
+    },
+    {
+      "id": "en_0089_1830",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In Divinity: Original Sin 2, who is the earliest companion you can acquire?",
+      "answer": "The Red Prince"
+    },
+    {
+      "id": "en_0090_8676",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Which of the following Copy Abilities was only featured in \"Kirby & The Amazing Mirror\"?",
+      "answer": "Mini"
+    },
+    {
+      "id": "en_0091_3002",
+      "topic": "History",
+      "question": "[Anh] Which of the following countries was not an axis power during World War II?",
+      "answer": "Soviet Union"
+    },
+    {
+      "id": "en_0092_3391",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In \"PUBATTLEGROUNDS\" which ammo type does the M24 use?",
+      "answer": "7.62mm"
+    },
+    {
+      "id": "en_0093_2230",
+      "topic": "Geography",
+      "question": "[Anh] Vatican City, the smallest country in the world, is fully enclosed by which country?",
+      "answer": "Italy"
+    },
+    {
+      "id": "en_0094_9652",
+      "topic": "General Knowledge",
+      "question": "[Anh] Which of the following correctly describes Japanese word order?",
+      "answer": "Subject Object Verb"
+    },
+    {
+      "id": "en_0095_9947",
+      "topic": "Science: Computers",
+      "question": "[Anh] Which programming language shares its name with an island in Indonesia?",
+      "answer": "Java"
+    },
+    {
+      "id": "en_0096_1582",
+      "topic": "General Knowledge",
+      "question": "[Anh] The tale of Robin Hood originates from which country?",
+      "answer": "England"
+    },
+    {
+      "id": "en_0097_3405",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In the Half-Life series, Gordon Freeman's signature weapon is a:",
+      "answer": "Crowbar"
+    },
+    {
+      "id": "en_0098_6147",
+      "topic": "Vehicles",
+      "question": "[Anh] Which of the following collision avoidance systems helps airplanes avoid colliding with each other?",
+      "answer": "TCAS"
+    },
+    {
+      "id": "en_0099_5972",
+      "topic": "History",
+      "question": "[Anh] In what year did the nuclear power plant in Chernobyl melt down?",
+      "answer": "1986"
+    },
+    {
+      "id": "en_0100_7272",
+      "topic": "Entertainment: Books",
+      "question": "[Anh] Who is the author of the \"A Song of Ice and Fire\" book series, starting with \"A Game of Thrones\"?",
+      "answer": "George R. R. Martin"
+    },
     {
       "id": "en_0061_5569",
       "topic": "Sports",
@@ -487,6 +607,126 @@
   ],
   "math": [
     {
+      "id": "math_0081_6846",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 43 + 19 x 2 = ?",
+      "answer": "81"
+    },
+    {
+      "id": "math_0082_4075",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 85 - 24 x 7 = ?",
+      "answer": "-83"
+    },
+    {
+      "id": "math_0083_9245",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 24 = 174",
+      "answer": "15"
+    },
+    {
+      "id": "math_0084_7460",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 43 + 6 x 11 = ?",
+      "answer": "109"
+    },
+    {
+      "id": "math_0085_7638",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 2^2 x 2^2 = ?",
+      "answer": "16"
+    },
+    {
+      "id": "math_0086_3403",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 10% của 250",
+      "answer": "25"
+    },
+    {
+      "id": "math_0087_3511",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 92 - 21 x 12 = ?",
+      "answer": "-160"
+    },
+    {
+      "id": "math_0088_4263",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 17 = 95",
+      "answer": "26"
+    },
+    {
+      "id": "math_0089_1838",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 13 - 22 x 11 = ?",
+      "answer": "-229"
+    },
+    {
+      "id": "math_0090_8234",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 78 + 23 x 9 = ?",
+      "answer": "285"
+    },
+    {
+      "id": "math_0091_4153",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 44 + 4 x 8 = ?",
+      "answer": "76"
+    },
+    {
+      "id": "math_0092_4113",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 26 + 14 x 3 = ?",
+      "answer": "68"
+    },
+    {
+      "id": "math_0093_4360",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 15 = 65",
+      "answer": "5"
+    },
+    {
+      "id": "math_0094_2877",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 5^2 x 5^2 = ?",
+      "answer": "625"
+    },
+    {
+      "id": "math_0095_7343",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 9x + 24 = 186",
+      "answer": "18"
+    },
+    {
+      "id": "math_0096_7614",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 53 - 17 x 3 = ?",
+      "answer": "2"
+    },
+    {
+      "id": "math_0097_4776",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 2^3 x 2^3 = ?",
+      "answer": "64"
+    },
+    {
+      "id": "math_0098_6113",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 77 + 17 x 12 = ?",
+      "answer": "281"
+    },
+    {
+      "id": "math_0099_3496",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 65 - 5 x 3 = ?",
+      "answer": "50"
+    },
+    {
+      "id": "math_0100_7794",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 34 = 204",
+      "answer": "17"
+    },
+    {
       "id": "math_0061_6801",
       "topic": "Tìm x",
       "question": "[Toán] Tìm x biết: 8x + 44 = 148",
@@ -968,6 +1208,126 @@
     }
   ],
   "vietnamese": [
+    {
+      "id": "math_0081_6846",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 43 + 19 x 2 = ?",
+      "answer": "81"
+    },
+    {
+      "id": "math_0082_4075",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 85 - 24 x 7 = ?",
+      "answer": "-83"
+    },
+    {
+      "id": "math_0083_9245",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 24 = 174",
+      "answer": "15"
+    },
+    {
+      "id": "math_0084_7460",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 43 + 6 x 11 = ?",
+      "answer": "109"
+    },
+    {
+      "id": "math_0085_7638",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 2^2 x 2^2 = ?",
+      "answer": "16"
+    },
+    {
+      "id": "math_0086_3403",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 10% của 250",
+      "answer": "25"
+    },
+    {
+      "id": "math_0087_3511",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 92 - 21 x 12 = ?",
+      "answer": "-160"
+    },
+    {
+      "id": "math_0088_4263",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 17 = 95",
+      "answer": "26"
+    },
+    {
+      "id": "math_0089_1838",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 13 - 22 x 11 = ?",
+      "answer": "-229"
+    },
+    {
+      "id": "math_0090_8234",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 78 + 23 x 9 = ?",
+      "answer": "285"
+    },
+    {
+      "id": "math_0091_4153",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 44 + 4 x 8 = ?",
+      "answer": "76"
+    },
+    {
+      "id": "math_0092_4113",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 26 + 14 x 3 = ?",
+      "answer": "68"
+    },
+    {
+      "id": "math_0093_4360",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 15 = 65",
+      "answer": "5"
+    },
+    {
+      "id": "math_0094_2877",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 5^2 x 5^2 = ?",
+      "answer": "625"
+    },
+    {
+      "id": "math_0095_7343",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 9x + 24 = 186",
+      "answer": "18"
+    },
+    {
+      "id": "math_0096_7614",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 53 - 17 x 3 = ?",
+      "answer": "2"
+    },
+    {
+      "id": "math_0097_4776",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 2^3 x 2^3 = ?",
+      "answer": "64"
+    },
+    {
+      "id": "math_0098_6113",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 77 + 17 x 12 = ?",
+      "answer": "281"
+    },
+    {
+      "id": "math_0099_3496",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 65 - 5 x 3 = ?",
+      "answer": "50"
+    },
+    {
+      "id": "math_0100_7794",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 34 = 204",
+      "answer": "17"
+    },
     {
       "id": "math_0061_6801",
       "topic": "Tìm x",
