@@ -1,9 +1,129 @@
 {
-  "version": 5,
-  "updated_at": "2026-12-13T06:56:20.700501+07:00",
-  "total_english": 100,
-  "total_math": 100,
+  "version": 6,
+  "updated_at": "2026-12-14T06:54:24.175300+07:00",
+  "total_english": 120,
+  "total_math": 120,
   "english": [
+    {
+      "id": "en_0101_4068",
+      "topic": "Geography",
+      "question": "[Anh] Which European city has the highest mileage of canals in the world?",
+      "answer": "Birmingham"
+    },
+    {
+      "id": "en_0102_1665",
+      "topic": "Science & Nature",
+      "question": "[Anh] What is the hottest planet in the Solar System?",
+      "answer": "Venus"
+    },
+    {
+      "id": "en_0103_9064",
+      "topic": "Entertainment: Books",
+      "question": "[Anh] In Alice in Wonderland, what is the name of Alice's kitten?",
+      "answer": "Dinah"
+    },
+    {
+      "id": "en_0104_9751",
+      "topic": "General Knowledge",
+      "question": "[Anh] Which of the General Mills Corporation's monster cereals was the last to be released in the 1970's?",
+      "answer": "Fruit Brute"
+    },
+    {
+      "id": "en_0105_9740",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] \"Some people call me the space cowboy\" is the first line from what song?",
+      "answer": "The Joker"
+    },
+    {
+      "id": "en_0106_7773",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] When was \"Luigi's Mansion 3\" released?",
+      "answer": "October 31st, 2019"
+    },
+    {
+      "id": "en_0107_5059",
+      "topic": "Geography",
+      "question": "[Anh] Which country has three capital cities?",
+      "answer": "South Africa"
+    },
+    {
+      "id": "en_0108_5188",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In the game Destiny, who succeeded Peter Dinklage in voicing the protagonist's \"Ghost\"?",
+      "answer": "Nolan North"
+    },
+    {
+      "id": "en_0109_2550",
+      "topic": "History",
+      "question": "[Anh] Which country attacked the USS Liberty on June 8, 1967?",
+      "answer": "Israel"
+    },
+    {
+      "id": "en_0110_6622",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] Where does the Mac part of the name Fleetwood Mac come from?",
+      "answer": "John McVie"
+    },
+    {
+      "id": "en_0111_7718",
+      "topic": "History",
+      "question": "[Anh] The idea of Socialism was articulated and advanced by whom?",
+      "answer": "Karl Marx"
+    },
+    {
+      "id": "en_0112_1959",
+      "topic": "Geography",
+      "question": "[Anh] Which one of these archipelagos are NOT a part of the United Kingdom?",
+      "answer": "The Channel Islands"
+    },
+    {
+      "id": "en_0113_7083",
+      "topic": "Geography",
+      "question": "[Anh] Which of these is NOT a province in China?",
+      "answer": "Yangtze"
+    },
+    {
+      "id": "en_0114_7497",
+      "topic": "General Knowledge",
+      "question": "[Anh] How many fingers does a single human hand have?",
+      "answer": "Four"
+    },
+    {
+      "id": "en_0115_2124",
+      "topic": "Entertainment: Board Games",
+      "question": "[Anh] The board game Monopoly takes its street names from which real American city?",
+      "answer": "Atlantic City, New Jersey"
+    },
+    {
+      "id": "en_0116_8737",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In the Mario series, which game introduced Mario's Backflip ability?",
+      "answer": "Donkey Kong (Gameboy)"
+    },
+    {
+      "id": "en_0117_4691",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] How many trophies are there in \"Super Smash Bros. for Nintendo 3DS\"?",
+      "answer": "685"
+    },
+    {
+      "id": "en_0118_7991",
+      "topic": "Animals",
+      "question": "[Anh] What is the collective noun for bears?",
+      "answer": "Sloth"
+    },
+    {
+      "id": "en_0119_4922",
+      "topic": "History",
+      "question": "[Anh] When was Finland's 100th year of being independent?",
+      "answer": "2017"
+    },
+    {
+      "id": "en_0120_1316",
+      "topic": "Sports",
+      "question": "[Anh] Which is Kenesisa Bekele's personal best at marathon?",
+      "answer": "2:01:41"
+    },
     {
       "id": "en_0081_4402",
       "topic": "Art",
@@ -607,6 +727,126 @@
   ],
   "math": [
     {
+      "id": "math_0101_7601",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 53 + 20 x 7 = ?",
+      "answer": "193"
+    },
+    {
+      "id": "math_0102_5439",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 35 = 131",
+      "answer": "24"
+    },
+    {
+      "id": "math_0103_2796",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 10 = 202",
+      "answer": "16"
+    },
+    {
+      "id": "math_0104_2485",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 13 = 205",
+      "answer": "16"
+    },
+    {
+      "id": "math_0105_2803",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 20% của 250",
+      "answer": "50"
+    },
+    {
+      "id": "math_0106_5620",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 6 = 167",
+      "answer": "23"
+    },
+    {
+      "id": "math_0107_3838",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 49 - 19 x 4 = ?",
+      "answer": "-27"
+    },
+    {
+      "id": "math_0108_1503",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 20% của 50",
+      "answer": "10"
+    },
+    {
+      "id": "math_0109_6003",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 30 = 86",
+      "answer": "7"
+    },
+    {
+      "id": "math_0110_7066",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 15% của 200",
+      "answer": "30"
+    },
+    {
+      "id": "math_0111_6219",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 27 - 23 x 9 = ?",
+      "answer": "-180"
+    },
+    {
+      "id": "math_0112_1383",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 75 - 15 x 6 = ?",
+      "answer": "-15"
+    },
+    {
+      "id": "math_0113_6314",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 40 = 250",
+      "answer": "21"
+    },
+    {
+      "id": "math_0114_4287",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 33 = 53",
+      "answer": "5"
+    },
+    {
+      "id": "math_0115_5338",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 76 + 16 x 11 = ?",
+      "answer": "252"
+    },
+    {
+      "id": "math_0116_1165",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 9 = 29",
+      "answer": "5"
+    },
+    {
+      "id": "math_0117_6348",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 36 = 300",
+      "answer": "22"
+    },
+    {
+      "id": "math_0118_7836",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 3^2 x 3^1 = ?",
+      "answer": "27"
+    },
+    {
+      "id": "math_0119_4437",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 68 - 21 x 5 = ?",
+      "answer": "-37"
+    },
+    {
+      "id": "math_0120_2329",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 24 = 48",
+      "answer": "3"
+    },
+    {
       "id": "math_0081_6846",
       "topic": "Biểu thức",
       "question": "[Toán] Tính giá trị: 43 + 19 x 2 = ?",
@@ -1208,6 +1448,126 @@
     }
   ],
   "vietnamese": [
+    {
+      "id": "math_0101_7601",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 53 + 20 x 7 = ?",
+      "answer": "193"
+    },
+    {
+      "id": "math_0102_5439",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 35 = 131",
+      "answer": "24"
+    },
+    {
+      "id": "math_0103_2796",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 10 = 202",
+      "answer": "16"
+    },
+    {
+      "id": "math_0104_2485",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 13 = 205",
+      "answer": "16"
+    },
+    {
+      "id": "math_0105_2803",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 20% của 250",
+      "answer": "50"
+    },
+    {
+      "id": "math_0106_5620",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 6 = 167",
+      "answer": "23"
+    },
+    {
+      "id": "math_0107_3838",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 49 - 19 x 4 = ?",
+      "answer": "-27"
+    },
+    {
+      "id": "math_0108_1503",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 20% của 50",
+      "answer": "10"
+    },
+    {
+      "id": "math_0109_6003",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 30 = 86",
+      "answer": "7"
+    },
+    {
+      "id": "math_0110_7066",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 15% của 200",
+      "answer": "30"
+    },
+    {
+      "id": "math_0111_6219",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 27 - 23 x 9 = ?",
+      "answer": "-180"
+    },
+    {
+      "id": "math_0112_1383",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 75 - 15 x 6 = ?",
+      "answer": "-15"
+    },
+    {
+      "id": "math_0113_6314",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 40 = 250",
+      "answer": "21"
+    },
+    {
+      "id": "math_0114_4287",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 33 = 53",
+      "answer": "5"
+    },
+    {
+      "id": "math_0115_5338",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 76 + 16 x 11 = ?",
+      "answer": "252"
+    },
+    {
+      "id": "math_0116_1165",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 9 = 29",
+      "answer": "5"
+    },
+    {
+      "id": "math_0117_6348",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 36 = 300",
+      "answer": "22"
+    },
+    {
+      "id": "math_0118_7836",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 3^2 x 3^1 = ?",
+      "answer": "27"
+    },
+    {
+      "id": "math_0119_4437",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 68 - 21 x 5 = ?",
+      "answer": "-37"
+    },
+    {
+      "id": "math_0120_2329",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 24 = 48",
+      "answer": "3"
+    },
     {
       "id": "math_0081_6846",
       "topic": "Biểu thức",
