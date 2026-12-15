@@ -1,9 +1,129 @@
 {
-  "version": 6,
-  "updated_at": "2026-12-14T06:54:24.175300+07:00",
-  "total_english": 120,
-  "total_math": 120,
+  "version": 7,
+  "updated_at": "2026-12-15T07:02:54.880340+07:00",
+  "total_english": 140,
+  "total_math": 140,
   "english": [
+    {
+      "id": "en_0121_8723",
+      "topic": "General Knowledge",
+      "question": "[Anh] Which language is NOT Indo-European?",
+      "answer": "Hungarian"
+    },
+    {
+      "id": "en_0122_2079",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] What numbers did Sayaka Maizono write on the wall in Dangan Ronpa Trigger Happy Havoc?",
+      "answer": "11037"
+    },
+    {
+      "id": "en_0123_2452",
+      "topic": "General Knowledge",
+      "question": "[Anh] What is the shape of the toy invented by Hungarian professor Ernő Rubik?",
+      "answer": "Cube"
+    },
+    {
+      "id": "en_0124_3557",
+      "topic": "Entertainment: Film",
+      "question": "[Anh] What is the name of the queen's pet in A Bug's Life?",
+      "answer": "Aphie"
+    },
+    {
+      "id": "en_0125_9079",
+      "topic": "Geography",
+      "question": "[Anh] What European country is not a part of the EU?",
+      "answer": "Norway"
+    },
+    {
+      "id": "en_0126_7621",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Which unlockable character in Super Smash Bros. For Wii U and 3DS does not have to be fought to be unlocked?",
+      "answer": "Mii Fighters"
+    },
+    {
+      "id": "en_0127_3835",
+      "topic": "Science: Computers",
+      "question": "[Anh] Who is the original author of the realtime physics engine called PhysX?",
+      "answer": "NovodeX"
+    },
+    {
+      "id": "en_0128_6181",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] Korean girl group TWICE is under which Entertainment Label?",
+      "answer": "JYP"
+    },
+    {
+      "id": "en_0129_2488",
+      "topic": "Celebrities",
+      "question": "[Anh] How old was Muhammad Ali when he died?",
+      "answer": "74"
+    },
+    {
+      "id": "en_0130_5785",
+      "topic": "Entertainment: Japanese Anime & Manga",
+      "question": "[Anh] In the anime \"Mr. Osomatsu\", how many brothers does Osomatsu-san have?",
+      "answer": "5"
+    },
+    {
+      "id": "en_0131_9376",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Which of these game franchises were made by Namco?",
+      "answer": "Tekken"
+    },
+    {
+      "id": "en_0132_2573",
+      "topic": "General Knowledge",
+      "question": "[Anh] Frank Lloyd Wright was the architect behind what famous building?",
+      "answer": "The Guggenheim"
+    },
+    {
+      "id": "en_0133_4271",
+      "topic": "Entertainment: Board Games",
+      "question": "[Anh] What do you declare in Rīchi Mahjong when you've drawn your winning tile?",
+      "answer": "Tsumo"
+    },
+    {
+      "id": "en_0134_7889",
+      "topic": "Mythology",
+      "question": "[Anh] According to Algonquian folklore, how does one transform into a Wendigo?",
+      "answer": "Participating in cannibalism."
+    },
+    {
+      "id": "en_0135_8443",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Which Nintendo 64 game did NOT have Luigi in it?",
+      "answer": "Super Mario 64"
+    },
+    {
+      "id": "en_0136_3159",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] When did Tame Impala release their second album?",
+      "answer": "2012"
+    },
+    {
+      "id": "en_0137_6180",
+      "topic": "Animals",
+      "question": "[Anh] What is the name of a rabbit's abode?",
+      "answer": "Burrow"
+    },
+    {
+      "id": "en_0138_4717",
+      "topic": "Entertainment: Books",
+      "question": "[Anh] Which famous book is sub-titled 'The Modern Prometheus'?",
+      "answer": "Frankenstein"
+    },
+    {
+      "id": "en_0139_1196",
+      "topic": "Politics",
+      "question": "[Anh] What year did Gerald Ford Become President?",
+      "answer": "1974"
+    },
+    {
+      "id": "en_0140_8820",
+      "topic": "Science & Nature",
+      "question": "[Anh] Which is not a type of neuron?",
+      "answer": "Perceptual Neuron"
+    },
     {
       "id": "en_0101_4068",
       "topic": "Geography",
@@ -727,6 +847,126 @@
   ],
   "math": [
     {
+      "id": "math_0121_2382",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 25% của 100",
+      "answer": "25"
+    },
+    {
+      "id": "math_0122_2463",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 88 - 11 x 11 = ?",
+      "answer": "-33"
+    },
+    {
+      "id": "math_0123_3609",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 11 = 173",
+      "answer": "27"
+    },
+    {
+      "id": "math_0124_6301",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 10% của 100",
+      "answer": "10"
+    },
+    {
+      "id": "math_0125_6358",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 45 = 110",
+      "answer": "13"
+    },
+    {
+      "id": "math_0126_3758",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 83 - 25 x 2 = ?",
+      "answer": "33"
+    },
+    {
+      "id": "math_0127_5296",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 88 - 23 x 4 = ?",
+      "answer": "-4"
+    },
+    {
+      "id": "math_0128_8327",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 43 = 115",
+      "answer": "24"
+    },
+    {
+      "id": "math_0129_2370",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 18 + 11 x 11 = ?",
+      "answer": "139"
+    },
+    {
+      "id": "math_0130_8218",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 52 - 5 x 4 = ?",
+      "answer": "32"
+    },
+    {
+      "id": "math_0131_7440",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 61 - 23 x 6 = ?",
+      "answer": "-77"
+    },
+    {
+      "id": "math_0132_2768",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 2^4 x 2^1 = ?",
+      "answer": "32"
+    },
+    {
+      "id": "math_0133_4432",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 14 - 13 x 3 = ?",
+      "answer": "-25"
+    },
+    {
+      "id": "math_0134_9210",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 26 = 66",
+      "answer": "5"
+    },
+    {
+      "id": "math_0135_6834",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 20% của 200",
+      "answer": "40"
+    },
+    {
+      "id": "math_0136_8106",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 5^3 x 5^1 = ?",
+      "answer": "625"
+    },
+    {
+      "id": "math_0137_1760",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 70 - 10 x 12 = ?",
+      "answer": "-50"
+    },
+    {
+      "id": "math_0138_3740",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 15% của 250",
+      "answer": "37"
+    },
+    {
+      "id": "math_0139_4219",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 14 = 154",
+      "answer": "20"
+    },
+    {
+      "id": "math_0140_3310",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 42 - 15 x 6 = ?",
+      "answer": "-48"
+    },
+    {
       "id": "math_0101_7601",
       "topic": "Biểu thức",
       "question": "[Toán] Tính giá trị: 53 + 20 x 7 = ?",
@@ -1448,6 +1688,126 @@
     }
   ],
   "vietnamese": [
+    {
+      "id": "math_0121_2382",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 25% của 100",
+      "answer": "25"
+    },
+    {
+      "id": "math_0122_2463",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 88 - 11 x 11 = ?",
+      "answer": "-33"
+    },
+    {
+      "id": "math_0123_3609",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 11 = 173",
+      "answer": "27"
+    },
+    {
+      "id": "math_0124_6301",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 10% của 100",
+      "answer": "10"
+    },
+    {
+      "id": "math_0125_6358",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 45 = 110",
+      "answer": "13"
+    },
+    {
+      "id": "math_0126_3758",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 83 - 25 x 2 = ?",
+      "answer": "33"
+    },
+    {
+      "id": "math_0127_5296",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 88 - 23 x 4 = ?",
+      "answer": "-4"
+    },
+    {
+      "id": "math_0128_8327",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 43 = 115",
+      "answer": "24"
+    },
+    {
+      "id": "math_0129_2370",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 18 + 11 x 11 = ?",
+      "answer": "139"
+    },
+    {
+      "id": "math_0130_8218",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 52 - 5 x 4 = ?",
+      "answer": "32"
+    },
+    {
+      "id": "math_0131_7440",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 61 - 23 x 6 = ?",
+      "answer": "-77"
+    },
+    {
+      "id": "math_0132_2768",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 2^4 x 2^1 = ?",
+      "answer": "32"
+    },
+    {
+      "id": "math_0133_4432",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 14 - 13 x 3 = ?",
+      "answer": "-25"
+    },
+    {
+      "id": "math_0134_9210",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 26 = 66",
+      "answer": "5"
+    },
+    {
+      "id": "math_0135_6834",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 20% của 200",
+      "answer": "40"
+    },
+    {
+      "id": "math_0136_8106",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 5^3 x 5^1 = ?",
+      "answer": "625"
+    },
+    {
+      "id": "math_0137_1760",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 70 - 10 x 12 = ?",
+      "answer": "-50"
+    },
+    {
+      "id": "math_0138_3740",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 15% của 250",
+      "answer": "37"
+    },
+    {
+      "id": "math_0139_4219",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 14 = 154",
+      "answer": "20"
+    },
+    {
+      "id": "math_0140_3310",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 42 - 15 x 6 = ?",
+      "answer": "-48"
+    },
     {
       "id": "math_0101_7601",
       "topic": "Biểu thức",
