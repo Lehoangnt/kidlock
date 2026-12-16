@@ -1,8 +1,8 @@
 {
-  "version": 7,
-  "updated_at": "2026-12-15T07:02:54.880340+07:00",
+  "version": 8,
+  "updated_at": "2026-12-16T07:07:42.189291+07:00",
   "total_english": 140,
-  "total_math": 140,
+  "total_math": 160,
   "english": [
     {
       "id": "en_0121_8723",
@@ -847,6 +847,126 @@
   ],
   "math": [
     {
+      "id": "math_0141_7859",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 26 - 24 x 8 = ?",
+      "answer": "-166"
+    },
+    {
+      "id": "math_0142_9961",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 17 + 18 x 12 = ?",
+      "answer": "233"
+    },
+    {
+      "id": "math_0143_1901",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 77 + 13 x 7 = ?",
+      "answer": "168"
+    },
+    {
+      "id": "math_0144_3379",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 4^2 x 4^2 = ?",
+      "answer": "256"
+    },
+    {
+      "id": "math_0145_9730",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 39 = 99",
+      "answer": "20"
+    },
+    {
+      "id": "math_0146_5592",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 45 = 213",
+      "answer": "14"
+    },
+    {
+      "id": "math_0147_8245",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 33 - 7 x 9 = ?",
+      "answer": "-30"
+    },
+    {
+      "id": "math_0148_3902",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 33 + 9 x 5 = ?",
+      "answer": "78"
+    },
+    {
+      "id": "math_0149_4335",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 36 + 23 x 6 = ?",
+      "answer": "174"
+    },
+    {
+      "id": "math_0150_9583",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 61 - 4 x 11 = ?",
+      "answer": "17"
+    },
+    {
+      "id": "math_0151_3442",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 43 + 23 x 10 = ?",
+      "answer": "273"
+    },
+    {
+      "id": "math_0152_8635",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 40% của 150",
+      "answer": "60"
+    },
+    {
+      "id": "math_0153_3213",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 25% của 250",
+      "answer": "62"
+    },
+    {
+      "id": "math_0154_8768",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 36 - 14 x 8 = ?",
+      "answer": "-76"
+    },
+    {
+      "id": "math_0155_8949",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 9 = 129",
+      "answer": "24"
+    },
+    {
+      "id": "math_0156_7322",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 36 = 108",
+      "answer": "6"
+    },
+    {
+      "id": "math_0157_5195",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 3^3 x 3^3 = ?",
+      "answer": "729"
+    },
+    {
+      "id": "math_0158_2260",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 82 + 24 x 11 = ?",
+      "answer": "346"
+    },
+    {
+      "id": "math_0159_4803",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 74 + 5 x 4 = ?",
+      "answer": "94"
+    },
+    {
+      "id": "math_0160_1626",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 50% của 250",
+      "answer": "125"
+    },
+    {
       "id": "math_0121_2382",
       "topic": "Phần trăm",
       "question": "[Toán] Tính 25% của 100",
@@ -1688,6 +1808,126 @@
     }
   ],
   "vietnamese": [
+    {
+      "id": "math_0141_7859",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 26 - 24 x 8 = ?",
+      "answer": "-166"
+    },
+    {
+      "id": "math_0142_9961",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 17 + 18 x 12 = ?",
+      "answer": "233"
+    },
+    {
+      "id": "math_0143_1901",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 77 + 13 x 7 = ?",
+      "answer": "168"
+    },
+    {
+      "id": "math_0144_3379",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 4^2 x 4^2 = ?",
+      "answer": "256"
+    },
+    {
+      "id": "math_0145_9730",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 39 = 99",
+      "answer": "20"
+    },
+    {
+      "id": "math_0146_5592",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 45 = 213",
+      "answer": "14"
+    },
+    {
+      "id": "math_0147_8245",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 33 - 7 x 9 = ?",
+      "answer": "-30"
+    },
+    {
+      "id": "math_0148_3902",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 33 + 9 x 5 = ?",
+      "answer": "78"
+    },
+    {
+      "id": "math_0149_4335",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 36 + 23 x 6 = ?",
+      "answer": "174"
+    },
+    {
+      "id": "math_0150_9583",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 61 - 4 x 11 = ?",
+      "answer": "17"
+    },
+    {
+      "id": "math_0151_3442",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 43 + 23 x 10 = ?",
+      "answer": "273"
+    },
+    {
+      "id": "math_0152_8635",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 40% của 150",
+      "answer": "60"
+    },
+    {
+      "id": "math_0153_3213",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 25% của 250",
+      "answer": "62"
+    },
+    {
+      "id": "math_0154_8768",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 36 - 14 x 8 = ?",
+      "answer": "-76"
+    },
+    {
+      "id": "math_0155_8949",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 9 = 129",
+      "answer": "24"
+    },
+    {
+      "id": "math_0156_7322",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 36 = 108",
+      "answer": "6"
+    },
+    {
+      "id": "math_0157_5195",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 3^3 x 3^3 = ?",
+      "answer": "729"
+    },
+    {
+      "id": "math_0158_2260",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 82 + 24 x 11 = ?",
+      "answer": "346"
+    },
+    {
+      "id": "math_0159_4803",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 74 + 5 x 4 = ?",
+      "answer": "94"
+    },
+    {
+      "id": "math_0160_1626",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 50% của 250",
+      "answer": "125"
+    },
     {
       "id": "math_0121_2382",
       "topic": "Phần trăm",
