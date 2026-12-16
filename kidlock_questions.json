@@ -1,8 +1,8 @@
 {
-  "version": 8,
-  "updated_at": "2026-12-16T07:07:42.189291+07:00",
+  "version": 9,
+  "updated_at": "2026-12-17T06:26:30.612977+07:00",
   "total_english": 140,
-  "total_math": 160,
+  "total_math": 180,
   "english": [
     {
       "id": "en_0121_8723",
@@ -846,6 +846,126 @@
     }
   ],
   "math": [
+    {
+      "id": "math_0161_8772",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 6^3 x 6^2 = ?",
+      "answer": "7776"
+    },
+    {
+      "id": "math_0162_8978",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 6^2 x 6^1 = ?",
+      "answer": "216"
+    },
+    {
+      "id": "math_0163_9877",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 83 + 9 x 8 = ?",
+      "answer": "155"
+    },
+    {
+      "id": "math_0164_1665",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 25 = 253",
+      "answer": "19"
+    },
+    {
+      "id": "math_0165_4116",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 43 = 147",
+      "answer": "26"
+    },
+    {
+      "id": "math_0166_7734",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 34 = 209",
+      "answer": "25"
+    },
+    {
+      "id": "math_0167_2696",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 15% của 120",
+      "answer": "18"
+    },
+    {
+      "id": "math_0168_6366",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 14 = 84",
+      "answer": "10"
+    },
+    {
+      "id": "math_0169_2243",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 87 + 10 x 2 = ?",
+      "answer": "107"
+    },
+    {
+      "id": "math_0170_2695",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 12 = 75",
+      "answer": "9"
+    },
+    {
+      "id": "math_0171_7716",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 5 = 60",
+      "answer": "11"
+    },
+    {
+      "id": "math_0172_5742",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 6^4 x 6^2 = ?",
+      "answer": "46656"
+    },
+    {
+      "id": "math_0173_9122",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 6^3 x 6^3 = ?",
+      "answer": "46656"
+    },
+    {
+      "id": "math_0174_4769",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 53 - 11 x 5 = ?",
+      "answer": "-2"
+    },
+    {
+      "id": "math_0175_3209",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 37 = 61",
+      "answer": "8"
+    },
+    {
+      "id": "math_0176_9999",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 23 = 43",
+      "answer": "5"
+    },
+    {
+      "id": "math_0177_9833",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 31 = 111",
+      "answer": "20"
+    },
+    {
+      "id": "math_0178_6340",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 66 - 24 x 8 = ?",
+      "answer": "-126"
+    },
+    {
+      "id": "math_0179_6606",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 73 - 22 x 5 = ?",
+      "answer": "-37"
+    },
+    {
+      "id": "math_0180_7123",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 20% của 150",
+      "answer": "30"
+    },
     {
       "id": "math_0141_7859",
       "topic": "Biểu thức",
@@ -1808,6 +1928,126 @@
     }
   ],
   "vietnamese": [
+    {
+      "id": "math_0161_8772",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 6^3 x 6^2 = ?",
+      "answer": "7776"
+    },
+    {
+      "id": "math_0162_8978",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 6^2 x 6^1 = ?",
+      "answer": "216"
+    },
+    {
+      "id": "math_0163_9877",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 83 + 9 x 8 = ?",
+      "answer": "155"
+    },
+    {
+      "id": "math_0164_1665",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 25 = 253",
+      "answer": "19"
+    },
+    {
+      "id": "math_0165_4116",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 43 = 147",
+      "answer": "26"
+    },
+    {
+      "id": "math_0166_7734",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 34 = 209",
+      "answer": "25"
+    },
+    {
+      "id": "math_0167_2696",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 15% của 120",
+      "answer": "18"
+    },
+    {
+      "id": "math_0168_6366",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 14 = 84",
+      "answer": "10"
+    },
+    {
+      "id": "math_0169_2243",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 87 + 10 x 2 = ?",
+      "answer": "107"
+    },
+    {
+      "id": "math_0170_2695",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 12 = 75",
+      "answer": "9"
+    },
+    {
+      "id": "math_0171_7716",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 5 = 60",
+      "answer": "11"
+    },
+    {
+      "id": "math_0172_5742",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 6^4 x 6^2 = ?",
+      "answer": "46656"
+    },
+    {
+      "id": "math_0173_9122",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 6^3 x 6^3 = ?",
+      "answer": "46656"
+    },
+    {
+      "id": "math_0174_4769",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 53 - 11 x 5 = ?",
+      "answer": "-2"
+    },
+    {
+      "id": "math_0175_3209",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 37 = 61",
+      "answer": "8"
+    },
+    {
+      "id": "math_0176_9999",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 23 = 43",
+      "answer": "5"
+    },
+    {
+      "id": "math_0177_9833",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 31 = 111",
+      "answer": "20"
+    },
+    {
+      "id": "math_0178_6340",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 66 - 24 x 8 = ?",
+      "answer": "-126"
+    },
+    {
+      "id": "math_0179_6606",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 73 - 22 x 5 = ?",
+      "answer": "-37"
+    },
+    {
+      "id": "math_0180_7123",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 20% của 150",
+      "answer": "30"
+    },
     {
       "id": "math_0141_7859",
       "topic": "Biểu thức",
