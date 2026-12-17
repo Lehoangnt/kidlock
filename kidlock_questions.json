@@ -1,9 +1,129 @@
 {
-  "version": 9,
-  "updated_at": "2026-12-17T06:26:30.612977+07:00",
-  "total_english": 140,
-  "total_math": 180,
+  "version": 10,
+  "updated_at": "2026-12-18T06:26:30.199796+07:00",
+  "total_english": 160,
+  "total_math": 200,
   "english": [
+    {
+      "id": "en_0141_8217",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In Terraria, which debuff does the ankh charm not provide immunity to?",
+      "answer": "Venom"
+    },
+    {
+      "id": "en_0142_9131",
+      "topic": "Science: Mathematics",
+      "question": "[Anh] What are the first 6 digits of the number \"Pi\"?",
+      "answer": "3.14159"
+    },
+    {
+      "id": "en_0143_5234",
+      "topic": "Geography",
+      "question": "[Anh] Where is the world's oldest still operational space launch facility located?",
+      "answer": "Kazakhstan"
+    },
+    {
+      "id": "en_0144_3771",
+      "topic": "Entertainment: Television",
+      "question": "[Anh] In Star Trek: The Next Generation, what is the name of Data's cat?",
+      "answer": "Spot"
+    },
+    {
+      "id": "en_0145_1642",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] Which of these songs is not by Tatsuro Yamashita?",
+      "answer": "Lucky Lady Feel So Good"
+    },
+    {
+      "id": "en_0146_5003",
+      "topic": "Geography",
+      "question": "[Anh] Which is the largest of these 4 islands?",
+      "answer": "Borneo"
+    },
+    {
+      "id": "en_0147_2365",
+      "topic": "Science & Nature",
+      "question": "[Anh] Which of the following blood vessels carries deoxygenated blood?",
+      "answer": "Pulmonary Artery"
+    },
+    {
+      "id": "en_0148_7088",
+      "topic": "Politics",
+      "question": "[Anh] Which major bank's collapse was notable as one of the causes of the Financal Crisis of 2008?",
+      "answer": "Lehman Brothers"
+    },
+    {
+      "id": "en_0149_1728",
+      "topic": "Entertainment: Board Games",
+      "question": "[Anh] Which of the following is NOT a class in Dungeons and Dragons 5e?",
+      "answer": "Engineer"
+    },
+    {
+      "id": "en_0150_7888",
+      "topic": "History",
+      "question": "[Anh] What is the bloodiest event in United States history, in terms of casualties?",
+      "answer": "Battle of Antietam"
+    },
+    {
+      "id": "en_0151_9730",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] What is the last name of the primary female protagonist of Final Fantasy VIII?",
+      "answer": "Heartilly"
+    },
+    {
+      "id": "en_0152_9037",
+      "topic": "Science & Nature",
+      "question": "[Anh] Which scientific unit is named after an Italian nobleman?",
+      "answer": "Volt"
+    },
+    {
+      "id": "en_0153_4989",
+      "topic": "Science & Nature",
+      "question": "[Anh] What nucleotide pairs with guanine?",
+      "answer": "Cytosine"
+    },
+    {
+      "id": "en_0154_7073",
+      "topic": "Geography",
+      "question": "[Anh] The White Cliffs of Dover is located in which country?",
+      "answer": "United Kingdom"
+    },
+    {
+      "id": "en_0155_1494",
+      "topic": "Entertainment: Film",
+      "question": "[Anh] In Avengers: Infinity War, where was the Soul Stone located?",
+      "answer": "Vormir"
+    },
+    {
+      "id": "en_0156_5829",
+      "topic": "Mythology",
+      "question": "[Anh] In Norse mythology, what is the name of the serpent which eats the roots of the ash tree Yggdrasil?",
+      "answer": "Nidhogg"
+    },
+    {
+      "id": "en_0157_5869",
+      "topic": "Entertainment: Japanese Anime & Manga",
+      "question": "[Anh] Which JoJo's Bizarre Adventure character possesses the Stand named Silver Chariot?",
+      "answer": "Jean Pierre Polnareff"
+    },
+    {
+      "id": "en_0158_1037",
+      "topic": "Geography",
+      "question": "[Anh] What is the capital of Chile?",
+      "answer": "Santiago"
+    },
+    {
+      "id": "en_0159_9143",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] What two characters from the game Undertale are never in a relationship or not related?",
+      "answer": "Frisk & Chara"
+    },
+    {
+      "id": "en_0160_8018",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] What is the name of the adventurer you meet at the mines in Stardew Valley?",
+      "answer": "Marlon"
+    },
     {
       "id": "en_0121_8723",
       "topic": "General Knowledge",
@@ -846,6 +966,126 @@
     }
   ],
   "math": [
+    {
+      "id": "math_0181_9475",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 82 - 14 x 9 = ?",
+      "answer": "-44"
+    },
+    {
+      "id": "math_0182_3833",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 30 = 294",
+      "answer": "22"
+    },
+    {
+      "id": "math_0183_7901",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 22 = 74",
+      "answer": "13"
+    },
+    {
+      "id": "math_0184_7646",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 31 = 82",
+      "answer": "17"
+    },
+    {
+      "id": "math_0185_4808",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 10 = 76",
+      "answer": "11"
+    },
+    {
+      "id": "math_0186_1876",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 43 - 14 x 7 = ?",
+      "answer": "-55"
+    },
+    {
+      "id": "math_0187_5850",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 19 - 22 x 11 = ?",
+      "answer": "-223"
+    },
+    {
+      "id": "math_0188_2439",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 12 = 96",
+      "answer": "21"
+    },
+    {
+      "id": "math_0189_2958",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 3^2 x 3^3 = ?",
+      "answer": "243"
+    },
+    {
+      "id": "math_0190_4420",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 3^2 x 3^2 = ?",
+      "answer": "81"
+    },
+    {
+      "id": "math_0191_3768",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 44 = 224",
+      "answer": "18"
+    },
+    {
+      "id": "math_0192_1090",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 68 + 14 x 12 = ?",
+      "answer": "236"
+    },
+    {
+      "id": "math_0193_2603",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 13 = 104",
+      "answer": "13"
+    },
+    {
+      "id": "math_0194_8597",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 77 + 17 x 7 = ?",
+      "answer": "196"
+    },
+    {
+      "id": "math_0195_3358",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 30 = 182",
+      "answer": "19"
+    },
+    {
+      "id": "math_0196_1399",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 10% của 200",
+      "answer": "20"
+    },
+    {
+      "id": "math_0197_2325",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 29 - 17 x 8 = ?",
+      "answer": "-107"
+    },
+    {
+      "id": "math_0198_6894",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 5^4 x 5^1 = ?",
+      "answer": "3125"
+    },
+    {
+      "id": "math_0199_8437",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 36 + 17 x 3 = ?",
+      "answer": "87"
+    },
+    {
+      "id": "math_0200_6581",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 16 + 5 x 3 = ?",
+      "answer": "31"
+    },
     {
       "id": "math_0161_8772",
       "topic": "Lũy thừa",
@@ -1928,6 +2168,126 @@
     }
   ],
   "vietnamese": [
+    {
+      "id": "math_0181_9475",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 82 - 14 x 9 = ?",
+      "answer": "-44"
+    },
+    {
+      "id": "math_0182_3833",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 30 = 294",
+      "answer": "22"
+    },
+    {
+      "id": "math_0183_7901",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 22 = 74",
+      "answer": "13"
+    },
+    {
+      "id": "math_0184_7646",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 31 = 82",
+      "answer": "17"
+    },
+    {
+      "id": "math_0185_4808",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 10 = 76",
+      "answer": "11"
+    },
+    {
+      "id": "math_0186_1876",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 43 - 14 x 7 = ?",
+      "answer": "-55"
+    },
+    {
+      "id": "math_0187_5850",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 19 - 22 x 11 = ?",
+      "answer": "-223"
+    },
+    {
+      "id": "math_0188_2439",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 12 = 96",
+      "answer": "21"
+    },
+    {
+      "id": "math_0189_2958",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 3^2 x 3^3 = ?",
+      "answer": "243"
+    },
+    {
+      "id": "math_0190_4420",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 3^2 x 3^2 = ?",
+      "answer": "81"
+    },
+    {
+      "id": "math_0191_3768",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 44 = 224",
+      "answer": "18"
+    },
+    {
+      "id": "math_0192_1090",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 68 + 14 x 12 = ?",
+      "answer": "236"
+    },
+    {
+      "id": "math_0193_2603",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 13 = 104",
+      "answer": "13"
+    },
+    {
+      "id": "math_0194_8597",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 77 + 17 x 7 = ?",
+      "answer": "196"
+    },
+    {
+      "id": "math_0195_3358",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 30 = 182",
+      "answer": "19"
+    },
+    {
+      "id": "math_0196_1399",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 10% của 200",
+      "answer": "20"
+    },
+    {
+      "id": "math_0197_2325",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 29 - 17 x 8 = ?",
+      "answer": "-107"
+    },
+    {
+      "id": "math_0198_6894",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 5^4 x 5^1 = ?",
+      "answer": "3125"
+    },
+    {
+      "id": "math_0199_8437",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 36 + 17 x 3 = ?",
+      "answer": "87"
+    },
+    {
+      "id": "math_0200_6581",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 16 + 5 x 3 = ?",
+      "answer": "31"
+    },
     {
       "id": "math_0161_8772",
       "topic": "Lũy thừa",
