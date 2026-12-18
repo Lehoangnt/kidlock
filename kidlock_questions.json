@@ -1,9 +1,129 @@
 {
-  "version": 10,
-  "updated_at": "2026-12-18T06:26:30.199796+07:00",
-  "total_english": 160,
-  "total_math": 200,
+  "version": 11,
+  "updated_at": "2026-12-19T06:23:39.645036+07:00",
+  "total_english": 180,
+  "total_math": 220,
   "english": [
+    {
+      "id": "en_0161_1475",
+      "topic": "Entertainment: Japanese Anime & Manga",
+      "question": "[Anh] Which animation studio produced \"Sword Art Online\"?",
+      "answer": "A-1 Pictures"
+    },
+    {
+      "id": "en_0162_7569",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In Overwatch, which ape species is the hero Winston?",
+      "answer": "Gorilla"
+    },
+    {
+      "id": "en_0163_8040",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] Which of these are NOT a Men at Work song?",
+      "answer": "Basket Case"
+    },
+    {
+      "id": "en_0164_1648",
+      "topic": "Entertainment: Film",
+      "question": "[Anh] The 1996 film 'Fargo' is primarily set in which US state?",
+      "answer": "Minnesota"
+    },
+    {
+      "id": "en_0165_7066",
+      "topic": "General Knowledge",
+      "question": "[Anh] What is the name of Poland in Polish?",
+      "answer": "Polska"
+    },
+    {
+      "id": "en_0166_3786",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] How many differently shaped Tetris pieces are there?",
+      "answer": "7"
+    },
+    {
+      "id": "en_0167_8041",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] Grand Theft Autumn/Where Is Your Boy is a song by which band?",
+      "answer": "Fall Out Boy"
+    },
+    {
+      "id": "en_0168_3962",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Which of the following created and directed the Katamari Damacy series?",
+      "answer": "Keita Takahashi"
+    },
+    {
+      "id": "en_0169_8719",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Which of the following is not a playable race in the MMORPG Guild Wars 2?",
+      "answer": "Tengu"
+    },
+    {
+      "id": "en_0170_5348",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In \"Civilization 5\", which civilization can only settle one city?",
+      "answer": "Venice"
+    },
+    {
+      "id": "en_0171_7777",
+      "topic": "Science & Nature",
+      "question": "[Anh] What is the atomic number of Uranium",
+      "answer": "92"
+    },
+    {
+      "id": "en_0172_6434",
+      "topic": "Science & Nature",
+      "question": "[Anh] Muscle fiber is constructed of bundles small long organelles called what?",
+      "answer": "Myofibrils"
+    },
+    {
+      "id": "en_0173_1117",
+      "topic": "Science & Nature",
+      "question": "[Anh] An organic compound is considered an alcohol if it has what functional group?",
+      "answer": "Hydroxyl"
+    },
+    {
+      "id": "en_0174_7118",
+      "topic": "Geography",
+      "question": "[Anh] What is the name of the peninsula containing Spain and Portugal?",
+      "answer": "Iberian Peninsula"
+    },
+    {
+      "id": "en_0175_2021",
+      "topic": "Vehicles",
+      "question": "[Anh] What manufacturer made the car used in Back to the Future?",
+      "answer": "DeLorean"
+    },
+    {
+      "id": "en_0176_6604",
+      "topic": "History",
+      "question": "[Anh] During which American Civil War campaign did Union troops dig a tunnel beneath Confederate troops to detonate explosives underneath them?",
+      "answer": "Siege of Petersburg"
+    },
+    {
+      "id": "en_0177_9208",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] Sting, the lead vocalist of The Police, primarily plays what instrument?",
+      "answer": "Bass Guitar"
+    },
+    {
+      "id": "en_0178_2584",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Which \"Fallout: New Vegas\" quest is NOT named after a real-life song?",
+      "answer": "They Went That-a-Way"
+    },
+    {
+      "id": "en_0179_1360",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In the popular MOBA League of Legends, which of the following champions is nicknamed \"the Virtuoso\"?",
+      "answer": "Jhin"
+    },
+    {
+      "id": "en_0180_7318",
+      "topic": "Science & Nature",
+      "question": "[Anh] Which part of the body does glaucoma affect?",
+      "answer": "Eyes"
+    },
     {
       "id": "en_0141_8217",
       "topic": "Entertainment: Video Games",
@@ -966,6 +1086,126 @@
     }
   ],
   "math": [
+    {
+      "id": "math_0201_6389",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 30 = 60",
+      "answer": "15"
+    },
+    {
+      "id": "math_0202_9870",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 2^3 x 2^1 = ?",
+      "answer": "16"
+    },
+    {
+      "id": "math_0203_1592",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 25% của 120",
+      "answer": "30"
+    },
+    {
+      "id": "math_0204_8993",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 74 - 11 x 11 = ?",
+      "answer": "-47"
+    },
+    {
+      "id": "math_0205_8407",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 55 + 20 x 9 = ?",
+      "answer": "235"
+    },
+    {
+      "id": "math_0206_2819",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 24 = 108",
+      "answer": "21"
+    },
+    {
+      "id": "math_0207_9560",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 37 = 70",
+      "answer": "11"
+    },
+    {
+      "id": "math_0208_1996",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 13 = 277",
+      "answer": "22"
+    },
+    {
+      "id": "math_0209_7853",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 31 = 101",
+      "answer": "10"
+    },
+    {
+      "id": "math_0210_1241",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 45 = 171",
+      "answer": "21"
+    },
+    {
+      "id": "math_0211_6891",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 25 = 300",
+      "answer": "25"
+    },
+    {
+      "id": "math_0212_4019",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 67 - 10 x 7 = ?",
+      "answer": "-3"
+    },
+    {
+      "id": "math_0213_7637",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 74 + 6 x 12 = ?",
+      "answer": "146"
+    },
+    {
+      "id": "math_0214_5667",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 41 + 22 x 9 = ?",
+      "answer": "239"
+    },
+    {
+      "id": "math_0215_4177",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 12 = 62",
+      "answer": "5"
+    },
+    {
+      "id": "math_0216_3734",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 54 + 21 x 11 = ?",
+      "answer": "285"
+    },
+    {
+      "id": "math_0217_6088",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 6^2 x 6^3 = ?",
+      "answer": "7776"
+    },
+    {
+      "id": "math_0218_2944",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 14 - 12 x 10 = ?",
+      "answer": "-106"
+    },
+    {
+      "id": "math_0219_7389",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 38 = 65",
+      "answer": "9"
+    },
+    {
+      "id": "math_0220_9940",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 75 + 10 x 6 = ?",
+      "answer": "135"
+    },
     {
       "id": "math_0181_9475",
       "topic": "Biểu thức",
@@ -2168,6 +2408,126 @@
     }
   ],
   "vietnamese": [
+    {
+      "id": "math_0201_6389",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 30 = 60",
+      "answer": "15"
+    },
+    {
+      "id": "math_0202_9870",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 2^3 x 2^1 = ?",
+      "answer": "16"
+    },
+    {
+      "id": "math_0203_1592",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 25% của 120",
+      "answer": "30"
+    },
+    {
+      "id": "math_0204_8993",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 74 - 11 x 11 = ?",
+      "answer": "-47"
+    },
+    {
+      "id": "math_0205_8407",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 55 + 20 x 9 = ?",
+      "answer": "235"
+    },
+    {
+      "id": "math_0206_2819",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 24 = 108",
+      "answer": "21"
+    },
+    {
+      "id": "math_0207_9560",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 37 = 70",
+      "answer": "11"
+    },
+    {
+      "id": "math_0208_1996",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 13 = 277",
+      "answer": "22"
+    },
+    {
+      "id": "math_0209_7853",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 31 = 101",
+      "answer": "10"
+    },
+    {
+      "id": "math_0210_1241",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 45 = 171",
+      "answer": "21"
+    },
+    {
+      "id": "math_0211_6891",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 25 = 300",
+      "answer": "25"
+    },
+    {
+      "id": "math_0212_4019",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 67 - 10 x 7 = ?",
+      "answer": "-3"
+    },
+    {
+      "id": "math_0213_7637",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 74 + 6 x 12 = ?",
+      "answer": "146"
+    },
+    {
+      "id": "math_0214_5667",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 41 + 22 x 9 = ?",
+      "answer": "239"
+    },
+    {
+      "id": "math_0215_4177",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 12 = 62",
+      "answer": "5"
+    },
+    {
+      "id": "math_0216_3734",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 54 + 21 x 11 = ?",
+      "answer": "285"
+    },
+    {
+      "id": "math_0217_6088",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 6^2 x 6^3 = ?",
+      "answer": "7776"
+    },
+    {
+      "id": "math_0218_2944",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 14 - 12 x 10 = ?",
+      "answer": "-106"
+    },
+    {
+      "id": "math_0219_7389",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 38 = 65",
+      "answer": "9"
+    },
+    {
+      "id": "math_0220_9940",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 75 + 10 x 6 = ?",
+      "answer": "135"
+    },
     {
       "id": "math_0181_9475",
       "topic": "Biểu thức",
