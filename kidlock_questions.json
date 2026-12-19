@@ -1,9 +1,129 @@
 {
-  "version": 11,
-  "updated_at": "2026-12-19T06:23:39.645036+07:00",
-  "total_english": 180,
-  "total_math": 220,
+  "version": 12,
+  "updated_at": "2026-12-20T06:21:48.239664+07:00",
+  "total_english": 200,
+  "total_math": 240,
   "english": [
+    {
+      "id": "en_0181_5779",
+      "topic": "History",
+      "question": "[Anh] Where was Portuguese explorer Ferdinand Magellan killed in 1521?",
+      "answer": "The Phillipines"
+    },
+    {
+      "id": "en_0182_7326",
+      "topic": "Politics",
+      "question": "[Anh] Which former US president was nicknamed \"Teddy\" after he refused to shoot a defenseless black bear?",
+      "answer": "Theodore Roosevelt"
+    },
+    {
+      "id": "en_0183_3052",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In the video game Overwatch, which playable character is infamous for saying \"It's high noon.\"?",
+      "answer": "McCree"
+    },
+    {
+      "id": "en_0184_1187",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] According to the American rapper Nelly, what should you do when its hot in here?",
+      "answer": "Take off all your clothes"
+    },
+    {
+      "id": "en_0185_1049",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] Long John Baldry, the voice of Dr. Robotnik in Adventures Of Sonic The Hedgehog, was in a band with which music artist in the 1960s?",
+      "answer": "Elton John"
+    },
+    {
+      "id": "en_0186_4464",
+      "topic": "Entertainment: Film",
+      "question": "[Anh] What did Alfred Hitchcock use as blood in the film \"Psycho\"?",
+      "answer": "Chocolate syrup"
+    },
+    {
+      "id": "en_0187_8828",
+      "topic": "General Knowledge",
+      "question": "[Anh] A statue of Charles Darwin sits in what London museum?",
+      "answer": "Natural History Museum"
+    },
+    {
+      "id": "en_0188_5247",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In the original Mega Man series, who is Mega Man's arch nemesis?",
+      "answer": "Dr. Wily"
+    },
+    {
+      "id": "en_0189_5973",
+      "topic": "Entertainment: Board Games",
+      "question": "[Anh] How many dice are used in the game of Yahtzee?",
+      "answer": "Five"
+    },
+    {
+      "id": "en_0190_7070",
+      "topic": "Entertainment: Film",
+      "question": "[Anh] Which year was the first official Youtube Rewind released?",
+      "answer": "2010"
+    },
+    {
+      "id": "en_0191_6808",
+      "topic": "Entertainment: Television",
+      "question": "[Anh] What is the name of the planet that the Doctor from television series \"Doctor Who\" comes from?",
+      "answer": "Gallifrey"
+    },
+    {
+      "id": "en_0192_6521",
+      "topic": "Entertainment: Cartoon & Animations",
+      "question": "[Anh] What is the name of Ruby Rose's weapon from RWBY?",
+      "answer": "Crescent Rose"
+    },
+    {
+      "id": "en_0193_5061",
+      "topic": "General Knowledge",
+      "question": "[Anh] Who invented Pastafarianism?",
+      "answer": "Bobby Henderson"
+    },
+    {
+      "id": "en_0194_2083",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In what year was the game \"Eliminator\" released?",
+      "answer": "1998"
+    },
+    {
+      "id": "en_0195_4053",
+      "topic": "History",
+      "question": "[Anh] Adolf Hitler was born on which date?",
+      "answer": "April 20, 1889"
+    },
+    {
+      "id": "en_0196_7335",
+      "topic": "Science & Nature",
+      "question": "[Anh] How many bones are in the human body?",
+      "answer": "206"
+    },
+    {
+      "id": "en_0197_3532",
+      "topic": "Science & Nature",
+      "question": "[Anh] Which one of these is scientific term for \"Brain Freeze\"?",
+      "answer": "Sphenopalatine Ganglioneuralgia"
+    },
+    {
+      "id": "en_0198_1388",
+      "topic": "Geography",
+      "question": "[Anh] Which of these countries is not written in its native language?",
+      "answer": "Slovaško"
+    },
+    {
+      "id": "en_0199_3134",
+      "topic": "Entertainment: Cartoon & Animations",
+      "question": "[Anh] Which of these is not a real character in the cartoon series My Little Pony: Friendship is Magic?",
+      "answer": "Rose Marene"
+    },
+    {
+      "id": "en_0200_6083",
+      "topic": "General Knowledge",
+      "question": "[Anh] Who is the founder of \"The Lego Group\"?",
+      "answer": "Ole Kirk Christiansen"
+    },
     {
       "id": "en_0161_1475",
       "topic": "Entertainment: Japanese Anime & Manga",
@@ -1086,6 +1206,126 @@
     }
   ],
   "math": [
+    {
+      "id": "math_0221_6199",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 35 - 18 x 11 = ?",
+      "answer": "-163"
+    },
+    {
+      "id": "math_0222_9036",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 3^4 x 3^3 = ?",
+      "answer": "2187"
+    },
+    {
+      "id": "math_0223_7276",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 24 - 13 x 11 = ?",
+      "answer": "-119"
+    },
+    {
+      "id": "math_0224_8708",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 5 = 19",
+      "answer": "7"
+    },
+    {
+      "id": "math_0225_2552",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 90 - 9 x 6 = ?",
+      "answer": "36"
+    },
+    {
+      "id": "math_0226_5758",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 12 + 12 x 6 = ?",
+      "answer": "84"
+    },
+    {
+      "id": "math_0227_3150",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 25% của 200",
+      "answer": "50"
+    },
+    {
+      "id": "math_0228_6249",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 51 + 5 x 9 = ?",
+      "answer": "96"
+    },
+    {
+      "id": "math_0229_6153",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 40% của 100",
+      "answer": "40"
+    },
+    {
+      "id": "math_0230_8329",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 25% của 50",
+      "answer": "12"
+    },
+    {
+      "id": "math_0231_6448",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 31 - 20 x 12 = ?",
+      "answer": "-209"
+    },
+    {
+      "id": "math_0232_6191",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 6 = 206",
+      "answer": "25"
+    },
+    {
+      "id": "math_0233_2091",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 22 - 5 x 8 = ?",
+      "answer": "-18"
+    },
+    {
+      "id": "math_0234_6341",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 35 + 20 x 9 = ?",
+      "answer": "215"
+    },
+    {
+      "id": "math_0235_2787",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 74 + 21 x 12 = ?",
+      "answer": "326"
+    },
+    {
+      "id": "math_0236_4291",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 29 = 73",
+      "answer": "11"
+    },
+    {
+      "id": "math_0237_8375",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 28 = 224",
+      "answer": "28"
+    },
+    {
+      "id": "math_0238_3816",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 11 = 32",
+      "answer": "3"
+    },
+    {
+      "id": "math_0239_9465",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 37 = 268",
+      "answer": "21"
+    },
+    {
+      "id": "math_0240_9558",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 69 - 5 x 8 = ?",
+      "answer": "29"
+    },
     {
       "id": "math_0201_6389",
       "topic": "Tìm x",
@@ -2408,6 +2648,126 @@
     }
   ],
   "vietnamese": [
+    {
+      "id": "math_0221_6199",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 35 - 18 x 11 = ?",
+      "answer": "-163"
+    },
+    {
+      "id": "math_0222_9036",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 3^4 x 3^3 = ?",
+      "answer": "2187"
+    },
+    {
+      "id": "math_0223_7276",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 24 - 13 x 11 = ?",
+      "answer": "-119"
+    },
+    {
+      "id": "math_0224_8708",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 5 = 19",
+      "answer": "7"
+    },
+    {
+      "id": "math_0225_2552",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 90 - 9 x 6 = ?",
+      "answer": "36"
+    },
+    {
+      "id": "math_0226_5758",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 12 + 12 x 6 = ?",
+      "answer": "84"
+    },
+    {
+      "id": "math_0227_3150",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 25% của 200",
+      "answer": "50"
+    },
+    {
+      "id": "math_0228_6249",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 51 + 5 x 9 = ?",
+      "answer": "96"
+    },
+    {
+      "id": "math_0229_6153",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 40% của 100",
+      "answer": "40"
+    },
+    {
+      "id": "math_0230_8329",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 25% của 50",
+      "answer": "12"
+    },
+    {
+      "id": "math_0231_6448",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 31 - 20 x 12 = ?",
+      "answer": "-209"
+    },
+    {
+      "id": "math_0232_6191",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 6 = 206",
+      "answer": "25"
+    },
+    {
+      "id": "math_0233_2091",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 22 - 5 x 8 = ?",
+      "answer": "-18"
+    },
+    {
+      "id": "math_0234_6341",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 35 + 20 x 9 = ?",
+      "answer": "215"
+    },
+    {
+      "id": "math_0235_2787",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 74 + 21 x 12 = ?",
+      "answer": "326"
+    },
+    {
+      "id": "math_0236_4291",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 29 = 73",
+      "answer": "11"
+    },
+    {
+      "id": "math_0237_8375",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 28 = 224",
+      "answer": "28"
+    },
+    {
+      "id": "math_0238_3816",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 11 = 32",
+      "answer": "3"
+    },
+    {
+      "id": "math_0239_9465",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 37 = 268",
+      "answer": "21"
+    },
+    {
+      "id": "math_0240_9558",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 69 - 5 x 8 = ?",
+      "answer": "29"
+    },
     {
       "id": "math_0201_6389",
       "topic": "Tìm x",
