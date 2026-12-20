@@ -1,9 +1,129 @@
 {
-  "version": 12,
-  "updated_at": "2026-12-20T06:21:48.239664+07:00",
-  "total_english": 200,
-  "total_math": 240,
+  "version": 13,
+  "updated_at": "2026-12-21T06:32:05.076256+07:00",
+  "total_english": 220,
+  "total_math": 260,
   "english": [
+    {
+      "id": "en_0201_6325",
+      "topic": "Mythology",
+      "question": "[Anh] In Norse Mythology, Baldr was killed by Loki with a magical spear made from what plant?",
+      "answer": "Mistletoe"
+    },
+    {
+      "id": "en_0202_7036",
+      "topic": "General Knowledge",
+      "question": "[Anh] What is the name of NASA’s most famous space telescope?",
+      "answer": "Hubble Space Telescope"
+    },
+    {
+      "id": "en_0203_7812",
+      "topic": "Entertainment: Cartoon & Animations",
+      "question": "[Anh] Nickelodeon is owned by what parent company?",
+      "answer": "Viacom"
+    },
+    {
+      "id": "en_0204_1083",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In \"Call Of Duty: Zombies\", which weapon does NOT deal any damage?",
+      "answer": "31-79 JGb215"
+    },
+    {
+      "id": "en_0205_7143",
+      "topic": "Sports",
+      "question": "[Anh] With which doubles partner did John McEnroe have most success?",
+      "answer": "Peter Fleming"
+    },
+    {
+      "id": "en_0206_2692",
+      "topic": "Science & Nature",
+      "question": "[Anh] What element on the periodic table has 92 electrons?",
+      "answer": "Uranium"
+    },
+    {
+      "id": "en_0207_2716",
+      "topic": "Entertainment: Japanese Anime & Manga",
+      "question": "[Anh] In the anime Assassination Classroom what is the class that Korosensei teaches?",
+      "answer": "Class 3-E"
+    },
+    {
+      "id": "en_0208_1522",
+      "topic": "History",
+      "question": "[Anh] Which Irish village in County Mayo built a tourism industry on the back of an alleged appearance by the Virgin Mary in 1879?",
+      "answer": "Knock"
+    },
+    {
+      "id": "en_0209_9664",
+      "topic": "Entertainment: Television",
+      "question": "[Anh] In the Black Mirror episode \"Bandersnatch\", PAC-MAN stands for:",
+      "answer": "Program And Control Man"
+    },
+    {
+      "id": "en_0210_3354",
+      "topic": "Celebrities",
+      "question": "[Anh] Nikki Diamond portrayed which Gladiator in the 1992 TV show \"Gladiators\"?",
+      "answer": "Scorpio"
+    },
+    {
+      "id": "en_0211_2275",
+      "topic": "Entertainment: Television",
+      "question": "[Anh] What is the name of the \"Flash\" and \"Arrow\" spinoff featuring a team of characters that have appeared on both shows?",
+      "answer": "Legends of Tomorrow"
+    },
+    {
+      "id": "en_0212_7860",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In Kingdom Hearts which of the following people can NOT wield a keyblade?",
+      "answer": "Larxene"
+    },
+    {
+      "id": "en_0213_5304",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In the \"Devil May Cry\" franchise, which game is chronologically first?",
+      "answer": "Devil May Cry 3: Dante's Awakening"
+    },
+    {
+      "id": "en_0214_5847",
+      "topic": "Entertainment: Television",
+      "question": "[Anh] Who was the first ever actor to play \"The Doctor\" on \"Doctor Who\"?",
+      "answer": "William Hartnell"
+    },
+    {
+      "id": "en_0215_3560",
+      "topic": "General Knowledge",
+      "question": "[Anh] Who founded the Khan Academy?",
+      "answer": "Sal Khan"
+    },
+    {
+      "id": "en_0216_4393",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] On the 6th of June 2006, what was the name of the infamous glitch that occurred in the MMO RuneScape?",
+      "answer": "The Falador Massacre"
+    },
+    {
+      "id": "en_0217_9534",
+      "topic": "Animals",
+      "question": "[Anh] Which of the following is NOT a venomous snake?",
+      "answer": "Reticulated python"
+    },
+    {
+      "id": "en_0218_2547",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In the game \"Brawlhalla\", what species is the character Bödvar is?",
+      "answer": "Half Human / Half Bear"
+    },
+    {
+      "id": "en_0219_1194",
+      "topic": "Entertainment: Board Games",
+      "question": "[Anh] What was the development code name for the \"Urza's Destiny\" expansion for \"Magic: The Gathering\", released in 1999?",
+      "answer": "Chimichanga"
+    },
+    {
+      "id": "en_0220_1937",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In Yakuza 4 who is the first character you play as?",
+      "answer": "Shun Akiyama"
+    },
     {
       "id": "en_0181_5779",
       "topic": "History",
@@ -1206,6 +1326,126 @@
     }
   ],
   "math": [
+    {
+      "id": "math_0241_1889",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 10 = 145",
+      "answer": "27"
+    },
+    {
+      "id": "math_0242_4083",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 41 = 77",
+      "answer": "6"
+    },
+    {
+      "id": "math_0243_2558",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 28 = 42",
+      "answer": "7"
+    },
+    {
+      "id": "math_0244_3016",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 30 = 87",
+      "answer": "19"
+    },
+    {
+      "id": "math_0245_3344",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 16 = 64",
+      "answer": "16"
+    },
+    {
+      "id": "math_0246_4852",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 84 - 24 x 12 = ?",
+      "answer": "-204"
+    },
+    {
+      "id": "math_0247_7427",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 73 - 14 x 10 = ?",
+      "answer": "-67"
+    },
+    {
+      "id": "math_0248_5045",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 6 = 150",
+      "answer": "24"
+    },
+    {
+      "id": "math_0249_4839",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 21 = 189",
+      "answer": "28"
+    },
+    {
+      "id": "math_0250_6721",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 2^2 x 2^1 = ?",
+      "answer": "8"
+    },
+    {
+      "id": "math_0251_7119",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 14 - 24 x 8 = ?",
+      "answer": "-178"
+    },
+    {
+      "id": "math_0252_1334",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 87 - 8 x 3 = ?",
+      "answer": "63"
+    },
+    {
+      "id": "math_0253_6045",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 42 - 24 x 8 = ?",
+      "answer": "-150"
+    },
+    {
+      "id": "math_0254_6745",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 55 - 11 x 5 = ?",
+      "answer": "0"
+    },
+    {
+      "id": "math_0255_6310",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 77 - 18 x 8 = ?",
+      "answer": "-67"
+    },
+    {
+      "id": "math_0256_7644",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 6^3 x 6^1 = ?",
+      "answer": "1296"
+    },
+    {
+      "id": "math_0257_7782",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 80 + 8 x 12 = ?",
+      "answer": "176"
+    },
+    {
+      "id": "math_0258_4973",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 15 = 39",
+      "answer": "12"
+    },
+    {
+      "id": "math_0259_8881",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 10% của 150",
+      "answer": "15"
+    },
+    {
+      "id": "math_0260_9745",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 71 - 23 x 9 = ?",
+      "answer": "-136"
+    },
     {
       "id": "math_0221_6199",
       "topic": "Biểu thức",
@@ -2648,6 +2888,126 @@
     }
   ],
   "vietnamese": [
+    {
+      "id": "math_0241_1889",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 10 = 145",
+      "answer": "27"
+    },
+    {
+      "id": "math_0242_4083",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 41 = 77",
+      "answer": "6"
+    },
+    {
+      "id": "math_0243_2558",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 28 = 42",
+      "answer": "7"
+    },
+    {
+      "id": "math_0244_3016",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 30 = 87",
+      "answer": "19"
+    },
+    {
+      "id": "math_0245_3344",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 16 = 64",
+      "answer": "16"
+    },
+    {
+      "id": "math_0246_4852",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 84 - 24 x 12 = ?",
+      "answer": "-204"
+    },
+    {
+      "id": "math_0247_7427",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 73 - 14 x 10 = ?",
+      "answer": "-67"
+    },
+    {
+      "id": "math_0248_5045",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 6 = 150",
+      "answer": "24"
+    },
+    {
+      "id": "math_0249_4839",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 21 = 189",
+      "answer": "28"
+    },
+    {
+      "id": "math_0250_6721",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 2^2 x 2^1 = ?",
+      "answer": "8"
+    },
+    {
+      "id": "math_0251_7119",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 14 - 24 x 8 = ?",
+      "answer": "-178"
+    },
+    {
+      "id": "math_0252_1334",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 87 - 8 x 3 = ?",
+      "answer": "63"
+    },
+    {
+      "id": "math_0253_6045",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 42 - 24 x 8 = ?",
+      "answer": "-150"
+    },
+    {
+      "id": "math_0254_6745",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 55 - 11 x 5 = ?",
+      "answer": "0"
+    },
+    {
+      "id": "math_0255_6310",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 77 - 18 x 8 = ?",
+      "answer": "-67"
+    },
+    {
+      "id": "math_0256_7644",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 6^3 x 6^1 = ?",
+      "answer": "1296"
+    },
+    {
+      "id": "math_0257_7782",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 80 + 8 x 12 = ?",
+      "answer": "176"
+    },
+    {
+      "id": "math_0258_4973",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 15 = 39",
+      "answer": "12"
+    },
+    {
+      "id": "math_0259_8881",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 10% của 150",
+      "answer": "15"
+    },
+    {
+      "id": "math_0260_9745",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 71 - 23 x 9 = ?",
+      "answer": "-136"
+    },
     {
       "id": "math_0221_6199",
       "topic": "Biểu thức",
