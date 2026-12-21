@@ -1,9 +1,129 @@
 {
-  "version": 13,
-  "updated_at": "2026-12-21T06:32:05.076256+07:00",
-  "total_english": 220,
-  "total_math": 260,
+  "version": 14,
+  "updated_at": "2026-12-22T06:27:57.855224+07:00",
+  "total_english": 240,
+  "total_math": 280,
   "english": [
+    {
+      "id": "en_0221_4108",
+      "topic": "General Knowledge",
+      "question": "[Anh] What was the third country to have a McDonald's restaurant?",
+      "answer": "Costa Rica"
+    },
+    {
+      "id": "en_0222_2146",
+      "topic": "General Knowledge",
+      "question": "[Anh] The Flag of the European Union has how many stars on it?",
+      "answer": "12"
+    },
+    {
+      "id": "en_0223_4737",
+      "topic": "Entertainment: Television",
+      "question": "[Anh] Alan Reed is known for providing the voice of which character?",
+      "answer": "Fred Flintstone"
+    },
+    {
+      "id": "en_0224_9949",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Which of the following has Jennifer Taylor NOT voiced?",
+      "answer": "Sarah Kerrigan"
+    },
+    {
+      "id": "en_0225_2363",
+      "topic": "Entertainment: Film",
+      "question": "[Anh] Which boxer was famous for striking the gong in the introduction to J. Arthur Rank films?",
+      "answer": "Bombardier Billy Wells"
+    },
+    {
+      "id": "en_0226_3204",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In what city in the dystopia alternate future of Half-Life 2 do you first start in?",
+      "answer": "City 17"
+    },
+    {
+      "id": "en_0227_3393",
+      "topic": "Celebrities",
+      "question": "[Anh] By which name is Ramon Estevez better known as?",
+      "answer": "Martin Sheen"
+    },
+    {
+      "id": "en_0228_1654",
+      "topic": "Science: Computers",
+      "question": "[Anh] Which of the following is NOT a computer science algorithm?",
+      "answer": "Float Sort"
+    },
+    {
+      "id": "en_0229_7942",
+      "topic": "Geography",
+      "question": "[Anh] What is the official national language of Pakistan?",
+      "answer": "Urdu"
+    },
+    {
+      "id": "en_0230_3313",
+      "topic": "Entertainment: Television",
+      "question": "[Anh] Which of these in the Star Trek series is NOT Klingon food?",
+      "answer": "Hors d'oeuvre"
+    },
+    {
+      "id": "en_0231_7193",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] What was the name of the rock band that Nobuo Uematsu formed that played songs from various Final Fantasy games?",
+      "answer": "The Black Mages"
+    },
+    {
+      "id": "en_0232_1133",
+      "topic": "Science & Nature",
+      "question": "[Anh] Which portion of the Marijuana plant produces the psychoactive substance known as THC?",
+      "answer": "Female Flower"
+    },
+    {
+      "id": "en_0233_2537",
+      "topic": "Entertainment: Cartoon & Animations",
+      "question": "[Anh] Who was the villain of ''The Lion King''?",
+      "answer": "Scar"
+    },
+    {
+      "id": "en_0234_1749",
+      "topic": "Entertainment: Television",
+      "question": "[Anh] In the comedy series \"Trailer Park Boys\", which of the following characters takes care of stray cats?",
+      "answer": "Bubbles"
+    },
+    {
+      "id": "en_0235_8504",
+      "topic": "Science: Computers",
+      "question": "[Anh] While Apple was formed in California, in which western state was Microsoft founded?",
+      "answer": "New Mexico"
+    },
+    {
+      "id": "en_0236_7939",
+      "topic": "General Knowledge",
+      "question": "[Anh] What is the German word for \"spoon\"?",
+      "answer": "Löffel"
+    },
+    {
+      "id": "en_0237_3253",
+      "topic": "Entertainment: Books",
+      "question": "[Anh] By what name was the author Eric Blair better known?",
+      "answer": "George Orwell"
+    },
+    {
+      "id": "en_0238_9448",
+      "topic": "General Knowledge",
+      "question": "[Anh] Chartreuse is a color between yellow and what?",
+      "answer": "Green"
+    },
+    {
+      "id": "en_0239_9404",
+      "topic": "Science: Computers",
+      "question": "[Anh] What port does HTTP run on?",
+      "answer": "80"
+    },
+    {
+      "id": "en_0240_2174",
+      "topic": "Science: Computers",
+      "question": "[Anh] What is the name of Layer 7 of the OSI model?",
+      "answer": "Application"
+    },
     {
       "id": "en_0201_6325",
       "topic": "Mythology",
@@ -1326,6 +1446,126 @@
     }
   ],
   "math": [
+    {
+      "id": "math_0261_9644",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 81 - 5 x 12 = ?",
+      "answer": "21"
+    },
+    {
+      "id": "math_0262_1633",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 28 = 149",
+      "answer": "11"
+    },
+    {
+      "id": "math_0263_7853",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 33 = 220",
+      "answer": "17"
+    },
+    {
+      "id": "math_0264_7566",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 14 + 6 x 12 = ?",
+      "answer": "86"
+    },
+    {
+      "id": "math_0265_1493",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 38 = 118",
+      "answer": "10"
+    },
+    {
+      "id": "math_0266_5603",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 10% của 50",
+      "answer": "5"
+    },
+    {
+      "id": "math_0267_4442",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 50 + 8 x 5 = ?",
+      "answer": "90"
+    },
+    {
+      "id": "math_0268_7001",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 51 + 16 x 9 = ?",
+      "answer": "195"
+    },
+    {
+      "id": "math_0269_5383",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 50% của 50",
+      "answer": "25"
+    },
+    {
+      "id": "math_0270_2942",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 18 + 4 x 6 = ?",
+      "answer": "42"
+    },
+    {
+      "id": "math_0271_3947",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 76 - 14 x 3 = ?",
+      "answer": "34"
+    },
+    {
+      "id": "math_0272_8149",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 24 = 48",
+      "answer": "6"
+    },
+    {
+      "id": "math_0273_8872",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 83 + 5 x 10 = ?",
+      "answer": "133"
+    },
+    {
+      "id": "math_0274_4580",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 15% của 100",
+      "answer": "15"
+    },
+    {
+      "id": "math_0275_4335",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 37 = 245",
+      "answer": "26"
+    },
+    {
+      "id": "math_0276_5473",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 4^3 x 4^2 = ?",
+      "answer": "1024"
+    },
+    {
+      "id": "math_0277_4545",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 9x + 19 = 235",
+      "answer": "24"
+    },
+    {
+      "id": "math_0278_4157",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 4^2 x 4^1 = ?",
+      "answer": "64"
+    },
+    {
+      "id": "math_0279_5802",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 85 + 14 x 5 = ?",
+      "answer": "155"
+    },
+    {
+      "id": "math_0280_9549",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 19 = 84",
+      "answer": "13"
+    },
     {
       "id": "math_0241_1889",
       "topic": "Tìm x",
@@ -2888,6 +3128,126 @@
     }
   ],
   "vietnamese": [
+    {
+      "id": "math_0261_9644",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 81 - 5 x 12 = ?",
+      "answer": "21"
+    },
+    {
+      "id": "math_0262_1633",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 28 = 149",
+      "answer": "11"
+    },
+    {
+      "id": "math_0263_7853",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 33 = 220",
+      "answer": "17"
+    },
+    {
+      "id": "math_0264_7566",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 14 + 6 x 12 = ?",
+      "answer": "86"
+    },
+    {
+      "id": "math_0265_1493",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 38 = 118",
+      "answer": "10"
+    },
+    {
+      "id": "math_0266_5603",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 10% của 50",
+      "answer": "5"
+    },
+    {
+      "id": "math_0267_4442",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 50 + 8 x 5 = ?",
+      "answer": "90"
+    },
+    {
+      "id": "math_0268_7001",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 51 + 16 x 9 = ?",
+      "answer": "195"
+    },
+    {
+      "id": "math_0269_5383",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 50% của 50",
+      "answer": "25"
+    },
+    {
+      "id": "math_0270_2942",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 18 + 4 x 6 = ?",
+      "answer": "42"
+    },
+    {
+      "id": "math_0271_3947",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 76 - 14 x 3 = ?",
+      "answer": "34"
+    },
+    {
+      "id": "math_0272_8149",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 24 = 48",
+      "answer": "6"
+    },
+    {
+      "id": "math_0273_8872",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 83 + 5 x 10 = ?",
+      "answer": "133"
+    },
+    {
+      "id": "math_0274_4580",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 15% của 100",
+      "answer": "15"
+    },
+    {
+      "id": "math_0275_4335",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 37 = 245",
+      "answer": "26"
+    },
+    {
+      "id": "math_0276_5473",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 4^3 x 4^2 = ?",
+      "answer": "1024"
+    },
+    {
+      "id": "math_0277_4545",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 9x + 19 = 235",
+      "answer": "24"
+    },
+    {
+      "id": "math_0278_4157",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 4^2 x 4^1 = ?",
+      "answer": "64"
+    },
+    {
+      "id": "math_0279_5802",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 85 + 14 x 5 = ?",
+      "answer": "155"
+    },
+    {
+      "id": "math_0280_9549",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 19 = 84",
+      "answer": "13"
+    },
     {
       "id": "math_0241_1889",
       "topic": "Tìm x",
