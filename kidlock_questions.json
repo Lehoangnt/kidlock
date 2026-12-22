@@ -1,8 +1,8 @@
 {
-  "version": 14,
-  "updated_at": "2026-12-22T06:27:57.855224+07:00",
+  "version": 15,
+  "updated_at": "2026-12-23T06:29:02.494637+07:00",
   "total_english": 240,
-  "total_math": 280,
+  "total_math": 300,
   "english": [
     {
       "id": "en_0221_4108",
@@ -1446,6 +1446,126 @@
     }
   ],
   "math": [
+    {
+      "id": "math_0281_3215",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 66 + 21 x 4 = ?",
+      "answer": "150"
+    },
+    {
+      "id": "math_0282_5142",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 73 + 8 x 8 = ?",
+      "answer": "137"
+    },
+    {
+      "id": "math_0283_1930",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 50% của 120",
+      "answer": "60"
+    },
+    {
+      "id": "math_0284_8478",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 75 - 11 x 9 = ?",
+      "answer": "-24"
+    },
+    {
+      "id": "math_0285_7276",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 83 - 13 x 2 = ?",
+      "answer": "57"
+    },
+    {
+      "id": "math_0286_9560",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 14 - 4 x 6 = ?",
+      "answer": "-10"
+    },
+    {
+      "id": "math_0287_8023",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 22 = 184",
+      "answer": "27"
+    },
+    {
+      "id": "math_0288_1582",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 29 - 20 x 9 = ?",
+      "answer": "-151"
+    },
+    {
+      "id": "math_0289_6426",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 16 = 148",
+      "answer": "12"
+    },
+    {
+      "id": "math_0290_4220",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 39 = 57",
+      "answer": "9"
+    },
+    {
+      "id": "math_0291_8349",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 27 = 123",
+      "answer": "8"
+    },
+    {
+      "id": "math_0292_4320",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 90 + 6 x 4 = ?",
+      "answer": "114"
+    },
+    {
+      "id": "math_0293_2916",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 38 - 16 x 5 = ?",
+      "answer": "-42"
+    },
+    {
+      "id": "math_0294_6803",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 61 + 18 x 4 = ?",
+      "answer": "133"
+    },
+    {
+      "id": "math_0295_1650",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 9x + 42 = 303",
+      "answer": "29"
+    },
+    {
+      "id": "math_0296_6999",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 15 = 71",
+      "answer": "14"
+    },
+    {
+      "id": "math_0297_6930",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 45 = 97",
+      "answer": "13"
+    },
+    {
+      "id": "math_0298_8100",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 32 = 222",
+      "answer": "19"
+    },
+    {
+      "id": "math_0299_5755",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 84 - 8 x 8 = ?",
+      "answer": "20"
+    },
+    {
+      "id": "math_0300_8000",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 9x + 8 = 233",
+      "answer": "25"
+    },
     {
       "id": "math_0261_9644",
       "topic": "Biểu thức",
@@ -3128,6 +3248,126 @@
     }
   ],
   "vietnamese": [
+    {
+      "id": "math_0281_3215",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 66 + 21 x 4 = ?",
+      "answer": "150"
+    },
+    {
+      "id": "math_0282_5142",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 73 + 8 x 8 = ?",
+      "answer": "137"
+    },
+    {
+      "id": "math_0283_1930",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 50% của 120",
+      "answer": "60"
+    },
+    {
+      "id": "math_0284_8478",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 75 - 11 x 9 = ?",
+      "answer": "-24"
+    },
+    {
+      "id": "math_0285_7276",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 83 - 13 x 2 = ?",
+      "answer": "57"
+    },
+    {
+      "id": "math_0286_9560",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 14 - 4 x 6 = ?",
+      "answer": "-10"
+    },
+    {
+      "id": "math_0287_8023",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 22 = 184",
+      "answer": "27"
+    },
+    {
+      "id": "math_0288_1582",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 29 - 20 x 9 = ?",
+      "answer": "-151"
+    },
+    {
+      "id": "math_0289_6426",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 16 = 148",
+      "answer": "12"
+    },
+    {
+      "id": "math_0290_4220",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 39 = 57",
+      "answer": "9"
+    },
+    {
+      "id": "math_0291_8349",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 27 = 123",
+      "answer": "8"
+    },
+    {
+      "id": "math_0292_4320",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 90 + 6 x 4 = ?",
+      "answer": "114"
+    },
+    {
+      "id": "math_0293_2916",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 38 - 16 x 5 = ?",
+      "answer": "-42"
+    },
+    {
+      "id": "math_0294_6803",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 61 + 18 x 4 = ?",
+      "answer": "133"
+    },
+    {
+      "id": "math_0295_1650",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 9x + 42 = 303",
+      "answer": "29"
+    },
+    {
+      "id": "math_0296_6999",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 15 = 71",
+      "answer": "14"
+    },
+    {
+      "id": "math_0297_6930",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 45 = 97",
+      "answer": "13"
+    },
+    {
+      "id": "math_0298_8100",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 32 = 222",
+      "answer": "19"
+    },
+    {
+      "id": "math_0299_5755",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 84 - 8 x 8 = ?",
+      "answer": "20"
+    },
+    {
+      "id": "math_0300_8000",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 9x + 8 = 233",
+      "answer": "25"
+    },
     {
       "id": "math_0261_9644",
       "topic": "Biểu thức",
