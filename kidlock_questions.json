@@ -1,9 +1,129 @@
 {
-  "version": 16,
-  "updated_at": "2026-12-24T06:29:14.838066+07:00",
-  "total_english": 260,
-  "total_math": 320,
+  "version": 17,
+  "updated_at": "2026-12-25T06:31:23.424089+07:00",
+  "total_english": 280,
+  "total_math": 340,
   "english": [
+    {
+      "id": "en_0261_8275",
+      "topic": "General Knowledge",
+      "question": "[Anh] Virgin Trains, Virgin Atlantic and Virgin Racing, are all companies owned by which famous entrepreneur?",
+      "answer": "Richard Branson"
+    },
+    {
+      "id": "en_0262_7372",
+      "topic": "Geography",
+      "question": "[Anh] What is the name of New Zealand's indigenous people?",
+      "answer": "Maori"
+    },
+    {
+      "id": "en_0263_3601",
+      "topic": "Geography",
+      "question": "[Anh] What is the capital of Ecuador?",
+      "answer": "Quito"
+    },
+    {
+      "id": "en_0264_3518",
+      "topic": "General Knowledge",
+      "question": "[Anh] What is the nickname of the US state of California?",
+      "answer": "Golden State"
+    },
+    {
+      "id": "en_0265_2357",
+      "topic": "Science: Computers",
+      "question": "[Anh] Which of these is not a layer in the OSI model for data communications?",
+      "answer": "Connection Layer"
+    },
+    {
+      "id": "en_0266_8202",
+      "topic": "Science: Gadgets",
+      "question": "[Anh] Apple's Voice Assistant, Siri, debuted on which iPhone?",
+      "answer": "iPhone 4S"
+    },
+    {
+      "id": "en_0267_4483",
+      "topic": "Geography",
+      "question": "[Anh] Which of these African countries list \"Spanish\" as an official language?",
+      "answer": "Equatorial Guinea"
+    },
+    {
+      "id": "en_0268_3646",
+      "topic": "General Knowledge",
+      "question": "[Anh] Which best selling toy of 1983 caused hysteria, resulting in riots breaking out in stores?",
+      "answer": "Cabbage Patch Kids"
+    },
+    {
+      "id": "en_0269_2838",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] What is the final game of the \"Zero Escape\" series called?",
+      "answer": "Zero Escape Zero Time Dilemma"
+    },
+    {
+      "id": "en_0270_5689",
+      "topic": "Science: Computers",
+      "question": "[Anh] What does the term USB stand for?",
+      "answer": "Universal Serial Bus"
+    },
+    {
+      "id": "en_0271_4784",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] What is the main character of Metal Gear Solid 2?",
+      "answer": "Raiden"
+    },
+    {
+      "id": "en_0272_6932",
+      "topic": "Entertainment: Japanese Anime & Manga",
+      "question": "[Anh] In \"Puella Magi Madoka Magica\", what is the first name of Madoka's younger brother?",
+      "answer": "Tatsuya"
+    },
+    {
+      "id": "en_0273_9341",
+      "topic": "Science & Nature",
+      "question": "[Anh] The word \"science\" stems from the word \"scire\" meaning what?",
+      "answer": "To know"
+    },
+    {
+      "id": "en_0274_1130",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In the game \"Hearthstone\", what is the best rank possible?",
+      "answer": "Rank 1 Legend"
+    },
+    {
+      "id": "en_0275_1062",
+      "topic": "History",
+      "question": "[Anh] What Southeast Asian country was formerly known as 'Lan Xang'?",
+      "answer": "Laos"
+    },
+    {
+      "id": "en_0276_7836",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] What is the frontman's name of the metal band Megadeth?",
+      "answer": "Dave Mustaine"
+    },
+    {
+      "id": "en_0277_5010",
+      "topic": "Art",
+      "question": "[Anh] What was the first successful and commercially viable photographic technique?",
+      "answer": "The Daguerreotype"
+    },
+    {
+      "id": "en_0278_9583",
+      "topic": "General Knowledge",
+      "question": "[Anh] In past times, what would a gentleman keep in his fob pocket?",
+      "answer": "Watch"
+    },
+    {
+      "id": "en_0279_7138",
+      "topic": "Entertainment: Film",
+      "question": "[Anh] What was the name of the protagonist in the movie Commando (1985)?",
+      "answer": "John Matrix"
+    },
+    {
+      "id": "en_0280_7793",
+      "topic": "History",
+      "question": "[Anh] Which country were potatoes originally grown?",
+      "answer": "Peru"
+    },
     {
       "id": "en_0241_5770",
       "topic": "Entertainment: Video Games",
@@ -1566,6 +1686,126 @@
     }
   ],
   "math": [
+    {
+      "id": "math_0321_3671",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 47 + 9 x 5 = ?",
+      "answer": "92"
+    },
+    {
+      "id": "math_0322_5124",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 7 = 87",
+      "answer": "10"
+    },
+    {
+      "id": "math_0323_4922",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 35 = 243",
+      "answer": "26"
+    },
+    {
+      "id": "math_0324_3040",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 43 = 148",
+      "answer": "21"
+    },
+    {
+      "id": "math_0325_6232",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 34 = 214",
+      "answer": "15"
+    },
+    {
+      "id": "math_0326_9138",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 5^4 x 5^2 = ?",
+      "answer": "15625"
+    },
+    {
+      "id": "math_0327_7973",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 39 = 363",
+      "answer": "27"
+    },
+    {
+      "id": "math_0328_5930",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 36 - 16 x 2 = ?",
+      "answer": "4"
+    },
+    {
+      "id": "math_0329_4168",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 30 = 60",
+      "answer": "10"
+    },
+    {
+      "id": "math_0330_5301",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 62 + 16 x 3 = ?",
+      "answer": "110"
+    },
+    {
+      "id": "math_0331_1455",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 41 + 11 x 5 = ?",
+      "answer": "96"
+    },
+    {
+      "id": "math_0332_4578",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 14 = 53",
+      "answer": "13"
+    },
+    {
+      "id": "math_0333_5987",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 31 + 24 x 8 = ?",
+      "answer": "223"
+    },
+    {
+      "id": "math_0334_2814",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 41 = 79",
+      "answer": "19"
+    },
+    {
+      "id": "math_0335_7494",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 27 = 99",
+      "answer": "24"
+    },
+    {
+      "id": "math_0336_7635",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 70 + 10 x 9 = ?",
+      "answer": "160"
+    },
+    {
+      "id": "math_0337_9049",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 76 - 17 x 8 = ?",
+      "answer": "-60"
+    },
+    {
+      "id": "math_0338_7035",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 14 + 16 x 4 = ?",
+      "answer": "78"
+    },
+    {
+      "id": "math_0339_8198",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 12 = 236",
+      "answer": "28"
+    },
+    {
+      "id": "math_0340_5988",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 14 = 95",
+      "answer": "27"
+    },
     {
       "id": "math_0301_4559",
       "topic": "Tìm x",
@@ -3488,6 +3728,126 @@
     }
   ],
   "vietnamese": [
+    {
+      "id": "math_0321_3671",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 47 + 9 x 5 = ?",
+      "answer": "92"
+    },
+    {
+      "id": "math_0322_5124",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 7 = 87",
+      "answer": "10"
+    },
+    {
+      "id": "math_0323_4922",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 35 = 243",
+      "answer": "26"
+    },
+    {
+      "id": "math_0324_3040",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 43 = 148",
+      "answer": "21"
+    },
+    {
+      "id": "math_0325_6232",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 34 = 214",
+      "answer": "15"
+    },
+    {
+      "id": "math_0326_9138",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 5^4 x 5^2 = ?",
+      "answer": "15625"
+    },
+    {
+      "id": "math_0327_7973",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 39 = 363",
+      "answer": "27"
+    },
+    {
+      "id": "math_0328_5930",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 36 - 16 x 2 = ?",
+      "answer": "4"
+    },
+    {
+      "id": "math_0329_4168",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 30 = 60",
+      "answer": "10"
+    },
+    {
+      "id": "math_0330_5301",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 62 + 16 x 3 = ?",
+      "answer": "110"
+    },
+    {
+      "id": "math_0331_1455",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 41 + 11 x 5 = ?",
+      "answer": "96"
+    },
+    {
+      "id": "math_0332_4578",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 14 = 53",
+      "answer": "13"
+    },
+    {
+      "id": "math_0333_5987",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 31 + 24 x 8 = ?",
+      "answer": "223"
+    },
+    {
+      "id": "math_0334_2814",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 41 = 79",
+      "answer": "19"
+    },
+    {
+      "id": "math_0335_7494",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 27 = 99",
+      "answer": "24"
+    },
+    {
+      "id": "math_0336_7635",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 70 + 10 x 9 = ?",
+      "answer": "160"
+    },
+    {
+      "id": "math_0337_9049",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 76 - 17 x 8 = ?",
+      "answer": "-60"
+    },
+    {
+      "id": "math_0338_7035",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 14 + 16 x 4 = ?",
+      "answer": "78"
+    },
+    {
+      "id": "math_0339_8198",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 12 = 236",
+      "answer": "28"
+    },
+    {
+      "id": "math_0340_5988",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 14 = 95",
+      "answer": "27"
+    },
     {
       "id": "math_0301_4559",
       "topic": "Tìm x",
