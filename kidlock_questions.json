@@ -1,9 +1,129 @@
 {
-  "version": 17,
-  "updated_at": "2026-12-25T06:31:23.424089+07:00",
-  "total_english": 280,
-  "total_math": 340,
+  "version": 18,
+  "updated_at": "2026-12-26T06:28:08.408733+07:00",
+  "total_english": 300,
+  "total_math": 360,
   "english": [
+    {
+      "id": "en_0281_5249",
+      "topic": "General Knowledge",
+      "question": "[Anh] In blood typing, the (+) and (-) marker after an A, B, AB, or O is called Rh factor. Which of the following is the source of its discovery?",
+      "answer": "Rhesus Monkeys"
+    },
+    {
+      "id": "en_0282_6859",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In Portal 2, which solar system body did Wheatley end up orbiting?",
+      "answer": "The moon"
+    },
+    {
+      "id": "en_0283_4207",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In \"Call Of Duty: Zombies\", completing which map's main easter egg will reward you with the achievement, \"High Maintenance\"?",
+      "answer": "Die Rise"
+    },
+    {
+      "id": "en_0284_5181",
+      "topic": "Entertainment: Japanese Anime & Manga",
+      "question": "[Anh] Kirito and Asuna are main characters from which anime?",
+      "answer": "Sword Art Online"
+    },
+    {
+      "id": "en_0285_5907",
+      "topic": "General Knowledge",
+      "question": "[Anh] When was Pong released?",
+      "answer": "November 29, 1972"
+    },
+    {
+      "id": "en_0286_7017",
+      "topic": "General Knowledge",
+      "question": "[Anh] What are the tallest twin buildings in the world, with a height of 1,483 ft (451.9 m)?",
+      "answer": "Petronas Twin Towers, Malaysia"
+    },
+    {
+      "id": "en_0287_6690",
+      "topic": "History",
+      "question": "[Anh] In what year was the famous 45 foot tall Hollywood sign first erected?",
+      "answer": "1923"
+    },
+    {
+      "id": "en_0288_6494",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] Which of the Beatles band members is barefoot on the front cover of the 'Abbey Road' album?",
+      "answer": "Paul McCartney"
+    },
+    {
+      "id": "en_0289_7563",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] In what year was Tchaikovsky's 1812 Overture composed?",
+      "answer": "1880"
+    },
+    {
+      "id": "en_0290_5970",
+      "topic": "Celebrities",
+      "question": "[Anh] How much weight did Chris Pratt lose for his role as Star-Lord in \"Guardians of the Galaxy\"?",
+      "answer": "60 lbs"
+    },
+    {
+      "id": "en_0291_2626",
+      "topic": "Entertainment: Board Games",
+      "question": "[Anh] What is the maximum level you can have in a single class in Dungeons and Dragons (5e)?",
+      "answer": "20"
+    },
+    {
+      "id": "en_0292_2642",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] Which Daft Punk album is the song \"Harder, Better, Faster, Stronger\" from?",
+      "answer": "Discovery"
+    },
+    {
+      "id": "en_0293_6236",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Which of these online games was originally named LindenWorld in it's early development?",
+      "answer": "SecondLife"
+    },
+    {
+      "id": "en_0294_2842",
+      "topic": "History",
+      "question": "[Anh] To what political party did Abraham Lincoln belong when elected POTUS?",
+      "answer": "Republican"
+    },
+    {
+      "id": "en_0295_7793",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In the original Spyro game who is the first villain?",
+      "answer": "Gnasty Gnorc"
+    },
+    {
+      "id": "en_0296_2286",
+      "topic": "General Knowledge",
+      "question": "[Anh] Where does water from Poland Spring water bottles come from?",
+      "answer": "Maine, United States"
+    },
+    {
+      "id": "en_0297_9340",
+      "topic": "Entertainment: Japanese Anime & Manga",
+      "question": "[Anh] In the \"To Love-Ru\" series, how many Trans-weapons were created?",
+      "answer": "3"
+    },
+    {
+      "id": "en_0298_1698",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Which Kirby game first introduced Copy Abilities?",
+      "answer": "Kirby's Adventure"
+    },
+    {
+      "id": "en_0299_6991",
+      "topic": "History",
+      "question": "[Anh] Under which name was Rodrigo Borgia made Pope?",
+      "answer": "Alexander VI"
+    },
+    {
+      "id": "en_0300_6479",
+      "topic": "Entertainment: Film",
+      "question": "[Anh] In The Lord of the Rings: The Fellowship of the Ring, which one of the following characters from the book was left out of the film?",
+      "answer": "Tom Bombadil"
+    },
     {
       "id": "en_0261_8275",
       "topic": "General Knowledge",
@@ -1686,6 +1806,126 @@
     }
   ],
   "math": [
+    {
+      "id": "math_0341_9794",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 36 - 17 x 11 = ?",
+      "answer": "-151"
+    },
+    {
+      "id": "math_0342_8509",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 45 = 101",
+      "answer": "14"
+    },
+    {
+      "id": "math_0343_2380",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 45 = 95",
+      "answer": "25"
+    },
+    {
+      "id": "math_0344_6462",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 34 = 139",
+      "answer": "21"
+    },
+    {
+      "id": "math_0345_4554",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 28 = 226",
+      "answer": "18"
+    },
+    {
+      "id": "math_0346_4339",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 20 = 92",
+      "answer": "6"
+    },
+    {
+      "id": "math_0347_5877",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 40% của 120",
+      "answer": "48"
+    },
+    {
+      "id": "math_0348_8747",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 55 + 11 x 4 = ?",
+      "answer": "99"
+    },
+    {
+      "id": "math_0349_7703",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 13 = 69",
+      "answer": "8"
+    },
+    {
+      "id": "math_0350_2318",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 37 = 59",
+      "answer": "11"
+    },
+    {
+      "id": "math_0351_4507",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 9x + 9 = 162",
+      "answer": "17"
+    },
+    {
+      "id": "math_0352_5738",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 34 - 17 x 8 = ?",
+      "answer": "-102"
+    },
+    {
+      "id": "math_0353_7705",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 25 = 115",
+      "answer": "9"
+    },
+    {
+      "id": "math_0354_3651",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 17 - 15 x 4 = ?",
+      "answer": "-43"
+    },
+    {
+      "id": "math_0355_5176",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 33 = 63",
+      "answer": "15"
+    },
+    {
+      "id": "math_0356_4562",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 14 = 47",
+      "answer": "11"
+    },
+    {
+      "id": "math_0357_8820",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 13 = 178",
+      "answer": "15"
+    },
+    {
+      "id": "math_0358_2004",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 14 = 58",
+      "answer": "22"
+    },
+    {
+      "id": "math_0359_3002",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 78 - 6 x 5 = ?",
+      "answer": "48"
+    },
+    {
+      "id": "math_0360_7230",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 94 + 16 x 9 = ?",
+      "answer": "238"
+    },
     {
       "id": "math_0321_3671",
       "topic": "Biểu thức",
@@ -3728,6 +3968,126 @@
     }
   ],
   "vietnamese": [
+    {
+      "id": "math_0341_9794",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 36 - 17 x 11 = ?",
+      "answer": "-151"
+    },
+    {
+      "id": "math_0342_8509",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 45 = 101",
+      "answer": "14"
+    },
+    {
+      "id": "math_0343_2380",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 45 = 95",
+      "answer": "25"
+    },
+    {
+      "id": "math_0344_6462",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 34 = 139",
+      "answer": "21"
+    },
+    {
+      "id": "math_0345_4554",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 28 = 226",
+      "answer": "18"
+    },
+    {
+      "id": "math_0346_4339",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 20 = 92",
+      "answer": "6"
+    },
+    {
+      "id": "math_0347_5877",
+      "topic": "Phần trăm",
+      "question": "[Toán] Tính 40% của 120",
+      "answer": "48"
+    },
+    {
+      "id": "math_0348_8747",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 55 + 11 x 4 = ?",
+      "answer": "99"
+    },
+    {
+      "id": "math_0349_7703",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 13 = 69",
+      "answer": "8"
+    },
+    {
+      "id": "math_0350_2318",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 37 = 59",
+      "answer": "11"
+    },
+    {
+      "id": "math_0351_4507",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 9x + 9 = 162",
+      "answer": "17"
+    },
+    {
+      "id": "math_0352_5738",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 34 - 17 x 8 = ?",
+      "answer": "-102"
+    },
+    {
+      "id": "math_0353_7705",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 25 = 115",
+      "answer": "9"
+    },
+    {
+      "id": "math_0354_3651",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 17 - 15 x 4 = ?",
+      "answer": "-43"
+    },
+    {
+      "id": "math_0355_5176",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 33 = 63",
+      "answer": "15"
+    },
+    {
+      "id": "math_0356_4562",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 14 = 47",
+      "answer": "11"
+    },
+    {
+      "id": "math_0357_8820",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 13 = 178",
+      "answer": "15"
+    },
+    {
+      "id": "math_0358_2004",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 14 = 58",
+      "answer": "22"
+    },
+    {
+      "id": "math_0359_3002",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 78 - 6 x 5 = ?",
+      "answer": "48"
+    },
+    {
+      "id": "math_0360_7230",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 94 + 16 x 9 = ?",
+      "answer": "238"
+    },
     {
       "id": "math_0321_3671",
       "topic": "Biểu thức",
