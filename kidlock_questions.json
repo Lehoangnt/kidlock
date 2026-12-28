@@ -1,9 +1,129 @@
 {
-  "version": 19,
-  "updated_at": "2026-12-27T06:24:34.951194+07:00",
-  "total_english": 300,
-  "total_math": 380,
+  "version": 20,
+  "updated_at": "2026-12-28T09:41:30.996116+07:00",
+  "total_english": 320,
+  "total_math": 400,
   "english": [
+    {
+      "id": "en_0301_8116",
+      "topic": "Entertainment: Japanese Anime & Manga",
+      "question": "[Anh] Which animation studio animated \"Psycho Pass\"?",
+      "answer": "Production I.G"
+    },
+    {
+      "id": "en_0302_6653",
+      "topic": "Entertainment: Television",
+      "question": "[Anh] Cesar Romero played which iconic Batman villain from the 1960's TV show?",
+      "answer": "The Joker"
+    },
+    {
+      "id": "en_0303_6521",
+      "topic": "Vehicles",
+      "question": "[Anh] What car manufacturer gave away their patent for the seat-belt in the interest of saving lives?",
+      "answer": "Volvo"
+    },
+    {
+      "id": "en_0304_2990",
+      "topic": "Entertainment: Books",
+      "question": "[Anh] Which classic horror character killed Elizabeth Lavenza?",
+      "answer": "Frankenstein's Monster"
+    },
+    {
+      "id": "en_0305_8762",
+      "topic": "Geography",
+      "question": "[Anh] What is the capital of Indonesia?",
+      "answer": "Jakarta"
+    },
+    {
+      "id": "en_0306_2966",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] Which song in rapper Kanye West's album \"The Life of Pablo\" features Rihanna?",
+      "answer": "Famous"
+    },
+    {
+      "id": "en_0307_4873",
+      "topic": "Science: Computers",
+      "question": "[Anh] In the server hosting industry IaaS stands for...",
+      "answer": "Infrastructure as a Service"
+    },
+    {
+      "id": "en_0308_8777",
+      "topic": "Entertainment: Books",
+      "question": "[Anh] In Romance of the Three Kingdoms, who was not a member of the Peach Garden Oath?",
+      "answer": "Zhao Yun"
+    },
+    {
+      "id": "en_0309_8691",
+      "topic": "Science: Computers",
+      "question": "[Anh] In \"Hexadecimal\", what color would be displayed from the color code? \"#00FF00\"?",
+      "answer": "Green"
+    },
+    {
+      "id": "en_0310_4981",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] Which of these artists did NOT feature in the fitfh studio album \"Humanz\" by British virtual band Gorillaz?",
+      "answer": "Snoop Dogg"
+    },
+    {
+      "id": "en_0311_8106",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In Grand Theft Auto: V, what wanted level does the player receive if they enter Zancudo Army Base north of Los Santos?",
+      "answer": "4"
+    },
+    {
+      "id": "en_0312_9719",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] Which former boy-band star released hit solo single \"Angels\" in 1997?",
+      "answer": "Robbie Williams"
+    },
+    {
+      "id": "en_0313_7180",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In the Half-Life franchise, what is the real name of the \"gravity gun\"?",
+      "answer": "Zero-Point Energy Field Manipulator"
+    },
+    {
+      "id": "en_0314_8950",
+      "topic": "Entertainment: Japanese Anime & Manga",
+      "question": "[Anh] What year did \"Bishoujo Senshi Sailor Moon\" air in Japan?",
+      "answer": "1992"
+    },
+    {
+      "id": "en_0315_2891",
+      "topic": "History",
+      "question": "[Anh] When was \"The Gadget\", the first nuclear device to be detonated, tested?",
+      "answer": "July 16, 1945"
+    },
+    {
+      "id": "en_0316_7481",
+      "topic": "Science: Computers",
+      "question": "[Anh] .rs is the top-level domain for what country?",
+      "answer": "Serbia"
+    },
+    {
+      "id": "en_0317_7221",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] What do the video games No Man’s Sky and Mighty No. 9 have in common?",
+      "answer": "Both were announced in 2013."
+    },
+    {
+      "id": "en_0318_6730",
+      "topic": "General Knowledge",
+      "question": "[Anh] What is the largest rapid transit system in the world by number of stations, with 472 stations in operation?",
+      "answer": "New York City Subway"
+    },
+    {
+      "id": "en_0319_4485",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] The first game in the Touhou Project, \"Highly Responsive to Prayers\", is part of which genre?",
+      "answer": "Breakout/Arkanoid"
+    },
+    {
+      "id": "en_0320_4610",
+      "topic": "History",
+      "question": "[Anh] In what prison was Adolf Hitler held in 1924?",
+      "answer": "Landsberg Prison"
+    },
     {
       "id": "en_0281_5249",
       "topic": "General Knowledge",
@@ -1806,6 +1926,126 @@
     }
   ],
   "math": [
+    {
+      "id": "math_0381_6950",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 25 = 105",
+      "answer": "20"
+    },
+    {
+      "id": "math_0382_8510",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 73 + 16 x 7 = ?",
+      "answer": "185"
+    },
+    {
+      "id": "math_0383_9764",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 57 + 4 x 11 = ?",
+      "answer": "101"
+    },
+    {
+      "id": "math_0384_1282",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 81 + 16 x 7 = ?",
+      "answer": "193"
+    },
+    {
+      "id": "math_0385_6927",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 37 + 20 x 8 = ?",
+      "answer": "197"
+    },
+    {
+      "id": "math_0386_7810",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 91 - 7 x 12 = ?",
+      "answer": "7"
+    },
+    {
+      "id": "math_0387_2709",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 18 = 40",
+      "answer": "11"
+    },
+    {
+      "id": "math_0388_7488",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 95 + 4 x 2 = ?",
+      "answer": "103"
+    },
+    {
+      "id": "math_0389_8818",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 30 = 204",
+      "answer": "29"
+    },
+    {
+      "id": "math_0390_6447",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 22 = 157",
+      "answer": "27"
+    },
+    {
+      "id": "math_0391_8396",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 6 = 52",
+      "answer": "23"
+    },
+    {
+      "id": "math_0392_9825",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 25 - 11 x 4 = ?",
+      "answer": "-19"
+    },
+    {
+      "id": "math_0393_6749",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 21 + 17 x 4 = ?",
+      "answer": "89"
+    },
+    {
+      "id": "math_0394_4994",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 70 - 12 x 12 = ?",
+      "answer": "-74"
+    },
+    {
+      "id": "math_0395_4247",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 15 = 155",
+      "answer": "14"
+    },
+    {
+      "id": "math_0396_2611",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 38 - 4 x 10 = ?",
+      "answer": "-2"
+    },
+    {
+      "id": "math_0397_1153",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 46 - 4 x 6 = ?",
+      "answer": "22"
+    },
+    {
+      "id": "math_0398_3613",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 79 + 6 x 3 = ?",
+      "answer": "97"
+    },
+    {
+      "id": "math_0399_3295",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 5^3 x 5^3 = ?",
+      "answer": "15625"
+    },
+    {
+      "id": "math_0400_4528",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 81 + 9 x 5 = ?",
+      "answer": "126"
+    },
     {
       "id": "math_0361_2565",
       "topic": "Biểu thức",
@@ -4088,6 +4328,126 @@
     }
   ],
   "vietnamese": [
+    {
+      "id": "math_0381_6950",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 25 = 105",
+      "answer": "20"
+    },
+    {
+      "id": "math_0382_8510",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 73 + 16 x 7 = ?",
+      "answer": "185"
+    },
+    {
+      "id": "math_0383_9764",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 57 + 4 x 11 = ?",
+      "answer": "101"
+    },
+    {
+      "id": "math_0384_1282",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 81 + 16 x 7 = ?",
+      "answer": "193"
+    },
+    {
+      "id": "math_0385_6927",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 37 + 20 x 8 = ?",
+      "answer": "197"
+    },
+    {
+      "id": "math_0386_7810",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 91 - 7 x 12 = ?",
+      "answer": "7"
+    },
+    {
+      "id": "math_0387_2709",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 18 = 40",
+      "answer": "11"
+    },
+    {
+      "id": "math_0388_7488",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 95 + 4 x 2 = ?",
+      "answer": "103"
+    },
+    {
+      "id": "math_0389_8818",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 30 = 204",
+      "answer": "29"
+    },
+    {
+      "id": "math_0390_6447",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 22 = 157",
+      "answer": "27"
+    },
+    {
+      "id": "math_0391_8396",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 6 = 52",
+      "answer": "23"
+    },
+    {
+      "id": "math_0392_9825",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 25 - 11 x 4 = ?",
+      "answer": "-19"
+    },
+    {
+      "id": "math_0393_6749",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 21 + 17 x 4 = ?",
+      "answer": "89"
+    },
+    {
+      "id": "math_0394_4994",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 70 - 12 x 12 = ?",
+      "answer": "-74"
+    },
+    {
+      "id": "math_0395_4247",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 15 = 155",
+      "answer": "14"
+    },
+    {
+      "id": "math_0396_2611",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 38 - 4 x 10 = ?",
+      "answer": "-2"
+    },
+    {
+      "id": "math_0397_1153",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 46 - 4 x 6 = ?",
+      "answer": "22"
+    },
+    {
+      "id": "math_0398_3613",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 79 + 6 x 3 = ?",
+      "answer": "97"
+    },
+    {
+      "id": "math_0399_3295",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 5^3 x 5^3 = ?",
+      "answer": "15625"
+    },
+    {
+      "id": "math_0400_4528",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 81 + 9 x 5 = ?",
+      "answer": "126"
+    },
     {
       "id": "math_0361_2565",
       "topic": "Biểu thức",
