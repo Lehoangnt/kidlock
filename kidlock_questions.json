@@ -1,9 +1,129 @@
 {
-  "version": 20,
-  "updated_at": "2026-12-28T09:41:30.996116+07:00",
-  "total_english": 320,
-  "total_math": 400,
+  "version": 21,
+  "updated_at": "2026-12-29T11:34:19.646078+07:00",
+  "total_english": 340,
+  "total_math": 420,
   "english": [
+    {
+      "id": "en_0321_3778",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] Which of these bands is the oldest?",
+      "answer": "Pink Floyd"
+    },
+    {
+      "id": "en_0322_5597",
+      "topic": "Celebrities",
+      "question": "[Anh] The eccentric natural philosopher Tycho Brahe kept what as a pet?",
+      "answer": "Moose"
+    },
+    {
+      "id": "en_0323_5175",
+      "topic": "Vehicles",
+      "question": "[Anh] Enzo Ferrari was originally an auto racer for what manufacturer before founding his own car company?",
+      "answer": "Alfa Romeo"
+    },
+    {
+      "id": "en_0324_4497",
+      "topic": "Animals",
+      "question": "[Anh] What do you call a baby bat?",
+      "answer": "Pup"
+    },
+    {
+      "id": "en_0325_6527",
+      "topic": "History",
+      "question": "[Anh] What year is considered to be the year that the British Empire ended?",
+      "answer": "1997"
+    },
+    {
+      "id": "en_0326_6222",
+      "topic": "Science & Nature",
+      "question": "[Anh] What is the scientific term for 'taste'?",
+      "answer": "Gustatory Perception"
+    },
+    {
+      "id": "en_0327_8118",
+      "topic": "Entertainment: Japanese Anime & Manga",
+      "question": "[Anh] Akatsuki's subclass in \"Log Horizon\" is what?",
+      "answer": "Tracker"
+    },
+    {
+      "id": "en_0328_3002",
+      "topic": "Sports",
+      "question": "[Anh] Which country hosted the 2020 Summer Olympics?",
+      "answer": "Japan"
+    },
+    {
+      "id": "en_0329_9471",
+      "topic": "Animals",
+      "question": "[Anh] To which biological phylum do all mammals, birds and reptiles belong?",
+      "answer": "Chordata"
+    },
+    {
+      "id": "en_0330_2923",
+      "topic": "General Knowledge",
+      "question": "[Anh] Amsterdam Centraal station is twinned with what station?",
+      "answer": "London Liverpool Street"
+    },
+    {
+      "id": "en_0331_7832",
+      "topic": "Science & Nature",
+      "question": "[Anh] What medication was once commonly used as rat poison?",
+      "answer": "Coumadin"
+    },
+    {
+      "id": "en_0332_7906",
+      "topic": "Entertainment: Film",
+      "question": "[Anh] What were the Chilled Monkey Brains made from during Indiana Jones and the Temple of Doom?",
+      "answer": "Custard and Raspberry Sauce"
+    },
+    {
+      "id": "en_0333_7566",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Who is the protagonist in the game \"The Walking Dead: Season One\"?",
+      "answer": "Lee Everett"
+    },
+    {
+      "id": "en_0334_9554",
+      "topic": "Geography",
+      "question": "[Anh] Bir Tawil, an uninhabited track of land claimed by no country, is located along the border of which two countries?",
+      "answer": "Egypt and Sudan"
+    },
+    {
+      "id": "en_0335_3415",
+      "topic": "Entertainment: Comics",
+      "question": "[Anh] Which of the following rings from the DC Comics' \"Lantern Corps\" are classified as Parasitic?",
+      "answer": "Indigo (Compassion)"
+    },
+    {
+      "id": "en_0336_4827",
+      "topic": "Sports",
+      "question": "[Anh] Which NFL team plays for New England?",
+      "answer": "Patriots"
+    },
+    {
+      "id": "en_0337_8641",
+      "topic": "Entertainment: Film",
+      "question": "[Anh] The killer in the 1981 film 'My Bloody Valentine' wears what sort of outfit?",
+      "answer": "Mining gear"
+    },
+    {
+      "id": "en_0338_6730",
+      "topic": "Entertainment: Film",
+      "question": "[Anh] In the film \"Interstellar\", how long did they spend on Miller's planet?",
+      "answer": "23 years, 4 months, and 8 days"
+    },
+    {
+      "id": "en_0339_5032",
+      "topic": "History",
+      "question": "[Anh] What was Genghis Khan's real name?",
+      "answer": "Temüjin"
+    },
+    {
+      "id": "en_0340_1034",
+      "topic": "Entertainment: Comics",
+      "question": "[Anh] What is the full first name of the babysitter in Calvin and Hobbes?",
+      "answer": "Rosalyn"
+    },
     {
       "id": "en_0301_8116",
       "topic": "Entertainment: Japanese Anime & Manga",
@@ -1926,6 +2046,126 @@
     }
   ],
   "math": [
+    {
+      "id": "math_0401_9415",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 25 + 18 x 7 = ?",
+      "answer": "151"
+    },
+    {
+      "id": "math_0402_4546",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 45 - 15 x 8 = ?",
+      "answer": "-75"
+    },
+    {
+      "id": "math_0403_5660",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 33 = 237",
+      "answer": "17"
+    },
+    {
+      "id": "math_0404_3120",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 52 - 21 x 7 = ?",
+      "answer": "-95"
+    },
+    {
+      "id": "math_0405_8690",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 24 + 17 x 7 = ?",
+      "answer": "143"
+    },
+    {
+      "id": "math_0406_8883",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 10 = 154",
+      "answer": "18"
+    },
+    {
+      "id": "math_0407_3655",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 27 = 114",
+      "answer": "29"
+    },
+    {
+      "id": "math_0408_8094",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 40 + 10 x 12 = ?",
+      "answer": "160"
+    },
+    {
+      "id": "math_0409_3906",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 12 = 57",
+      "answer": "9"
+    },
+    {
+      "id": "math_0410_6965",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 40 - 10 x 11 = ?",
+      "answer": "-70"
+    },
+    {
+      "id": "math_0411_1353",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 20 = 108",
+      "answer": "22"
+    },
+    {
+      "id": "math_0412_1206",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 90 - 12 x 4 = ?",
+      "answer": "42"
+    },
+    {
+      "id": "math_0413_6139",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 90 + 4 x 5 = ?",
+      "answer": "110"
+    },
+    {
+      "id": "math_0414_5103",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 20 = 195",
+      "answer": "25"
+    },
+    {
+      "id": "math_0415_8137",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 9x + 7 = 133",
+      "answer": "14"
+    },
+    {
+      "id": "math_0416_4607",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 19 = 49",
+      "answer": "5"
+    },
+    {
+      "id": "math_0417_3659",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 33 = 63",
+      "answer": "6"
+    },
+    {
+      "id": "math_0418_1823",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 21 + 10 x 3 = ?",
+      "answer": "51"
+    },
+    {
+      "id": "math_0419_4336",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 68 + 8 x 9 = ?",
+      "answer": "140"
+    },
+    {
+      "id": "math_0420_9548",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 24 = 120",
+      "answer": "12"
+    },
     {
       "id": "math_0381_6950",
       "topic": "Tìm x",
@@ -4328,6 +4568,126 @@
     }
   ],
   "vietnamese": [
+    {
+      "id": "math_0401_9415",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 25 + 18 x 7 = ?",
+      "answer": "151"
+    },
+    {
+      "id": "math_0402_4546",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 45 - 15 x 8 = ?",
+      "answer": "-75"
+    },
+    {
+      "id": "math_0403_5660",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 33 = 237",
+      "answer": "17"
+    },
+    {
+      "id": "math_0404_3120",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 52 - 21 x 7 = ?",
+      "answer": "-95"
+    },
+    {
+      "id": "math_0405_8690",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 24 + 17 x 7 = ?",
+      "answer": "143"
+    },
+    {
+      "id": "math_0406_8883",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 10 = 154",
+      "answer": "18"
+    },
+    {
+      "id": "math_0407_3655",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 27 = 114",
+      "answer": "29"
+    },
+    {
+      "id": "math_0408_8094",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 40 + 10 x 12 = ?",
+      "answer": "160"
+    },
+    {
+      "id": "math_0409_3906",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 12 = 57",
+      "answer": "9"
+    },
+    {
+      "id": "math_0410_6965",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 40 - 10 x 11 = ?",
+      "answer": "-70"
+    },
+    {
+      "id": "math_0411_1353",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 20 = 108",
+      "answer": "22"
+    },
+    {
+      "id": "math_0412_1206",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 90 - 12 x 4 = ?",
+      "answer": "42"
+    },
+    {
+      "id": "math_0413_6139",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 90 + 4 x 5 = ?",
+      "answer": "110"
+    },
+    {
+      "id": "math_0414_5103",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 20 = 195",
+      "answer": "25"
+    },
+    {
+      "id": "math_0415_8137",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 9x + 7 = 133",
+      "answer": "14"
+    },
+    {
+      "id": "math_0416_4607",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 19 = 49",
+      "answer": "5"
+    },
+    {
+      "id": "math_0417_3659",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 33 = 63",
+      "answer": "6"
+    },
+    {
+      "id": "math_0418_1823",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 21 + 10 x 3 = ?",
+      "answer": "51"
+    },
+    {
+      "id": "math_0419_4336",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 68 + 8 x 9 = ?",
+      "answer": "140"
+    },
+    {
+      "id": "math_0420_9548",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 24 = 120",
+      "answer": "12"
+    },
     {
       "id": "math_0381_6950",
       "topic": "Tìm x",
