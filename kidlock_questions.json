@@ -1,9 +1,129 @@
 {
-  "version": 21,
-  "updated_at": "2026-12-29T11:34:19.646078+07:00",
-  "total_english": 340,
-  "total_math": 420,
+  "version": 22,
+  "updated_at": "2026-12-30T10:16:17.304238+07:00",
+  "total_english": 360,
+  "total_math": 440,
   "english": [
+    {
+      "id": "en_0341_3931",
+      "topic": "Geography",
+      "question": "[Anh] What is Canada's smallest province?",
+      "answer": "Prince Edward Island"
+    },
+    {
+      "id": "en_0342_7006",
+      "topic": "Entertainment: Film",
+      "question": "[Anh] Which director directed the movie \"Pan's Labyrinth\"?",
+      "answer": "Guillermo Del Toro"
+    },
+    {
+      "id": "en_0343_2711",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] Who won the 1989 Drum Corps International championships?",
+      "answer": "Santa Clara Vanguard"
+    },
+    {
+      "id": "en_0344_4869",
+      "topic": "General Knowledge",
+      "question": "[Anh] What is the first book of the Old Testament?",
+      "answer": "Genesis"
+    },
+    {
+      "id": "en_0345_9925",
+      "topic": "Science: Computers",
+      "question": "[Anh] On Twitter, what was the original character limit for a Tweet?",
+      "answer": "140"
+    },
+    {
+      "id": "en_0346_6554",
+      "topic": "Mythology",
+      "question": "[Anh] Who was the Roman god of fire?",
+      "answer": "Vulcan"
+    },
+    {
+      "id": "en_0347_4784",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In \"Overwatch\", what is the name of Mercy's \"ultimate ability\"?",
+      "answer": "Valkyrie"
+    },
+    {
+      "id": "en_0348_8294",
+      "topic": "General Knowledge",
+      "question": "[Anh] Which of these fast-food chains is NOT mainly known to sell pizza?",
+      "answer": "Wendy's"
+    },
+    {
+      "id": "en_0349_5473",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Killing Floor started as a mod for which Unreal Engine 2 game?",
+      "answer": "Unreal Tournament 2004"
+    },
+    {
+      "id": "en_0350_4304",
+      "topic": "Science: Mathematics",
+      "question": "[Anh] At what temperature does temp in °C equal temp in °F?",
+      "answer": "-40"
+    },
+    {
+      "id": "en_0351_4313",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Which team won the first Overwatch League championship?",
+      "answer": "London Spitfire"
+    },
+    {
+      "id": "en_0352_1182",
+      "topic": "Entertainment: Film",
+      "question": "[Anh] Who voices the main character Blu in the 2011 animated film \"Rio\"?",
+      "answer": "Jesse Eisenberg"
+    },
+    {
+      "id": "en_0353_1544",
+      "topic": "Geography",
+      "question": "[Anh] Which of these African regions does *not* directly border the Democratic Republic of The Congo?",
+      "answer": "Sudan"
+    },
+    {
+      "id": "en_0354_3050",
+      "topic": "Geography",
+      "question": "[Anh] Which of the following former Yugoslavian states is landlocked?",
+      "answer": "Serbia"
+    },
+    {
+      "id": "en_0355_5888",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Which video game earned music composer Mike Morasky the most awards for his work?",
+      "answer": "Portal 2"
+    },
+    {
+      "id": "en_0356_7981",
+      "topic": "General Knowledge",
+      "question": "[Anh] Which mountain has the highest peak in Africa?",
+      "answer": "Mount Kilimanjaro, Tanzania"
+    },
+    {
+      "id": "en_0357_5788",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] What was the main currency in Club Penguin?",
+      "answer": "Coins"
+    },
+    {
+      "id": "en_0358_2271",
+      "topic": "Science & Nature",
+      "question": "[Anh] Which of the following liquids is least viscous? Assume temperature is 25°C.",
+      "answer": "Acetone"
+    },
+    {
+      "id": "en_0359_6610",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In Pokemon Red & Blue, what is the name of HM05?",
+      "answer": "Flash"
+    },
+    {
+      "id": "en_0360_1041",
+      "topic": "Entertainment: Board Games",
+      "question": "[Anh] Which character class in Dungeons and Dragons 5th edition gains it's powers from making a pact with a being of higher power?",
+      "answer": "Warlock"
+    },
     {
       "id": "en_0321_3778",
       "topic": "Entertainment: Music",
@@ -2046,6 +2166,126 @@
     }
   ],
   "math": [
+    {
+      "id": "math_0421_9658",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 15 + 14 x 7 = ?",
+      "answer": "113"
+    },
+    {
+      "id": "math_0422_3568",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 13 = 233",
+      "answer": "22"
+    },
+    {
+      "id": "math_0423_7773",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 52 - 17 x 10 = ?",
+      "answer": "-118"
+    },
+    {
+      "id": "math_0424_7832",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 57 + 21 x 10 = ?",
+      "answer": "267"
+    },
+    {
+      "id": "math_0425_9547",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 85 - 16 x 3 = ?",
+      "answer": "37"
+    },
+    {
+      "id": "math_0426_6339",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 42 - 16 x 12 = ?",
+      "answer": "-150"
+    },
+    {
+      "id": "math_0427_7238",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 9x + 44 = 143",
+      "answer": "11"
+    },
+    {
+      "id": "math_0428_7344",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 42 = 138",
+      "answer": "24"
+    },
+    {
+      "id": "math_0429_3843",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 35 - 12 x 4 = ?",
+      "answer": "-13"
+    },
+    {
+      "id": "math_0430_4878",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 36 = 46",
+      "answer": "5"
+    },
+    {
+      "id": "math_0431_3574",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 3^4 x 3^1 = ?",
+      "answer": "243"
+    },
+    {
+      "id": "math_0432_3934",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 8 = 77",
+      "answer": "23"
+    },
+    {
+      "id": "math_0433_1680",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 46 + 25 x 11 = ?",
+      "answer": "321"
+    },
+    {
+      "id": "math_0434_2250",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 83 + 18 x 9 = ?",
+      "answer": "245"
+    },
+    {
+      "id": "math_0435_6084",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 71 + 4 x 10 = ?",
+      "answer": "111"
+    },
+    {
+      "id": "math_0436_4906",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 37 = 229",
+      "answer": "16"
+    },
+    {
+      "id": "math_0437_8719",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 6 = 78",
+      "answer": "12"
+    },
+    {
+      "id": "math_0438_9079",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 17 - 19 x 3 = ?",
+      "answer": "-40"
+    },
+    {
+      "id": "math_0439_9802",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 28 - 6 x 4 = ?",
+      "answer": "4"
+    },
+    {
+      "id": "math_0440_1077",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 43 - 24 x 4 = ?",
+      "answer": "-53"
+    },
     {
       "id": "math_0401_9415",
       "topic": "Biểu thức",
@@ -4568,6 +4808,126 @@
     }
   ],
   "vietnamese": [
+    {
+      "id": "math_0421_9658",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 15 + 14 x 7 = ?",
+      "answer": "113"
+    },
+    {
+      "id": "math_0422_3568",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 13 = 233",
+      "answer": "22"
+    },
+    {
+      "id": "math_0423_7773",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 52 - 17 x 10 = ?",
+      "answer": "-118"
+    },
+    {
+      "id": "math_0424_7832",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 57 + 21 x 10 = ?",
+      "answer": "267"
+    },
+    {
+      "id": "math_0425_9547",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 85 - 16 x 3 = ?",
+      "answer": "37"
+    },
+    {
+      "id": "math_0426_6339",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 42 - 16 x 12 = ?",
+      "answer": "-150"
+    },
+    {
+      "id": "math_0427_7238",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 9x + 44 = 143",
+      "answer": "11"
+    },
+    {
+      "id": "math_0428_7344",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 42 = 138",
+      "answer": "24"
+    },
+    {
+      "id": "math_0429_3843",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 35 - 12 x 4 = ?",
+      "answer": "-13"
+    },
+    {
+      "id": "math_0430_4878",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 36 = 46",
+      "answer": "5"
+    },
+    {
+      "id": "math_0431_3574",
+      "topic": "Lũy thừa",
+      "question": "[Toán] Tính: 3^4 x 3^1 = ?",
+      "answer": "243"
+    },
+    {
+      "id": "math_0432_3934",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 8 = 77",
+      "answer": "23"
+    },
+    {
+      "id": "math_0433_1680",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 46 + 25 x 11 = ?",
+      "answer": "321"
+    },
+    {
+      "id": "math_0434_2250",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 83 + 18 x 9 = ?",
+      "answer": "245"
+    },
+    {
+      "id": "math_0435_6084",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 71 + 4 x 10 = ?",
+      "answer": "111"
+    },
+    {
+      "id": "math_0436_4906",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 37 = 229",
+      "answer": "16"
+    },
+    {
+      "id": "math_0437_8719",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 6 = 78",
+      "answer": "12"
+    },
+    {
+      "id": "math_0438_9079",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 17 - 19 x 3 = ?",
+      "answer": "-40"
+    },
+    {
+      "id": "math_0439_9802",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 28 - 6 x 4 = ?",
+      "answer": "4"
+    },
+    {
+      "id": "math_0440_1077",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 43 - 24 x 4 = ?",
+      "answer": "-53"
+    },
     {
       "id": "math_0401_9415",
       "topic": "Biểu thức",
