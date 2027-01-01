@@ -1,9 +1,129 @@
 {
-  "version": 23,
-  "updated_at": "2026-12-31T10:26:50.761367+07:00",
-  "total_english": 380,
-  "total_math": 460,
+  "version": 24,
+  "updated_at": "2027-01-01T10:32:39.278597+07:00",
+  "total_english": 400,
+  "total_math": 480,
   "english": [
+    {
+      "id": "en_0381_5625",
+      "topic": "Entertainment: Japanese Anime & Manga",
+      "question": "[Anh] Who is One Punch Man voiced by in the Japanese version.",
+      "answer": "Makoto Furukawa"
+    },
+    {
+      "id": "en_0382_1070",
+      "topic": "Entertainment: Television",
+      "question": "[Anh] At which university do \"The Big Bang Theory\" characters Mr. Wolowitz and Drs. Cooper, Hofstadter and Koothrappali work?",
+      "answer": "Caltech"
+    },
+    {
+      "id": "en_0383_5882",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] What is the name of the alien species introduced in Shadow the Hedgehog (2005)?",
+      "answer": "Black Arms"
+    },
+    {
+      "id": "en_0384_7804",
+      "topic": "History",
+      "question": "[Anh] What year did the Vietnam War end?",
+      "answer": "1975"
+    },
+    {
+      "id": "en_0385_8988",
+      "topic": "Animals",
+      "question": "[Anh] What type of animal is a natterjack?",
+      "answer": "Toad"
+    },
+    {
+      "id": "en_0386_1941",
+      "topic": "Entertainment: Film",
+      "question": "[Anh] In the \"Jurassic Park\" universe, what was the first dinosaur cloned by InGen in 1986?",
+      "answer": "Velociraptor"
+    },
+    {
+      "id": "en_0387_3872",
+      "topic": "History",
+      "question": "[Anh] Which of his six wives was Henry VIII married to the longest?",
+      "answer": "Catherine of Aragon"
+    },
+    {
+      "id": "en_0388_8942",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] When was the top-down online RPG \"Space Station 13\" released?",
+      "answer": "2003"
+    },
+    {
+      "id": "en_0389_9537",
+      "topic": "Science & Nature",
+      "question": "[Anh] Which of the following plastic is commonly used for window frames, gutters and drain pipes?",
+      "answer": "Polyvinylchloride (PVC)"
+    },
+    {
+      "id": "en_0390_4423",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Which franchise was NOT featured in the 2015 video game \"Lego Dimensions\"?",
+      "answer": "Breaking Bad"
+    },
+    {
+      "id": "en_0391_4373",
+      "topic": "History",
+      "question": "[Anh] What was the Canada's first capital?",
+      "answer": "Kingston"
+    },
+    {
+      "id": "en_0392_3614",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Who is the main protagonist in the game Life is Strange: Before The Storm?",
+      "answer": "Chloe Price"
+    },
+    {
+      "id": "en_0393_9618",
+      "topic": "General Knowledge",
+      "question": "[Anh] Which logical fallacy means to attack the character of your opponent rather than their arguments?",
+      "answer": "Ad hominem"
+    },
+    {
+      "id": "en_0394_3070",
+      "topic": "General Knowledge",
+      "question": "[Anh] Which mountain has the highest peak in South America?",
+      "answer": "Aconcagua, Argentina"
+    },
+    {
+      "id": "en_0395_1972",
+      "topic": "Entertainment: Film",
+      "question": "[Anh] Who played the Cenobite called \"Pinhead\" in the original Hellraiser films?",
+      "answer": "Doug Bradley"
+    },
+    {
+      "id": "en_0396_9913",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] What is the name of the main character in \"Life is Strange\"?",
+      "answer": "Maxine Caulfield"
+    },
+    {
+      "id": "en_0397_8913",
+      "topic": "Animals",
+      "question": "[Anh] What is the fastest animal?",
+      "answer": "Peregrine Falcon"
+    },
+    {
+      "id": "en_0398_1598",
+      "topic": "Sports",
+      "question": "[Anh] A stimpmeter measures the speed of a ball over what surface?",
+      "answer": "Golf Putting Green"
+    },
+    {
+      "id": "en_0399_4404",
+      "topic": "Sports",
+      "question": "[Anh] What is the nickname of Northampton town's rugby union club?",
+      "answer": "Saints"
+    },
+    {
+      "id": "en_0400_2956",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] In Minecraft, which of these ingredients is needed to brew a Potion of Water Breathing?",
+      "answer": "Pufferfish"
+    },
     {
       "id": "en_0361_1083",
       "topic": "Geography",
@@ -2286,6 +2406,126 @@
     }
   ],
   "math": [
+    {
+      "id": "math_0461_3751",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 9 = 141",
+      "answer": "11"
+    },
+    {
+      "id": "math_0462_3316",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 12 = 103",
+      "answer": "13"
+    },
+    {
+      "id": "math_0463_9732",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 25 = 130",
+      "answer": "21"
+    },
+    {
+      "id": "math_0464_6099",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 5 = 175",
+      "answer": "17"
+    },
+    {
+      "id": "math_0465_2871",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 8 = 50",
+      "answer": "14"
+    },
+    {
+      "id": "math_0466_5067",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 8 = 296",
+      "answer": "24"
+    },
+    {
+      "id": "math_0467_4096",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 9x + 37 = 73",
+      "answer": "4"
+    },
+    {
+      "id": "math_0468_2586",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 64 - 8 x 4 = ?",
+      "answer": "32"
+    },
+    {
+      "id": "math_0469_3921",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 7 = 79",
+      "answer": "12"
+    },
+    {
+      "id": "math_0470_8751",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 35 = 79",
+      "answer": "4"
+    },
+    {
+      "id": "math_0471_6972",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 20 + 11 x 3 = ?",
+      "answer": "53"
+    },
+    {
+      "id": "math_0472_9440",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 28 - 13 x 3 = ?",
+      "answer": "-11"
+    },
+    {
+      "id": "math_0473_7475",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 33 + 23 x 6 = ?",
+      "answer": "171"
+    },
+    {
+      "id": "math_0474_7744",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 75 + 7 x 8 = ?",
+      "answer": "131"
+    },
+    {
+      "id": "math_0475_3174",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 44 = 94",
+      "answer": "10"
+    },
+    {
+      "id": "math_0476_6521",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 41 = 195",
+      "answer": "14"
+    },
+    {
+      "id": "math_0477_8497",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 28 = 72",
+      "answer": "22"
+    },
+    {
+      "id": "math_0478_1111",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 19 = 85",
+      "answer": "22"
+    },
+    {
+      "id": "math_0479_7025",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 29 = 190",
+      "answer": "23"
+    },
+    {
+      "id": "math_0480_9776",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 23 = 71",
+      "answer": "12"
+    },
     {
       "id": "math_0441_1576",
       "topic": "Tìm x",
@@ -5048,6 +5288,126 @@
     }
   ],
   "vietnamese": [
+    {
+      "id": "math_0461_3751",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 9 = 141",
+      "answer": "11"
+    },
+    {
+      "id": "math_0462_3316",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 12 = 103",
+      "answer": "13"
+    },
+    {
+      "id": "math_0463_9732",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 25 = 130",
+      "answer": "21"
+    },
+    {
+      "id": "math_0464_6099",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 5 = 175",
+      "answer": "17"
+    },
+    {
+      "id": "math_0465_2871",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 8 = 50",
+      "answer": "14"
+    },
+    {
+      "id": "math_0466_5067",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 8 = 296",
+      "answer": "24"
+    },
+    {
+      "id": "math_0467_4096",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 9x + 37 = 73",
+      "answer": "4"
+    },
+    {
+      "id": "math_0468_2586",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 64 - 8 x 4 = ?",
+      "answer": "32"
+    },
+    {
+      "id": "math_0469_3921",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 6x + 7 = 79",
+      "answer": "12"
+    },
+    {
+      "id": "math_0470_8751",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 35 = 79",
+      "answer": "4"
+    },
+    {
+      "id": "math_0471_6972",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 20 + 11 x 3 = ?",
+      "answer": "53"
+    },
+    {
+      "id": "math_0472_9440",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 28 - 13 x 3 = ?",
+      "answer": "-11"
+    },
+    {
+      "id": "math_0473_7475",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 33 + 23 x 6 = ?",
+      "answer": "171"
+    },
+    {
+      "id": "math_0474_7744",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 75 + 7 x 8 = ?",
+      "answer": "131"
+    },
+    {
+      "id": "math_0475_3174",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 44 = 94",
+      "answer": "10"
+    },
+    {
+      "id": "math_0476_6521",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 41 = 195",
+      "answer": "14"
+    },
+    {
+      "id": "math_0477_8497",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 2x + 28 = 72",
+      "answer": "22"
+    },
+    {
+      "id": "math_0478_1111",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 19 = 85",
+      "answer": "22"
+    },
+    {
+      "id": "math_0479_7025",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 29 = 190",
+      "answer": "23"
+    },
+    {
+      "id": "math_0480_9776",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 23 = 71",
+      "answer": "12"
+    },
     {
       "id": "math_0441_1576",
       "topic": "Tìm x",
