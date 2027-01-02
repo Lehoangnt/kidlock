@@ -1,9 +1,129 @@
 {
-  "version": 24,
-  "updated_at": "2027-01-01T10:32:39.278597+07:00",
-  "total_english": 400,
-  "total_math": 480,
+  "version": 25,
+  "updated_at": "2027-01-02T10:06:28.485726+07:00",
+  "total_english": 420,
+  "total_math": 500,
   "english": [
+    {
+      "id": "en_0401_7557",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] Which band had hits in 1972 with the songs \"Baby I'm A Want You\", \"Everything I Own\" and \"The Guitar Man\"",
+      "answer": "Bread"
+    },
+    {
+      "id": "en_0402_3181",
+      "topic": "Mythology",
+      "question": "[Anh] What is the name of the first human being in Norse mythology?",
+      "answer": "Ask"
+    },
+    {
+      "id": "en_0403_6278",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Who is the half-demon character in Divinity: Original Sin 2 who you talk to to transition between acts?",
+      "answer": "Malady"
+    },
+    {
+      "id": "en_0404_9817",
+      "topic": "Entertainment: Comics",
+      "question": "[Anh] In \"Homestuck\" the \"Kingdom of Darkness\" is also known as?",
+      "answer": "Derse"
+    },
+    {
+      "id": "en_0405_3113",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] What is the highest level that you can reach in \"The Elder Scrolls 4: Oblivion\" without considering skill levels, class, and birthsign?",
+      "answer": "50"
+    },
+    {
+      "id": "en_0406_8660",
+      "topic": "History",
+      "question": "[Anh] Which U.S. president was said to have been too honest to lie to his father about chopping down a cherry tree?",
+      "answer": "George Washington"
+    },
+    {
+      "id": "en_0407_4135",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Which of the following colors does the Zombie eyes glow in the \"Nuketown\" map in \"Call of Duty: Black Ops II\" Zombies mode?",
+      "answer": "Yellow and Blue"
+    },
+    {
+      "id": "en_0408_6579",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] What year was Red Hot Chill Pepper's album \"Californication\" released?",
+      "answer": "1999"
+    },
+    {
+      "id": "en_0409_5987",
+      "topic": "History",
+      "question": "[Anh] What disease crippled President Franklin D. Roosevelt and led him to help the nation find a cure?",
+      "answer": "Polio"
+    },
+    {
+      "id": "en_0410_3775",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Who is the main villain of the Crash Bandicoot series?",
+      "answer": "Dr. Neo Cortex"
+    },
+    {
+      "id": "en_0411_7920",
+      "topic": "Entertainment: Music",
+      "question": "[Anh] How many members are there in the idol group \"µ's\"?",
+      "answer": "9"
+    },
+    {
+      "id": "en_0412_8604",
+      "topic": "Science: Gadgets",
+      "question": "[Anh] Which round does a WW2 M1 Garand fire?",
+      "answer": ".30-06"
+    },
+    {
+      "id": "en_0413_9527",
+      "topic": "Geography",
+      "question": "[Anh] What is the northernmost human settlement with year round inhabitants?",
+      "answer": "Alert, Canada"
+    },
+    {
+      "id": "en_0414_5123",
+      "topic": "Science & Nature",
+      "question": "[Anh] The element involved in making human blood red is which of the following?",
+      "answer": "Iron"
+    },
+    {
+      "id": "en_0415_1095",
+      "topic": "Entertainment: Television",
+      "question": "[Anh] The first half-hour CGI cartoon, ReBoot, aired on which year?",
+      "answer": "1994"
+    },
+    {
+      "id": "en_0416_1241",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] What is the real name of \"Warhead\" in the Sega Genesis game \"Vectorman\"?",
+      "answer": "Raster"
+    },
+    {
+      "id": "en_0417_5201",
+      "topic": "Science: Mathematics",
+      "question": "[Anh] What is the derivative of sin(x)",
+      "answer": "cos(x)"
+    },
+    {
+      "id": "en_0418_5292",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Which of these is NOT a map included in the game Counter-Strike: Global Offensive?",
+      "answer": "Oilrig"
+    },
+    {
+      "id": "en_0419_9716",
+      "topic": "General Knowledge",
+      "question": "[Anh] In a 1994 CBS interview, Microsoft co-founder Bill Gates performed what unusual trick on camera?",
+      "answer": "Jumping over an office chair"
+    },
+    {
+      "id": "en_0420_7354",
+      "topic": "Entertainment: Video Games",
+      "question": "[Anh] Who is the main protagonist of Dead Space?",
+      "answer": "Isaac Clarke"
+    },
     {
       "id": "en_0381_5625",
       "topic": "Entertainment: Japanese Anime & Manga",
@@ -2406,6 +2526,126 @@
     }
   ],
   "math": [
+    {
+      "id": "math_0481_6241",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 50 - 5 x 7 = ?",
+      "answer": "15"
+    },
+    {
+      "id": "math_0482_4500",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 39 + 18 x 6 = ?",
+      "answer": "147"
+    },
+    {
+      "id": "math_0483_9484",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 31 = 96",
+      "answer": "13"
+    },
+    {
+      "id": "math_0484_1687",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 7 = 103",
+      "answer": "8"
+    },
+    {
+      "id": "math_0485_6569",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 35 - 13 x 5 = ?",
+      "answer": "-30"
+    },
+    {
+      "id": "math_0486_9793",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 61 + 24 x 5 = ?",
+      "answer": "181"
+    },
+    {
+      "id": "math_0487_2170",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 17 = 45",
+      "answer": "4"
+    },
+    {
+      "id": "math_0488_7444",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 77 + 12 x 12 = ?",
+      "answer": "221"
+    },
+    {
+      "id": "math_0489_4288",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 22 - 24 x 12 = ?",
+      "answer": "-266"
+    },
+    {
+      "id": "math_0490_1913",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 6 = 82",
+      "answer": "19"
+    },
+    {
+      "id": "math_0491_2450",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 23 = 62",
+      "answer": "13"
+    },
+    {
+      "id": "math_0492_1770",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 28 = 132",
+      "answer": "13"
+    },
+    {
+      "id": "math_0493_8892",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 53 - 25 x 7 = ?",
+      "answer": "-122"
+    },
+    {
+      "id": "math_0494_7478",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 69 + 15 x 4 = ?",
+      "answer": "129"
+    },
+    {
+      "id": "math_0495_8672",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 22 = 231",
+      "answer": "19"
+    },
+    {
+      "id": "math_0496_3635",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 52 - 25 x 5 = ?",
+      "answer": "-73"
+    },
+    {
+      "id": "math_0497_7611",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 38 = 238",
+      "answer": "20"
+    },
+    {
+      "id": "math_0498_4542",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 30 = 96",
+      "answer": "6"
+    },
+    {
+      "id": "math_0499_1968",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 88 + 9 x 5 = ?",
+      "answer": "133"
+    },
+    {
+      "id": "math_0500_7777",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 5 = 194",
+      "answer": "27"
+    },
     {
       "id": "math_0461_3751",
       "topic": "Tìm x",
@@ -5288,6 +5528,126 @@
     }
   ],
   "vietnamese": [
+    {
+      "id": "math_0481_6241",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 50 - 5 x 7 = ?",
+      "answer": "15"
+    },
+    {
+      "id": "math_0482_4500",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 39 + 18 x 6 = ?",
+      "answer": "147"
+    },
+    {
+      "id": "math_0483_9484",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 5x + 31 = 96",
+      "answer": "13"
+    },
+    {
+      "id": "math_0484_1687",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 12x + 7 = 103",
+      "answer": "8"
+    },
+    {
+      "id": "math_0485_6569",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 35 - 13 x 5 = ?",
+      "answer": "-30"
+    },
+    {
+      "id": "math_0486_9793",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 61 + 24 x 5 = ?",
+      "answer": "181"
+    },
+    {
+      "id": "math_0487_2170",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 17 = 45",
+      "answer": "4"
+    },
+    {
+      "id": "math_0488_7444",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 77 + 12 x 12 = ?",
+      "answer": "221"
+    },
+    {
+      "id": "math_0489_4288",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 22 - 24 x 12 = ?",
+      "answer": "-266"
+    },
+    {
+      "id": "math_0490_1913",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 4x + 6 = 82",
+      "answer": "19"
+    },
+    {
+      "id": "math_0491_2450",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 3x + 23 = 62",
+      "answer": "13"
+    },
+    {
+      "id": "math_0492_1770",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 8x + 28 = 132",
+      "answer": "13"
+    },
+    {
+      "id": "math_0493_8892",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 53 - 25 x 7 = ?",
+      "answer": "-122"
+    },
+    {
+      "id": "math_0494_7478",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 69 + 15 x 4 = ?",
+      "answer": "129"
+    },
+    {
+      "id": "math_0495_8672",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 22 = 231",
+      "answer": "19"
+    },
+    {
+      "id": "math_0496_3635",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 52 - 25 x 5 = ?",
+      "answer": "-73"
+    },
+    {
+      "id": "math_0497_7611",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 10x + 38 = 238",
+      "answer": "20"
+    },
+    {
+      "id": "math_0498_4542",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 11x + 30 = 96",
+      "answer": "6"
+    },
+    {
+      "id": "math_0499_1968",
+      "topic": "Biểu thức",
+      "question": "[Toán] Tính giá trị: 88 + 9 x 5 = ?",
+      "answer": "133"
+    },
+    {
+      "id": "math_0500_7777",
+      "topic": "Tìm x",
+      "question": "[Toán] Tìm x biết: 7x + 5 = 194",
+      "answer": "27"
+    },
     {
       "id": "math_0461_3751",
       "topic": "Tìm x",
